@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-11-28T14:03:20.055160+00:00",
-  "new_count": 4,
+  "fetched_at": "2026-11-29T06:02:24.621175+00:00",
+  "new_count": 7,
   "skipped": {
     "seen": 46,
-    "offtopic": 147,
-    "old": 13
+    "offtopic": 143,
+    "old": 14
   },
   "fetch_errors": 3,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 0,
+      "new": 2,
       "ok": true
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -65,78 +65,129 @@
   ],
   "articles": [
     {
-      "url": "https://www.sverigesradio.se/artikel/9352170",
-      "title": "Anderssons vädjan till C: ”Kommer göra allt i min makt”",
-      "source": "Ekot, Sveriges Radio",
+      "url": "https://www.svt.se/nyheter/inrikes/vagvalet-i-dag-avgors-centerpartiets-hallning-i-regeringsfragn",
+      "title": "I dag avgörs Centerpartiets hållning i regeringsfrågan",
+      "source": "SVT Nyheter",
       "kind": "nyhet",
-      "published": "2026-11-28",
-      "author": "Ekot",
+      "published": "2026-11-29",
+      "author": "Hedda Berglund",
       "commentator": "",
-      "summary": "Socialdemokraternas ledare Magdalena Andersson vädjar idag till Centerpartiet att avstå från att rösta för moderatledaren Ulf Kristersson som statsminister på måndag i riksdagen. Magdalena Andersson riktar sig till centerpartiets förtroenderåd som möts i morgon söndag och kommer att avgöra frågan. ”Jag kommer göra allt, som överhuvudtaget står i min makt, för att vi inte ska gå till ett extraval”, säger S-ledaren.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9352170'",
-      "matched_terms": [
-        "statsminister",
-        "Centerpartiet",
-        "Moderaterna",
-        "Socialdemokraterna"
-      ],
-      "first_seen": "2026-11-28T14:03:20.055160+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9352104",
-      "title": "Framåt för nationalistiska partiet: ”Det här är det riktiga Spanien”",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-11-28",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "På söndagen är det val i EU:s fjärde största ekonomi, Spanien där det är helt öppen fråga om landets högerblock ska vinna över socialdemokraten Pedro Sanchez sittande regeringskoalition. Valresultatet kommer följas noga inte minst i Bryssel, detta för att nationlistiska Vox för första gången kan komma in i regeringen. På fredagskvällen kväll höll partierna sina avslutande valmöten.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9352104'",
-      "matched_terms": [
-        "koalition",
-        "valresultat"
-      ],
-      "first_seen": "2026-11-28T14:03:20.055160+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9352155",
-      "title": "155 centerpartister i upprop mot ledningens högersväng",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-11-28",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "155 centerpartister protesterar i dag i en debattartikel i Expressen mot partiledningens avsikt att rösta ja till en regering med Ulf Kristersson som statsminister. ”Vi undrar, varär centerpolitiken? Var är i synnerhet klimatpolitiken, miljöpolitiken som ska kunna vända den utveckling vi haft de senaste fyra åren?”, säger Martin Ådahl som sitter i Centerpartiets ledning. Bland namnen finns, förutom Martin Ådahl, riksdagsledamöterna Muharrem Demirok, Kerstin Lundgren och Birgitta Ohlsson bland de 155 namnunderskrifterna.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9352155'",
-      "matched_terms": [
-        "statsminister",
-        "Centerpartiet"
-      ],
-      "first_seen": "2026-11-28T14:03:20.055160+00:00"
-    },
-    {
-      "url": "https://www.dn.se/sverige/v-battre-med-en-hogerregering-an-att-s-driver-hogerpolitik",
-      "title": "V-topp: Bättre med en högerregering än att S driver högerpolitik",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-11-28",
-      "author": "Molly Karlsson Inde",
-      "commentator": "",
-      "summary": "Nooshi Dadgostar lovar att göra sitt yttersta i förhandlingar om Centerpartiet röstar nej till Kristersson. Men kravet på ministerposter står fast, säger V-ledamoten Jonas Lindberg. – Just nu är det bättre med en högerregering som bedriver högerpolitik än att Magda ska göra det. Men det bästa är en fyrpartiregering där vi alla kompromissar, säger han.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-11-28 15:02\nArtikelns ursprungsadress: https://www.dn.se/sverige/v-battre-med-en-hogerregering-an-att-s-driver-hogerpolitik/\nNooshi Dadgostar lovar att göra sitt yttersta i förhandlingar om Centerpartiet röstar nej till Kristersson. Men kravet på ministerposter står fast, säger V-ledamoten Jonas Lindberg.\n– Just nu är det bättre med en högerregering som bedriver högerpolitik än att Magda ska göra det. Men det bästa är en fyrpartiregering där vi alla kompromissar, säger han.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nPå ett frukostmöte arrangerat av ABF med Nooshi Dadgostar och V-ledamoten Jonas Lindberg säger de båda att Vänsterpartiet har förhandlat och kompromissat.\nDet till skillnad från Magdalena Andersson (S) som sagt att Vänsterpartiet inte har velat diskutera sakfrågor i förhandlingarna.\n– Det är helt fel. Vi är Sveriges mest kompromissvilliga parti, säger Nooshi Dadgostar.\nEnligt Dadgostar har ministerkravet handlat om att det måste bli skillnad i svensk politik.\n– Vill man att någon ska släppa något jättecentralt måste man ge ett stort bud till den.\nV-ledaren menar att någon sådan omfattande vänsterpolitik inte har lagts fram. Samtidigt säger att hon att hon när som helst är beredd att sätta sig ner för att förhandla, om C säger nej till Ulf Kristerssons (M) regeringsalternativ.\n– Vi ska göra vårt yttersta för att det ska bli bra för alla partier. Det lovar vi. Gå inte till de högerextrema, säger Dadgostar.\nHon tror att ledningen lobbat för en högerregering sedan första början:\n– Det går inte att utesluta att partiledningen har agerat på ett sådant sätt så man har underlättat att gå högerut. Kanske var det redan vid valet av partiledningen en inriktning som de hade bestämt sig för. Det är hela vår bild.\nDadgostar säger att det hade varit bättre om de rödgröna partierna hade förberett sig bättre inför valrörelsen. Enligt henne kallade Vänsterpartiet de andra rödgröna partierna till samtal före valet, som varken S eller C har velat medverka vid.\n– C har inte tillåtit sina riksdagsledamöter att prata med oss, säger hon och fortsätter:\n– Det är tråkigt. Jag tror att det finns centerpartister som mycket väl kan komma överens med oss.\nEnligt Dadgostar har S antagligen väntat in valresultatet för att se om det exempelvis går att samarbeta med KD i stället.\nInför mötet ger Jonas Lindberg sin syn på C-ledarens beslut:\n– Det bekräftar vår bild av att Elisabeth Thand Ringqvist har velat göra det här ganska länge. Egentligen i strid mot vad hennes parti har sagt. Och nu har hon nästan satt dem i en gisslansituation inför imorgon, att om de inte röstar för Kristersson på måndag så avgår hon.\nLindberg menar att pressen på Vänsterpartiet är ett sätt för Centerpartiet att flytta fokus från att ”de själva äger beslutet”.\nMen vilken regering tror du hade drivit den bästa politiken: en Kristerssonregering som den som ligger på bordet nu, eller en regering där S, C och MP får stöd av er?\n– Det har ju varit ett förslag att vi ska vara ett stödparti till en sådan. Förutsättningen för det har varit att Centerpartiets ekonomiska politik egentligen ska vara hela det som dominerar inriktningen. Och då får vi två högerblock i svensk politik.\n– Ja, just nu är det bättre med en högerregering som bedriver högerpolitik än att Magda ska göra det. Men det bästa är en fyrpartiregering där vi alla kompromissar.\nEnligt Jonas Lindberg kommer V inte att släppa ministerkravet.\nMagdalena Andersson (S) kommenterar Dadgostars uttalande genom att säga att hon kommer att fortsätta kämpa för att förverkliga en politisk inriktning som svenskarna röstade för i valet:\n”Om Centerpartiet imorgon säger nej till en Tidö 2-regering så kommer jag göra allt som står i min makt för att hitta en väg framåt och säkerställa att en fjärde omröstning inte slutar i extraval. I det läget kan nya möjligheter öppnas. Vi kan fortfarande ta Sverige i en annan riktning, bort från Sverigedemokraternas dominerande ställning”, skriver Andersson.\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nOron inom S: ”Vi närmar oss en mycket allvarlig kris”\nStatsvetare: Då bör C-politiker lämna sina uppdrag\nStatsvetare: Hotet om extraval kommer hänga även över en ny regering",
+      "summary": "Klockan 13 i dag ska Centerpartiet ta ställning till om partiet kan ingå i en borgerlig regering. På lördagskvällen hade ja-sidan övertaget.",
+      "fulltext": "Klockan 13 i dag inleds Centerpartiets möte där de ska ta ställning till om partiet kan ingå i en borgerlig regering. På lördagskvällen hade ja-sidan övertaget.\nCenterpartiets framtida riktning avgörs under söndagen. Partiets 59 ombud ska samlas klockan 13 i Stockholmsområdet för att rösta i förtroenderådets omröstning, enligt SVT:s uppgifter.\nFrågan är om partiet ska följa partiledningens linje och rösta ja till Ulf Kristersson (M) som statsminister och en borgerlig minoritetsregering bestående av M, L, KD och C – eller säga nej.\nIn i det sista ser det ut att bli jämnt, med flera osäkra ombud. Men på lördagskvällen hade ja-sidan övertaget, enligt uppgifter till SVT.\nC-ledaren Elisabeth Thand Ringqvist har gjort klart internt att hon avgår om partiets förtroenderåd säger nej till att släppa fram Ulf Kristersson, enligt uppgifter till SVT .\nUnder lördagskvällen publicerade Centerpartiets partiledare Thand Ringqvist en video i sociala medier . Där uppmanade hon medlemmarna att hålla ihop och visa varandra respekt.\n– I över två månader har vi försökt hitta en väg framåt för att få Magdalena Andersson vald till statsminister. Men Vänsterpartiet har blockerat det och gjort det helt omöjligt. Det betyder att jag vill att vi röstar ja till Ulf Kristersson som statsminister, säger Thand Ringqvist.\nMötet hålls på en plats i Stockholmsområdet.\nFörtroenderådet är Centerpartiets högsta beslutande organ mellan partistämmor. Totalt utses 59 ombud.\n50 ombud utses av partidistrikten. Alla distrikt är garanterade ett ombud, därefter fördelas platserna efter distriktens storlek, enligt Centerpartiets stadgar.\nUtöver det har Centerkvinnorna, Centerpartiets Ungdomsförbund, Centerstudenter samt partistyrelsen två ombud vardera. Även partiordförande ingår i förtroenderådet.\nLedamöter i partistyrelsen samt riksdagsledamöter har rätt att närvara och yttra sig när förtroenderådet sammanträder.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "ministerpost",
+        "regeringsfråg",
         "Centerpartiet"
       ],
-      "first_seen": "2026-11-28T14:03:20.055160+00:00"
+      "first_seen": "2026-11-29T06:02:24.621175+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9352266",
+      "title": "Spansk väljare: För mycket drama i valrörelsen",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-11-29",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Mycket står på spel i Spanien när landet går till val på söndagen, cirka 39 miljoner människor är röstberättigade. ”Det var intensiv debatt på slutet, med anklagelser och gräl. Partierna borde hitta en medelväg för Spaniens framtid istället för att skapa så mycket drama i tv”, anser väljaren Pablo i Malaga. Vox-politikern Juan Carlos Cuevas i kommunen Mijas hoppas på regeringsmakt och säger till Ekot att partiets krav då är skärpt migration, skattesänkningar och fler boenden i allmännyttan.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9352266'",
+      "matched_terms": [
+        "regeringsmakt"
+      ],
+      "first_seen": "2026-11-29T06:02:24.621175+00:00"
+    },
+    {
+      "url": "https://www.svd.se/a/GPa1gB/daniel-suhonen-v-ska-tala-ur-skagget",
+      "title": "”V står i dörröppningen med armarna i kors”",
+      "source": "SvD Ledare",
+      "kind": "kommentar",
+      "published": "2026-11-28",
+      "author": "Erica Treijs",
+      "commentator": "",
+      "summary": "Avgörandet närmar sig i den långdragna regeringsbildningen. Läget verkar fortsatt låst, även om…",
+      "fulltext": "Avgörandet närmar sig i den långdragna regeringsbildningen. Läget verkar fortsatt låst, även om små förändringar kan skönjas. S-debattören Daniel Suhonen tycker att V ska ”tala ur skägget”.\nNär Nooshi Dadgostar tar plats på scenen under Socialistiskt forum på ABF i Stockholm på lördagen är åhörarplatserna mer än fulla. Människor står i klasar längs väggarna när vänsterledaren tar till orda om partiets förhandlingsbenägenhet.\n– Jag skulle säga att Vänsterpartiet är Sveriges mest kompromissvilliga parti genom historien, säger hon.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "regeringsbildning"
+      ],
+      "first_seen": "2026-11-29T06:02:24.621175+00:00"
+    },
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/sd-viktigaste-partiet-att-motverka-for-c-valjare",
+      "title": "SD viktigaste partiet att motverka för C-väljare",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-11-28",
+      "author": "Hedda Berglund",
+      "commentator": "",
+      "summary": "Centerpartiet är det parti där störst andel väljare uppger att de röstade för att motverka andra partier. Nästan alla C-väljare som fick följdfrågan om vilka partier de ville motverka pekade i första hand ut Sverigedemokraterna. Det visar opublicerade siffror från Indikator Opinion som läckt till SVT från en annan källa.",
+      "fulltext": "Centerpartiet är det parti där störst andel väljare uppger att de röstade för att motverka andra partier. Nästan alla C-väljare som fick följdfrågan om vilka partier de ville motverka pekade i första hand ut Sverigedemokraterna.\nDet visar opublicerade siffror från Indikator Opinion som läckt till SVT från en annan källa.\nSVT Nyheter har tagit del av uppgifter ur en eftervalsundersökning som Indikator Opinion genomfört den 14–24 september 2026. Resultaten säljs till organisationer som vill analysera väljarnas beteende. SVT har fått siffrorna från en annan källa än opinionsinstitutet.\nI undersökningen fick väljarna bland annat frågan: ”Vad vägde tyngst för dig när du valde parti?”\nDe fick välja mellan fyra svarsalternativ: att rösta för ett eller flera partier de tycker mycket bra om, att motverka ett eller flera partier de tycker mycket dåligt om, att båda motiven vägde ungefär lika tungt eller att de inte visste.\nBland Centerpartiets väljare var det 43 procent som svarade att det vägde tyngst att motverka ett eller flera partier som de tycker mycket dåligt om. Det är den högsta andelen bland riksdagspartierna. Ytterligare 33 procent svarade att båda motiven vägde ungefär lika tungt.\nNärmast efter kommer Socialdemokraterna. Där svarade 32 procent att det vägde tyngst att motverka andra partier, medan 31 procent uppgav att båda motiven vägde ungefär lika tungt.\nDe väljare som uppgav att de röstade för att motverka andra partier, eller att det vägde ungefär lika tungt som att rösta på ett parti de tycker mycket om, fick en följdfråga om vilka partier de framför allt ville motverka.\nBland C-väljarna i den gruppen pekade 97 procent ut Sverigedemokraterna. 45 procent ville motverka Vänsterpartiet. Runt 10 procent pekade ut KD, M och L. Det gick att ange flera partier.\nÄven bland S-väljarna var motståndet mot SD tydligt. Av de väljare som fick följdfrågan om vilka partier de ville motverka pekade 94 procent ut Sverigedemokraterna. 35 procent ville motverka Moderaterna och 31 procent Kristdemokraterna.\nSamma mönster syns bland Vänsterpartiets och Miljöpartiets väljare. Även där var Sverigedemokraterna det parti som flest ville motverka, följt av Kristdemokraterna.\nBland Tidöpartiernas väljare var det i stället Vänsterpartiet, följt av Miljöpartiet, som flest ville motverka.\nFör Kristdemokraternas väljare var det vanligast att uppge att de framför allt röstade på ett eller flera partier som de tycker mycket bra om. Det svarade 58 procent. Bland Moderaternas väljare var andelen 56 procent.\nEnkäten har genomförts av Indikator opinion under perioden 14-24 september 2026. Totalt deltog drygt 17 000 svenska väljare i undersökningen. Huvuddelen av datainsamlingen genomfördes inom ramen för Indikators slumpmässigt rekryterade Sverigepanel, där deltagarfrekvensen bland inbjudna panelister var 48 procent.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "Centerpartiet",
+        "Sverigedemokraterna"
+      ],
+      "first_seen": "2026-11-29T06:02:24.621175+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9352213",
+      "title": "Korruption och missnöje ger högern hopp i Barcelona",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-11-28",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Högerpartiet Partido Popular ser ut att bli en av vinnarna i det spanska valet – och satsar hårt på Barcelona, där socialisterna länge haft starkt stöd. Partiledaren Alberto Núñez Feijóo har både inlett och avslutat sin kampanj i Barcelonas förorter, ett område som kan bli avgörande om högern ska vinna fler mandat till kongressen. Partiet hoppas locka över missnöjda socialistväljare med budskap om förändring, korruption och bristande styre under premiärminister Pedro Sánchez.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9352213'",
+      "matched_terms": [
+        "partiledar"
+      ],
+      "first_seen": "2026-11-29T06:02:24.621175+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9352214",
+      "title": "Åkesson om inflytandedebatten: Ett tröttmösseargument",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-11-28",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Jimmie Åkesson avfärdar debatten om Sverigedemokraternas inflytande inför måndagens statsministeromröstning om Ulf Kristersson. Frågan diskuteras flitigt inom Centerpartiet, men Åkesson menar att det är väljarna, inte andra partier, som ger SD inflytande. I lördagens tal kallar han resonemanget ett ”tröttmösseargument” och pekar på vad han anser krävs för att ändra de parlamentariska förutsättningarna. Samtidigt hävdar han att det är sannolikt att Kristersson blir statsminister.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9352214'",
+      "matched_terms": [
+        "statsminister",
+        "Centerpartiet",
+        "Sverigedemokraterna"
+      ],
+      "first_seen": "2026-11-29T06:02:24.621175+00:00"
+    },
+    {
+      "url": "https://www.dn.se/sverige/sa-stor-blir-sds-makt-med-en-borgerlig-regering",
+      "title": "Så stor blir SD:s makt med en borgerlig regering",
+      "source": "DN Nyheter",
+      "kind": "nyhet",
+      "published": "2026-11-28",
+      "author": "Frida Bergkvist",
+      "commentator": "",
+      "summary": "Centerpartiet vill samarbeta brett, medan Sverigedemokraterna siktar på en vågmästarroll. Frågan är hur stort partiets inflytande blir med en borgerlig regering. – I samma ögonblick som SD slutar tolerera regeringen är den i en väldigt utsatt position, säger statsvetaren Tommy Möller.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-11-29 07:01\nArtikelns ursprungsadress: https://www.dn.se/sverige/sa-stor-blir-sds-makt-med-en-borgerlig-regering/\nCenterpartiet vill samarbeta brett, medan Sverigedemokraterna siktar på en vågmästarroll.\nFrågan är hur stort partiets inflytande blir med en borgerlig regering.\n– I samma ögonblick som SD slutar tolerera regeringen är den i en väldigt utsatt position, säger statsvetaren Tommy Möller.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nCenterpartiet står inför ett vägval den här helgen: förhandla på nytt med de rödgröna eller rösta för en minoritetsregering med Ulf Kristersson som statsminister.\nKristerssons tilltänka regering samlar tillsammans 136 mandat, det vill säga långt ifrån de 175 som krävs för majoritet i riksdagen. Samarbeten med andra partier är alltså nödvändigt.\nKritiker menar att regeringen gör sig beroende av SD.\n– Man säger att regeringen sitter på Sverigedemokraternas nåder. Det är korrekt i den meningen att regeringen tillkommer, eftersom Sverigedemokraterna tolererar den. I samma ögonblick som Sverigedemokraterna slutar tolerera regeringen är den i en väldigt utsatt position, säger Tommy Möller, statsvetare på Stockholms universitet.\nEn del av kritiken handlar om att Sverigedemokraterna skulle kunna utpressa regeringen.\n– Man kan tänka sig att man väcker en misstroendeförklaring. Men för att det ska gå igenom så krävs det att Socialdemokraterna och ytterligare något parti röstar för, säger Tommy Möller.\nMisstroendeförklaringen mot dåvarande statsminister Stefan Löfven 2021 väcktes av Sverigedemokraterna, men stöttades av Kristdemokraterna, Moderaterna – och Vänsterpartiet.\nFrågan är vad som skulle hända då. En ny regeringskris, nya sonderingsuppdrag och talmansrundor är ett alternativ.\n– Då tappar SD kontrollen över utvecklingen. Man ska nog inte överdriva risken, säger Möller.\nDen kanske viktigaste frågan för regeringen är budgeten. Om de rödgröna lägger fram egen budget, krävs SD:s stöd för att regeringens budget ska gå igenom.\nEn dansk modell där budgeten kan förhandlas i olika delar, som bland andra C-toppen Emma Ytterell förespråkat, är inte tillämpbar med den budgetprocess som gäller sedan 90-talet.\n– Det är klart att det finns ett beroendeförhållande till SD, men inte i varenda fråga. I de allra flesta frågor som regeringen tar fram lagförslag för råder det ganska bred enighet i från början, säger Möller.\nEnergi och minskade utsläpp är frågor där regeringen skulle kunna söka stöd hos S.\n– I välfärdsfrågor kan man tänka sig att det kan finnas beröringspunkter. Skattepolitik blir svårt. Frågor som rör skogspolitik eller strandskydd är de nog inte jättepigga på, särskilt inte Miljöpartiet och Vänsterpartiet. Där är det lättare att få med sig Sverigedemokraterna.\nI morgon söndag ska Centerpartiets förtroenderåd ta ställning till Kristerssonlinjen. Partiet är splittrat på högsta nivå. C-toppen Martin Ådahl uppges ha gått emot sin partiledare.\n– Sverigedemokraterna har själva sagt att de gör det här för att få maximalt inflytande, då ska man nog lyssna på det, säger Martin Ådahl, om att SD går i opposition, säger han till SVT:s Aktuellt.\nHanna Mattson Wageius, röstade i partistyrelsen för en Kristerssonregering.\n– Det finns många andra partier i den här riksdagen som det går att samarbeta med. 20 år i politiken har lärt mig att politiska partier vill ha inflytande, så erbjuder man ett sådant inflytande är det svårt att tacka nej. Jag är rätt övertygad om att S inte vill stå och sura i ett hörn en hel mandatperiod, säger hon till SVT.\nEnkät: Kommer du rösta om det blir extraval?\nRysare väntar vid C:s ödesbeslut: ”Fler kan övertygas”\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nStatsvetare: Hårt kalla kursändringen inom C för lögn\nBeskeden från C-distrikten – timmarna före ödesmötet\nÅkesson kan fälla Kristerssonregering: ”Måste vi kunna vara beredda att göra”",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "vågmästar",
+        "Centerpartiet",
+        "Sverigedemokraterna"
+      ],
+      "first_seen": "2026-11-29T06:02:24.621175+00:00"
     }
   ]
 }
