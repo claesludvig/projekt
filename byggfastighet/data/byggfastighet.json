@@ -1,8 +1,8 @@
 {
-  "genererad": "2026-11-23T05:35:25+00:00",
-  "datum": "2026-11-23",
-  "data_t_o_m": "2026-11-22",
-  "vecka": 48,
+  "genererad": "2026-11-30T05:35:55+00:00",
+  "datum": "2026-11-30",
+  "data_t_o_m": "2026-11-29",
+  "vecka": 49,
   "ar": {
     "0y": "2026",
     "+1y": "2027"
@@ -23,46 +23,46 @@
         {
           "namn": "Byggindex",
           "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 117.2,
+          "datum": "2026-11-27",
+          "senast": 117.51,
           "forandring": {
-            "1d": -2.94,
-            "2d": -3.01,
-            "3d": -3.94,
-            "1v": -4.57,
-            "2v": 0.66,
-            "1m": 4.11,
-            "3m": 6.25
+            "1d": 1.47,
+            "2d": 3.71,
+            "3d": 3.03,
+            "1v": 4.16,
+            "2v": -0.59,
+            "1m": 6.38,
+            "3m": 8.13
           }
         },
         {
           "namn": "Fastighetsindex",
           "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 95.3,
+          "datum": "2026-11-27",
+          "senast": 101.5,
           "forandring": {
-            "1d": -0.79,
-            "2d": -2.48,
-            "3d": -2.41,
-            "1v": -3.42,
-            "2v": -3.24,
-            "1m": 5.92,
-            "3m": -3.75
+            "1d": 1.63,
+            "2d": 3.94,
+            "3d": 6.74,
+            "1v": 8.33,
+            "2v": 4.61,
+            "1m": 11.93,
+            "3m": 4.45
           }
         },
         {
           "namn": "OMXS30",
           "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 3175.06,
+          "datum": "2026-11-27",
+          "senast": 3297.69,
           "forandring": {
-            "1d": -2.51,
-            "2d": -2.49,
-            "3d": -3.42,
-            "1v": -5.42,
-            "2v": -2.84,
-            "1m": -2.13,
-            "3m": -3.56
+            "1d": 1.42,
+            "2d": 3.44,
+            "3d": 2.6,
+            "1v": 3.86,
+            "2v": -1.76,
+            "1m": 0.93,
+            "3m": -1.01
           }
         }
       ]
@@ -74,119 +74,119 @@
           "namn": "Skanska",
           "ticker": "SKA-B.ST",
           "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 293.8,
-          "borsvarde_mdkr": 121.6,
+          "datum": "2026-11-27",
+          "senast": 306.3,
+          "borsvarde_mdkr": 126.7,
           "forandring": {
-            "1d": -2.94,
-            "2d": -2.84,
-            "3d": -3.48,
-            "1v": -3.99,
-            "2v": 1.84,
-            "1m": 8.13,
-            "3m": 8.41
-          }
-        },
-        {
-          "namn": "NCC",
-          "ticker": "NCC-B.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 184.2,
-          "borsvarde_mdkr": 18.1,
-          "forandring": {
-            "1d": -3.21,
-            "2d": -4.46,
-            "3d": -5.25,
-            "1v": -4.01,
-            "2v": -1.39,
-            "1m": 3.95,
-            "3m": 5.08
-          }
-        },
-        {
-          "namn": "Peab",
-          "ticker": "PEAB-B.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 96.35,
-          "borsvarde_mdkr": 26.9,
-          "forandring": {
-            "1d": -2.63,
-            "2d": -2.87,
-            "3d": -2.48,
-            "1v": -2.73,
-            "2v": 1.85,
-            "1m": 1.8,
-            "3m": 0.89
-          }
-        },
-        {
-          "namn": "Bravida",
-          "ticker": "BRAV.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 141.0,
-          "borsvarde_mdkr": 28.6,
-          "forandring": {
-            "1d": -3.29,
-            "2d": -2.76,
-            "3d": -6.62,
-            "1v": -8.14,
-            "2v": -1.61,
-            "1m": -2.35,
-            "3m": 4.21
-          }
-        },
-        {
-          "namn": "Instalco",
-          "ticker": "INSTAL.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 40.5,
-          "borsvarde_mdkr": 10.9,
-          "forandring": {
-            "1d": -3.53,
-            "2d": -3.48,
-            "3d": -4.3,
-            "1v": -7.24,
-            "2v": -2.97,
-            "1m": -4.75,
-            "3m": 9.93
-          }
-        },
-        {
-          "namn": "JM",
-          "ticker": "JM.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 123.3,
-          "borsvarde_mdkr": 8.0,
-          "forandring": {
-            "1d": -1.91,
-            "2d": -3.52,
-            "3d": -3.82,
-            "1v": -5.15,
-            "2v": -2.61,
-            "1m": -7.85,
-            "3m": -0.88
+            "1d": 1.19,
+            "2d": 3.13,
+            "3d": 2.61,
+            "1v": 4.25,
+            "2v": 0.1,
+            "1m": 10.1,
+            "3m": 11.22
           }
         },
         {
           "namn": "Bonava",
           "ticker": "BONAV-B.ST",
           "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 7.37,
-          "borsvarde_mdkr": 2.4,
+          "datum": "2026-11-27",
+          "senast": 7.95,
+          "borsvarde_mdkr": 2.6,
           "forandring": {
-            "1d": -0.81,
-            "2d": -0.94,
-            "3d": -0.54,
-            "1v": -1.73,
-            "2v": -3.41,
-            "1m": -15.09,
-            "3m": -25.1
+            "1d": -0.25,
+            "2d": 6.0,
+            "3d": 6.85,
+            "1v": 7.87,
+            "2v": 6.0,
+            "1m": 7.72,
+            "3m": -20.82
+          }
+        },
+        {
+          "namn": "NCC",
+          "ticker": "NCC-B.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 191.8,
+          "borsvarde_mdkr": 18.8,
+          "forandring": {
+            "1d": 1.97,
+            "2d": 4.58,
+            "3d": 4.41,
+            "1v": 4.13,
+            "2v": -0.05,
+            "1m": 5.5,
+            "3m": 5.33
+          }
+        },
+        {
+          "namn": "Instalco",
+          "ticker": "INSTAL.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 42.62,
+          "borsvarde_mdkr": 11.5,
+          "forandring": {
+            "1d": 4.05,
+            "2d": 7.68,
+            "3d": 5.81,
+            "1v": 5.23,
+            "2v": -2.38,
+            "1m": 4.72,
+            "3m": 12.87
+          }
+        },
+        {
+          "namn": "Peab",
+          "ticker": "PEAB-B.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 99.9,
+          "borsvarde_mdkr": 28.1,
+          "forandring": {
+            "1d": 1.78,
+            "2d": 4.61,
+            "3d": 3.79,
+            "1v": 3.68,
+            "2v": 0.86,
+            "1m": 4.01,
+            "3m": 1.63
+          }
+        },
+        {
+          "namn": "JM",
+          "ticker": "JM.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 127.0,
+          "borsvarde_mdkr": 8.2,
+          "forandring": {
+            "1d": 0.4,
+            "2d": 3.0,
+            "3d": 4.35,
+            "1v": 3.0,
+            "2v": -2.31,
+            "1m": 1.28,
+            "3m": -2.83
+          }
+        },
+        {
+          "namn": "Bravida",
+          "ticker": "BRAV.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 146.3,
+          "borsvarde_mdkr": 29.7,
+          "forandring": {
+            "1d": 1.53,
+            "2d": 3.25,
+            "3d": 1.46,
+            "1v": 3.76,
+            "2v": -4.69,
+            "1m": -4.57,
+            "3m": 4.87
           }
         }
       ]
@@ -198,238 +198,238 @@
           "namn": "Catena",
           "ticker": "CATE.ST",
           "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 378.6,
-          "borsvarde_mdkr": 25.1,
+          "datum": "2026-11-27",
+          "senast": 423.2,
+          "borsvarde_mdkr": 28.1,
           "forandring": {
-            "1d": -0.73,
-            "2d": -2.32,
-            "3d": -2.52,
-            "1v": -3.52,
-            "2v": -1.71,
-            "1m": 12.28,
-            "3m": -2.47
-          }
-        },
-        {
-          "namn": "Balder",
-          "ticker": "BALD-B.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 50.76,
-          "borsvarde_mdkr": 58.7,
-          "forandring": {
-            "1d": -0.78,
-            "2d": -3.5,
-            "3d": -2.98,
-            "1v": -3.42,
-            "2v": -4.08,
-            "1m": 10.88,
-            "3m": -5.16
+            "1d": 1.58,
+            "2d": 4.96,
+            "3d": 8.62,
+            "1v": 11.78,
+            "2v": 7.85,
+            "1m": 20.23,
+            "3m": 9.02
           }
         },
         {
           "namn": "Sagax",
           "ticker": "SAGA-B.ST",
           "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 179.7,
-          "borsvarde_mdkr": 88.9,
+          "datum": "2026-11-27",
+          "senast": 193.9,
+          "borsvarde_mdkr": 95.9,
           "forandring": {
-            "1d": -1.1,
-            "2d": -2.86,
-            "3d": -2.6,
-            "1v": -3.85,
-            "2v": -3.02,
-            "1m": 8.71,
-            "3m": 6.96
+            "1d": 1.31,
+            "2d": 2.43,
+            "3d": 5.73,
+            "1v": 7.9,
+            "2v": 3.75,
+            "1m": 15.35,
+            "3m": 14.6
           }
         },
         {
-          "namn": "Pandox",
-          "ticker": "PNDX-B.ST",
+          "namn": "Balder",
+          "ticker": "BALD-B.ST",
           "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 168.4,
-          "borsvarde_mdkr": 32.8,
+          "datum": "2026-11-27",
+          "senast": 54.88,
+          "borsvarde_mdkr": 63.5,
           "forandring": {
-            "1d": -1.29,
-            "2d": -2.21,
-            "3d": -2.09,
-            "1v": -3.44,
-            "2v": -2.55,
-            "1m": 4.73,
-            "3m": -2.66
-          }
-        },
-        {
-          "namn": "Hufvudstaden",
-          "ticker": "HUFV-A.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 113.1,
-          "borsvarde_mdkr": 22.0,
-          "forandring": {
-            "1d": -0.7,
-            "2d": -1.74,
-            "3d": -1.91,
-            "1v": -2.92,
-            "2v": -4.07,
-            "1m": 3.57,
-            "3m": -6.22
-          }
-        },
-        {
-          "namn": "Dios",
-          "ticker": "DIOS.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 58.55,
-          "borsvarde_mdkr": 8.1,
-          "forandring": {
-            "1d": -0.26,
-            "2d": -0.93,
-            "3d": -1.01,
-            "1v": -1.6,
-            "2v": -0.76,
-            "1m": 3.54,
-            "3m": -11.15
-          }
-        },
-        {
-          "namn": "Castellum",
-          "ticker": "CAST.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 130.85,
-          "borsvarde_mdkr": 56.4,
-          "forandring": {
-            "1d": -0.8,
-            "2d": -2.13,
-            "3d": -2.02,
-            "1v": -2.86,
-            "2v": -3.25,
-            "1m": 3.52,
-            "3m": -1.62
-          }
-        },
-        {
-          "namn": "Wihlborgs",
-          "ticker": "WIHL.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 69.65,
-          "borsvarde_mdkr": 21.4,
-          "forandring": {
-            "1d": -0.36,
-            "2d": -2.45,
-            "3d": -3.26,
-            "1v": -4.33,
-            "2v": -4.0,
-            "1m": 2.96,
-            "3m": -11.56
-          }
-        },
-        {
-          "namn": "Wallenstam",
-          "ticker": "WALL-B.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 38.46,
-          "borsvarde_mdkr": 24.3,
-          "forandring": {
-            "1d": -0.41,
-            "2d": -1.54,
-            "3d": -1.03,
-            "1v": -1.74,
-            "2v": -2.68,
-            "1m": 2.56,
-            "3m": -6.47
-          }
-        },
-        {
-          "namn": "Atrium Ljungberg",
-          "ticker": "ATRLJ-B.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 21.4,
-          "borsvarde_mdkr": 13.5,
-          "forandring": {
-            "1d": -0.47,
-            "2d": -2.28,
-            "3d": -2.73,
-            "1v": -3.6,
-            "2v": -3.39,
-            "1m": 2.15,
-            "3m": -17.21
-          }
-        },
-        {
-          "namn": "Fabege",
-          "ticker": "FABG.ST",
-          "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 64.45,
-          "borsvarde_mdkr": 20.3,
-          "forandring": {
-            "1d": -0.08,
-            "2d": -1.6,
-            "3d": -1.6,
-            "1v": -3.16,
-            "2v": -2.94,
-            "1m": 1.74,
-            "3m": -14.75
+            "1d": 1.52,
+            "2d": 3.78,
+            "3d": 6.6,
+            "1v": 8.12,
+            "2v": 4.41,
+            "1m": 14.74,
+            "3m": 2.77
           }
         },
         {
           "namn": "Corem",
           "ticker": "CORE-B.ST",
           "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 2.02,
-          "borsvarde_mdkr": 2.3,
+          "datum": "2026-11-27",
+          "senast": 2.38,
+          "borsvarde_mdkr": 2.7,
           "forandring": {
-            "1d": -0.79,
-            "2d": -4.17,
-            "3d": -5.52,
-            "1v": -6.91,
-            "2v": -8.27,
-            "1m": -0.2,
-            "3m": -17.48
+            "1d": 3.83,
+            "2d": 8.76,
+            "3d": 15.5,
+            "1v": 18.02,
+            "2v": 9.86,
+            "1m": 13.63,
+            "3m": -4.79
           }
         },
         {
-          "namn": "Platzer",
-          "ticker": "PLAZ-B.ST",
+          "namn": "Wihlborgs",
+          "ticker": "WIHL.ST",
           "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 59.8,
-          "borsvarde_mdkr": 7.0,
+          "datum": "2026-11-27",
+          "senast": 77.05,
+          "borsvarde_mdkr": 23.7,
           "forandring": {
-            "1d": -0.83,
-            "2d": -2.92,
-            "3d": -3.7,
-            "1v": -4.63,
-            "2v": -5.68,
-            "1m": -2.76,
-            "3m": -18.64
+            "1d": 3.7,
+            "2d": 6.57,
+            "3d": 9.91,
+            "1v": 10.62,
+            "2v": 5.84,
+            "1m": 13.14,
+            "3m": -2.41
+          }
+        },
+        {
+          "namn": "Pandox",
+          "ticker": "PNDX-B.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 183.8,
+          "borsvarde_mdkr": 35.8,
+          "forandring": {
+            "1d": 1.32,
+            "2d": 4.2,
+            "3d": 6.74,
+            "1v": 9.14,
+            "2v": 5.39,
+            "1m": 12.35,
+            "3m": 5.75
+          }
+        },
+        {
+          "namn": "Wallenstam",
+          "ticker": "WALL-B.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 41.82,
+          "borsvarde_mdkr": 26.4,
+          "forandring": {
+            "1d": 1.16,
+            "2d": 3.98,
+            "3d": 7.18,
+            "1v": 8.74,
+            "2v": 6.85,
+            "1m": 12.3,
+            "3m": 4.34
+          }
+        },
+        {
+          "namn": "Fabege",
+          "ticker": "FABG.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 71.25,
+          "borsvarde_mdkr": 22.4,
+          "forandring": {
+            "1d": 2.59,
+            "2d": 7.71,
+            "3d": 10.21,
+            "1v": 10.55,
+            "2v": 7.06,
+            "1m": 10.98,
+            "3m": -2.8
+          }
+        },
+        {
+          "namn": "Atrium Ljungberg",
+          "ticker": "ATRLJ-B.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 23.45,
+          "borsvarde_mdkr": 14.8,
+          "forandring": {
+            "1d": 2.63,
+            "2d": 5.16,
+            "3d": 9.07,
+            "1v": 9.58,
+            "2v": 5.63,
+            "1m": 9.58,
+            "3m": -8.93
+          }
+        },
+        {
+          "namn": "Hufvudstaden",
+          "ticker": "HUFV-A.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 118.9,
+          "borsvarde_mdkr": 23.1,
+          "forandring": {
+            "1d": 1.28,
+            "2d": 2.94,
+            "3d": 4.57,
+            "1v": 5.13,
+            "2v": 2.06,
+            "1m": 8.19,
+            "3m": 0.17
+          }
+        },
+        {
+          "namn": "Dios",
+          "ticker": "DIOS.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 61.7,
+          "borsvarde_mdkr": 8.6,
+          "forandring": {
+            "1d": 0.98,
+            "2d": 3.61,
+            "3d": 5.11,
+            "1v": 5.38,
+            "2v": 3.7,
+            "1m": 8.15,
+            "3m": -4.86
           }
         },
         {
           "namn": "SBB",
           "ticker": "SBB-B.ST",
           "enhet": "pct",
-          "datum": "2026-11-20",
-          "senast": 2.09,
-          "borsvarde_mdkr": 4.1,
+          "datum": "2026-11-27",
+          "senast": 2.53,
+          "borsvarde_mdkr": 4.9,
           "forandring": {
-            "1d": -0.57,
-            "2d": -3.47,
-            "3d": -5.13,
-            "1v": -8.82,
-            "2v": -5.31,
-            "1m": -18.15,
-            "3m": -34.99
+            "1d": 2.72,
+            "2d": 7.76,
+            "3d": 13.21,
+            "1v": 21.07,
+            "2v": 10.39,
+            "1m": 5.33,
+            "3m": -18.32
+          }
+        },
+        {
+          "namn": "Platzer",
+          "ticker": "PLAZ-B.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 64.6,
+          "borsvarde_mdkr": 7.5,
+          "forandring": {
+            "1d": 1.73,
+            "2d": 4.7,
+            "3d": 8.03,
+            "1v": 8.03,
+            "2v": 3.03,
+            "1m": 5.21,
+            "3m": -10.65
+          }
+        },
+        {
+          "namn": "Castellum",
+          "ticker": "CAST.ST",
+          "enhet": "pct",
+          "datum": "2026-11-27",
+          "senast": 137.45,
+          "borsvarde_mdkr": 57.3,
+          "forandring": {
+            "1d": 1.25,
+            "2d": 2.88,
+            "3d": 4.21,
+            "1v": 5.04,
+            "2v": 2.04,
+            "1m": 2.73,
+            "3m": 2.96
           }
         }
       ]
@@ -441,14 +441,14 @@
           "namn": "Styrränta",
           "serie": "SECBREPOEFF",
           "enhet": "bp",
-          "datum": "2026-11-20",
+          "datum": "2026-11-27",
           "senast": 2.0,
           "forandring": {
             "1d": 0.0,
             "2d": 0.0,
             "3d": 0.0,
             "1v": 0.0,
-            "2v": 25.0,
+            "2v": 0.0,
             "1m": 25.0,
             "3m": 25.0
           }
@@ -457,64 +457,64 @@
           "namn": "Stat 2Y",
           "serie": "SEGVB2YC",
           "enhet": "bp",
-          "datum": "2026-11-20",
-          "senast": 2.662,
+          "datum": "2026-11-27",
+          "senast": 2.69,
           "forandring": {
-            "1d": -9.9,
-            "2d": -7.7,
-            "3d": -8.5,
-            "1v": -9.4,
-            "2v": 5.6,
-            "1m": -9.4,
-            "3m": 26.5
+            "1d": 0.5,
+            "2d": 6.2,
+            "3d": 5.0,
+            "1v": 2.8,
+            "2v": -6.6,
+            "1m": -6.2,
+            "3m": 19.8
           }
         },
         {
           "namn": "Stat 5Y",
           "serie": "SEGVB5YC",
           "enhet": "bp",
-          "datum": "2026-11-20",
-          "senast": 2.813,
+          "datum": "2026-11-27",
+          "senast": 2.797,
           "forandring": {
-            "1d": -10.2,
-            "2d": -9.5,
-            "3d": -10.5,
-            "1v": -11.5,
-            "2v": 4.3,
-            "1m": -18.7,
-            "3m": 8.7
+            "1d": -2.1,
+            "2d": 6.2,
+            "3d": 4.0,
+            "1v": -1.6,
+            "2v": -13.1,
+            "1m": -18.1,
+            "3m": 0.4
           }
         },
         {
           "namn": "Stat 10Y",
           "serie": "SEGVB10YC",
           "enhet": "bp",
-          "datum": "2026-11-20",
-          "senast": 3.004,
+          "datum": "2026-11-27",
+          "senast": 3.002,
           "forandring": {
-            "1d": -10.9,
-            "2d": -9.9,
-            "3d": -10.3,
-            "1v": -7.1,
-            "2v": 3.0,
-            "1m": -17.9,
-            "3m": -2.4
+            "1d": -1.3,
+            "2d": 7.4,
+            "3d": 4.7,
+            "1v": -0.2,
+            "2v": -7.3,
+            "1m": -15.4,
+            "3m": -6.6
           }
         },
         {
           "namn": "Bostadsobl. 2Y",
           "serie": "SEMB2YCACOMB",
           "enhet": "bp",
-          "datum": "2026-11-20",
-          "senast": 3.012,
+          "datum": "2026-11-27",
+          "senast": 2.986,
           "forandring": {
-            "1d": -8.2,
-            "2d": -7.1,
-            "3d": -6.6,
-            "1v": -6.3,
-            "2v": 8.0,
-            "1m": -13.0,
-            "3m": 30.3
+            "1d": -1.9,
+            "2d": 4.5,
+            "3d": 2.2,
+            "1v": -2.6,
+            "2v": -8.9,
+            "1m": -16.4,
+            "3m": 18.7
           }
         }
       ]
@@ -524,26 +524,26 @@
     "Fastighet": {
       "mot": "Stat 5Y",
       "korrelation": {
-        "1m": -0.42,
-        "3m": -0.48
+        "1m": -0.19,
+        "3m": -0.42
       },
-      "per_10bp_3m": -1.27
+      "per_10bp_3m": -1.19
     },
     "Bygg": {
       "mot": "Stat 5Y",
       "korrelation": {
-        "1m": 0.6,
-        "3m": -0.09
+        "1m": 0.61,
+        "3m": -0.05
       },
-      "per_10bp_3m": -0.23
+      "per_10bp_3m": -0.14
     }
   },
   "prognoser_bygg": [
     {
       "namn": "Bravida",
       "ticker": "BRAV.ST",
-      "borsvarde": 28633179495.0,
-      "nasta_rapport": "2026-10-23",
+      "borsvarde": 29701457650.960175,
+      "nasta_rapport": "2027-02-10",
       "0y": {
         "eps": 7.56356,
         "revidering": {
@@ -575,7 +575,7 @@
     {
       "namn": "NCC",
       "ticker": "NCC-B.ST",
-      "borsvarde": 18075543858.531036,
+      "borsvarde": 18821332381.468964,
       "nasta_rapport": "2027-02-03",
       "0y": {
         "eps": 6.245,
@@ -608,8 +608,8 @@
     {
       "namn": "Instalco",
       "ticker": "INSTAL.ST",
-      "borsvarde": 10884567456.0,
-      "nasta_rapport": "2026-10-23",
+      "borsvarde": 11454327243.178955,
+      "nasta_rapport": "2027-02-11",
       "0y": {
         "eps": 2.37533,
         "revidering": {
@@ -641,8 +641,8 @@
     {
       "namn": "Peab",
       "ticker": "PEAB-B.ST",
-      "borsvarde": 26926669496.466812,
-      "nasta_rapport": "2026-10-28",
+      "borsvarde": 28093325582.49922,
+      "nasta_rapport": "2027-02-03",
       "0y": {
         "eps": 8.36333,
         "revidering": {
@@ -674,7 +674,7 @@
     {
       "namn": "Skanska",
       "ticker": "SKA-B.ST",
-      "borsvarde": 121561089965.68494,
+      "borsvarde": 126733022190.68494,
       "nasta_rapport": "2027-01-29",
       "0y": {
         "eps": 16.63581,
@@ -707,8 +707,8 @@
     {
       "namn": "JM",
       "ticker": "JM.ST",
-      "borsvarde": 7953446968.853149,
-      "nasta_rapport": "2026-10-21",
+      "borsvarde": 8192114680.0,
+      "nasta_rapport": "2027-02-03",
       "0y": {
         "eps": 3.36333,
         "revidering": {
@@ -740,7 +740,7 @@
     {
       "namn": "Bonava",
       "ticker": "BONAV-B.ST",
-      "borsvarde": 2370344212.6534367,
+      "borsvarde": 2556884169.755728,
       "nasta_rapport": null,
       "0y": {
         "eps": 0.435,
@@ -773,9 +773,9 @@
   ],
   "kommande_rapporter": [],
   "grafer": {
-    "fastighet_mot_ranta": "https://raw.githubusercontent.com/claesludvig/projekt/main/byggfastighet/data/grafer/2026-11-23/fastighet_mot_ranta.png",
-    "bygg_mot_ranta": "https://raw.githubusercontent.com/claesludvig/projekt/main/byggfastighet/data/grafer/2026-11-23/bygg_mot_ranta.png",
-    "relativ_3m": "https://raw.githubusercontent.com/claesludvig/projekt/main/byggfastighet/data/grafer/2026-11-23/relativ_3m.png"
+    "fastighet_mot_ranta": "https://raw.githubusercontent.com/claesludvig/projekt/main/byggfastighet/data/grafer/2026-11-30/fastighet_mot_ranta.png",
+    "bygg_mot_ranta": "https://raw.githubusercontent.com/claesludvig/projekt/main/byggfastighet/data/grafer/2026-11-30/bygg_mot_ranta.png",
+    "relativ_3m": "https://raw.githubusercontent.com/claesludvig/projekt/main/byggfastighet/data/grafer/2026-11-30/relativ_3m.png"
   },
   "metod": "Kurser: Yahoo Finance. Räntor: Riksbanken (SWEA; Riksbanken publicerar inte swapräntor, bostadsobligationerna är närmaste mått på finansieringskostnaden). Sektorindexen är egna, börsvärdesviktade med dagens börsvärden, och inte Nasdaqs officiella index. Räntor i baspunkter, övrigt i procent. 1d–3d = handelsdagar, 1v–3m = kalenderdagar bakåt. Korrelation på dagliga förändringar. Räntekänslighet = sektorindexets rörelse i % per 10 bp högre Stat 5Y, senaste 3 månaderna. Vinstprognoser (analytikerkonsensus) bara för byggbolagen: fastighetsbolagens vinst per aktie domineras av värdeförändringar.",
   "anmarkningar": [],
