@@ -32,4 +32,6 @@ eller fler än 75 000 invånare.
 
 Staplad RD över beslutsåren 2017–2021 (skarp och fuzzy, faktisk region instrumenterad med
 regeln), placebo för 2011–2015, och event study för kommunerna som flyttades upp 2018.
-Utfall: påbörjade lägenheter i flerbostadshus per 1 000 inv. (kvartal). Figur: `figur_kausal.png`.
+Utfall: påbörjade lägenheter i flerbostadshus per 1 000 inv. (kvartal), samt färdigställda
+hyresrätter och bostadsrätter per år med difference-in-discontinuities mot 2011–2014.
+Figurer: `figur_kausal.png`, `figur_rd_fardigstallda.png`.

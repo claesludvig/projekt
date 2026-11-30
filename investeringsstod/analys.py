@@ -49,7 +49,18 @@ def utfall_fonster(kv: pd.DataFrame, b: pd.DataFrame, Y: int) -> pd.Series:
     return (s / b[Y - 1] * 1000).rename("y")
 
 
-def stapla(kv, b, reg, ar_lista, med_region: bool) -> pd.DataFrame:
+def utfall_ar(ar: pd.DataFrame, b: pd.DataFrame, Y: int, form: str) -> pd.Series:
+    """Färdigställda (flerbostadshus + småhus) per 1 000 inv. och år, Y+1 till Y+2.
+
+    Byggstart inom ett år från beslut och färdigställande inom två år från start
+    (8 § förordningen), så stödda projekt blir klara ungefär Y+1 till Y+3."""
+    q = ar[ar.ar.between(Y + 1, Y + 2)]
+    s = q.groupby("kommunkod")[[f"fardig_{form}_flerbo", f"fardig_{form}_smahus"]] \
+        .sum().sum(axis=1)
+    return (s / b[Y - 1] * 1000 / 2).rename("y")
+
+
+def stapla(kv, b, reg, ar_lista, med_region: bool, utfall=None) -> pd.DataFrame:
     kommuner = reg.kommunkod.unique()
     rader = []
     for Y in ar_lista:
@@ -59,7 +70,8 @@ def stapla(kv, b, reg, ar_lista, med_region: bool) -> pd.DataFrame:
             "tillv_5": (b[t] / b[t - 5] - 1).reindex(kommuner).values,
             "folkmangd": b[t].reindex(kommuner).values,
         })
-        d = d.merge(utfall_fonster(kv, b, Y), left_on="kommunkod", right_index=True)
+        y = utfall(Y) if utfall else utfall_fonster(kv, b, Y)
+        d = d.merge(y, left_on="kommunkod", right_index=True)
         d["Y"] = Y
         if med_region:
             r = reg[reg.beslutsar == Y][["kommunkod", "region"]]
@@ -164,6 +176,38 @@ def figur(stod, plac, est, sokvag):
     fig.savefig(sokvag)
 
 
+def binnad_rd(ax, d, farg, namn):
+    s = d[d.x.abs() <= 6].copy()
+    s["bin"] = np.floor(s.x) + 0.5
+    g = s.groupby("bin").y.mean()
+    ax.plot(g.index, g.values, "o", color=farg, label=namn, ms=5)
+    for sida in [s.x < 0, s.x >= 0]:
+        t = s[sida & (s.x.abs() <= 4)]
+        k = np.polyfit(t.x, t.y, 1)
+        xs = np.linspace(t.x.min(), t.x.max(), 20)
+        ax.plot(xs, np.polyval(k, xs), color=farg, lw=2)
+
+
+def figur_ar(hyr, hyr_p, br, br_p, sokvag):
+    fig, axs = plt.subplots(1, 2, figsize=(11, 4.3), dpi=150, sharey=True)
+    for ax, (s, p), titel in [(axs[0], (hyr, hyr_p), "Hyresrätter"),
+                              (axs[1], (br, br_p), "Bostadsrätter (undanträngning?)")]:
+        binnad_rd(ax, p, "#7a869a", "placebo, beslutsår 2011–2014")
+        binnad_rd(ax, s, "#c2185b", "under stödet, beslutsår 2017–2021")
+        ax.axvline(0, color="#333", lw=0.8, ls="--")
+        ax.set_title(titel, fontsize=10, loc="left")
+        ax.set_xlabel("befolkningstillväxt 5 år minus 5 %, procentenheter")
+        ax.spines[["top", "right"]].set_visible(False)
+    axs[0].set_ylabel("färdigställda lgh per 1 000 inv. och år,\n1–2 år efter beslut")
+    axs[0].legend(frameon=False, fontsize=8)
+    fig.text(0.01, 0.01, "Källa: SCB (BO0101A, BE0101), förordning 2016:881 7 §, egna "
+             "beräkningar. Flerbostadshus och småhus. Kommuner utanför storstads-FA "
+             "med < 75 000 inv. Punkter: medel per 1-procentsintervall.",
+             fontsize=7, color="#555")
+    fig.tight_layout(rect=(0, 0.04, 1, 1))
+    fig.savefig(sokvag)
+
+
 def main():
     kv, ar, reg = las()
     b = befolkning(ar)
@@ -182,6 +226,37 @@ def main():
             est, se, n, k, fs = rd(d, h, fz)
             extra = f"   första steg {fs[0]:.2f} (F={fs[1]:.0f})" if fs else ""
             print(f"{namn:28s}{h:4d}{est:11.2f}{se:7.2f}{n:6d}{k:10d}{extra}")
+
+    # Färdigställda per år och upplåtelseform. Placebo Y = 2011-2014 så att
+    # utfallsåren (t.o.m. 2016) ligger före de första stödda färdigställandena.
+    ars = {}
+    for form in ["hyresratt", "bostadsratt"]:
+        f = lambda Y, form=form: utfall_ar(ar, b, Y, form)
+        ars[form] = (stapla(kv, b, reg, range(2017, 2022), True, f),
+                     stapla(kv, b, reg[reg.beslutsar == 2017], range(2011, 2015), False, f))
+    print("\nSTAPLAD RD (färdigställda per 1 000 inv. och år, år Y+1 till Y+2)")
+    for form, (s, p) in ars.items():
+        print(f"{form}: medel i region 3 nära gränsen (-2..0): "
+              f"{s[s.x.between(-2, 0)].y.mean():.2f}")
+        print(f"{'':28s}{'h':>4s}{'skattning':>11s}{'se':>7s}{'obs':>6s}{'kommuner':>10s}")
+        for h in [2, 3, 4, 6]:
+            for namn, d, fz in [("ITT under stödet", s, False),
+                                ("Placebo 2011-2014", p, False),
+                                ("Fuzzy (faktisk region)", s, True)]:
+                est, se, n, k, _ = rd(d, h, fz)
+                print(f"{namn:28s}{h:4d}{est:11.2f}{se:7.2f}{n:6d}{k:10d}")
+    # Difference-in-discontinuities (Grembi m.fl. 2016): hoppet under stödet
+    # minus hoppet före. Tar bort en diskontinuitet som fanns oavsett stödet.
+    print("\nDIFFERENCE-IN-DISCONTINUITIES (färdigställda, under stödet minus placebo)")
+    for form, (s, p) in ars.items():
+        d = pd.concat([s.assign(P=1), p.assign(P=0)])
+        for h in [3, 4, 6]:
+            q = d[d.x.abs() <= h]
+            m = smf.ols("y ~ D*x*P + C(Y)", q).fit(
+                cov_type="cluster", cov_kwds={"groups": q.kommunkod})
+            print(f"{form:12s} h={h}  {m.params['D:P']:6.2f} (se {m.bse['D:P']:.2f})  "
+                  f"obs {len(q)}")
+    figur_ar(*ars["hyresratt"], *ars["bostadsratt"], DATA / "figur_rd_fardigstallda.png")
 
     est, did, did_se, nb, nk = event_study(kv, ar, reg)
     print(f"\nEVENT STUDY: {nb} kommuner upp 2018, {nk} aldrig region 2")

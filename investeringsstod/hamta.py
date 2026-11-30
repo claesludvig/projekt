@@ -100,16 +100,16 @@ def hamta_arspanel(koder: list[str]) -> pd.DataFrame:
     df = scb(tab, [
         {"code": "Region", "selection": {"filter": "item", "values": koder}},
         {"code": "Hustyp", "selection": {"filter": "item", "values": ["FLERBO", "SMÅHUS"]}},
-        {"code": "Upplatelseform", "selection": {"filter": "item", "values": ["1"]}},
+        {"code": "Upplatelseform", "selection": {"filter": "item", "values": ["1", "2"]}},
         {"code": "Tid", "selection": {"filter": "all", "values": ["*"]}},
     ])
-    df = df.pivot_table(index=["Region", "Tid"], columns="Hustyp", values="varde",
+    form = {"1": "hyresratt", "2": "bostadsratt"}
+    hus = {"FLERBO": "flerbo", "SMÅHUS": "smahus"}
+    df["serie"] = "fardig_" + df.Upplatelseform.map(form) + "_" + df.Hustyp.map(hus)
+    df = df.pivot_table(index=["Region", "Tid"], columns="serie", values="varde",
                         aggfunc="sum").reset_index()
     df.columns.name = None
-    return df.rename(columns={
-        "Region": "kommunkod", "Tid": "ar",
-        "FLERBO": "fardig_hyresratt_flerbo", "SMÅHUS": "fardig_hyresratt_smahus",
-    })
+    return df.rename(columns={"Region": "kommunkod", "Tid": "ar"})
 
 
 def hamta_folkmangd(koder: list[str]) -> pd.DataFrame:
