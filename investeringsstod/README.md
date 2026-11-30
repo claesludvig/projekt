@@ -27,3 +27,9 @@ eller fler än 75 000 invånare.
   2017–2020 bara kunde flyttas upp (spärrmodell). 2021 var den första översynen nedåt.
 - `figur_rd_5procent.png`: färdigställda hyresrätter per 1 000 inv. mot tillväxten 2011–2016
   runt gränsen, under stödet (2018–2023) och som placebo före (2010–2015).
+
+## Första kausala skattningar (`analys.py`)
+
+Staplad RD över beslutsåren 2017–2021 (skarp och fuzzy, faktisk region instrumenterad med
+regeln), placebo för 2011–2015, och event study för kommunerna som flyttades upp 2018.
+Utfall: påbörjade lägenheter i flerbostadshus per 1 000 inv. (kvartal). Figur: `figur_kausal.png`.

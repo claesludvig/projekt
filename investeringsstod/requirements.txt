@@ -1,3 +1,6 @@
 pandas>=2.0
 matplotlib>=3.8
 requests>=2.31
+linearmodels>=6.0
+statsmodels>=0.14
+numpy>=1.26
