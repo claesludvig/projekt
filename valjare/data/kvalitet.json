@@ -1,5 +1,5 @@
 {
- "skapad": "2026-11-29",
+ "skapad": "2026-11-30",
  "status": "varning",
  "antal": {
   "ok": 207,
@@ -1035,8 +1035,8 @@
    "id": "redaktionsfloden",
    "beskrivning": "Redaktionernas nyhetsflöden",
    "status": "ok",
-   "detalj": "14274 artiklar i 7 flöden",
-   "varde": 14274.0
+   "detalj": "14506 artiklar i 7 flöden",
+   "varde": 14506.0
   },
   {
    "grupp": "aktualitet",
@@ -1051,8 +1051,8 @@
    "id": "riksdag_dokument",
    "beskrivning": "Riksdagens dokument",
    "status": "ok",
-   "detalj": "senaste dokument 2026-11-20, 9 dagar sedan",
-   "varde": 9.0
+   "detalj": "senaste dokument 2026-11-30, 0 dagar sedan",
+   "varde": 0.0
   },
   {
    "grupp": "volym",
@@ -1363,16 +1363,16 @@
    "id": "rader_riksdag_dokument",
    "beskrivning": "Tabell riksdag_dokument",
    "status": "ok",
-   "detalj": "7442 rader (förra 7442)",
-   "varde": 7442.0
+   "detalj": "7447 rader (förra 7442)",
+   "varde": 7447.0
   },
   {
    "grupp": "volym",
    "id": "rader_riksdag_beslut",
    "beskrivning": "Tabell riksdag_beslut",
    "status": "ok",
-   "detalj": "8297 rader (förra 8297)",
-   "varde": 8297.0
+   "detalj": "8305 rader (förra 8297)",
+   "varde": 8305.0
   },
   {
    "grupp": "volym",
@@ -1427,8 +1427,8 @@
    "id": "rader_media_foljare",
    "beskrivning": "Tabell media_foljare",
    "status": "ok",
-   "detalj": "3008 rader (förra 2962)",
-   "varde": 3008.0
+   "detalj": "3052 rader (förra 3008)",
+   "varde": 3052.0
   },
   {
    "grupp": "volym",
@@ -1443,16 +1443,16 @@
    "id": "rader_media_omnamnanden",
    "beskrivning": "Tabell media_omnamnanden",
    "status": "ok",
-   "detalj": "560 rader (förra 560)",
-   "varde": 560.0
+   "detalj": "616 rader (förra 560)",
+   "varde": 616.0
   },
   {
    "grupp": "volym",
    "id": "rader_media_google_nyheter",
    "beskrivning": "Tabell media_google_nyheter",
    "status": "ok",
-   "detalj": "1086 rader (förra 1077)",
-   "varde": 1086.0
+   "detalj": "1096 rader (förra 1086)",
+   "varde": 1096.0
   },
   {
    "grupp": "volym",
@@ -1643,7 +1643,7 @@
    "id": "voteringar_349",
    "beskrivning": "Varje votering räknar alla 349 ledamöter",
    "status": "ok",
-   "detalj": "100.0 % av 8297 voteringar har 340–349 röster inklusive frånvaro",
+   "detalj": "100.0 % av 8305 voteringar har 340–349 röster inklusive frånvaro",
    "varde": 100.0
   },
   {

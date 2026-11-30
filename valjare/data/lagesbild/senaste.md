@@ -1,6 +1,6 @@
-# Lägesbild vecka 48 2026
+# Lägesbild vecka 49 2026
 
-Skapad 2026-11-29 ur Polisens, SCB:s och Riksbankens senaste siffror. Statusen jämför den senaste förändringen med seriens egen historik; den säger inte varför något har hänt och inte om det är bra eller dåligt.
+Skapad 2026-11-30 ur Polisens, SCB:s och Riksbankens senaste siffror. Statusen jämför den senaste förändringen med seriens egen historik; den säger inte varför något har hänt och inte om det är bra eller dåligt.
 
 ## Ovanlig utveckling
 
@@ -16,7 +16,7 @@ Skapad 2026-11-29 ur Polisens, SCB:s och Riksbankens senaste siffror. Statusen j
 
 ## Inom det vanliga
 
-- **Styrräntan (%)**: November 2026: 1,9 %. +0,1 procentenheter mot ett år tidigare. _Källa: Riksbanken._
+- **Styrräntan (%)**: November 2026: 1,9 %. +0,2 procentenheter mot ett år tidigare. _Källa: Riksbanken._
 - **KPIF, 12-månadersförändring (%)**: Oktober 2026: 1,1 %. −2,0 procentenheter mot ett år tidigare. Mål: 2,0 (Riksbankens inflationsmål (KPIF)). _Källa: SCB TAB6590._
 - **El, prisförändring 12 mån (%)**: Oktober 2026: 14,3 %. −7,5 procentenheter mot ett år tidigare. _Källa: SCB KPI/KPIF._
 - **Beviljade uppehållstillstånd, skydd**: Augusti 2026: 882. Senaste tolv månaderna: 11 983 (året innan 12 527). De tre senaste månaderna: −22 % mot samma månader i fjol. _Källa: Migrationsverket._
