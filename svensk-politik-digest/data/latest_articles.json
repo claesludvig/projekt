@@ -1,41 +1,41 @@
 {
-  "fetched_at": "2026-12-01T06:03:06.361625+00:00",
-  "new_count": 20,
+  "fetched_at": "2026-12-01T14:03:04.218716+00:00",
+  "new_count": 4,
   "skipped": {
-    "seen": 45,
-    "offtopic": 107,
-    "old": 13
+    "seen": 57,
+    "offtopic": 138,
+    "old": 11
   },
-  "fetch_errors": 9,
+  "fetch_errors": 2,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 5,
+      "new": 0,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 7,
+      "new": 2,
       "ok": true
     },
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 5,
+      "new": 0,
       "ok": true
     },
     {
       "name": "DN Ledare",
-      "feed": "",
-      "new": 0,
-      "ok": false
+      "feed": "https://www.dn.se/ledare/rss/",
+      "new": 1,
+      "ok": true
     },
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 2,
+      "new": 1,
       "ok": true
     },
     {
@@ -59,385 +59,83 @@
     {
       "name": "Riksdagen",
       "feed": "https://data.riksdagen.se/dokumentlista/?sok=regeringsbildning&sort=datum&sortorder=desc&utformat=rss",
-      "new": 1,
+      "new": 0,
       "ok": true
     }
   ],
   "articles": [
     {
-      "url": "https://www.svt.se/nyheter/inrikes/mats-knutson-har-ar-vinnarna-och-forlorarna",
-      "title": "Mats Knutson: Här är vinnarna – och förlorarna",
-      "source": "SVT Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-01",
-      "author": "Filip Brusman",
-      "commentator": "Mats Knutson",
-      "summary": "Efter 78 dagar och otaliga vändningar kunde riksdagen på måndagen till slut välja Sveriges nästa statsminister. Men klart är att turbulensen satt sina spår. Från höger till vänster finns både vinnare och förlorare i kampen om regeringsmakten.",
-      "fulltext": "Efter 78 dagar och otaliga vändningar kunde riksdagen på måndagen till slut välja Sveriges nästa statsminister.\nMen klart är att turbulensen satt sina spår. Från höger till vänster finns både vinnare och förlorare i kampen om regeringsmakten.\nFem plus till fem minus – hör när Mats Knutson tar tempen på riksdagspartierna i videon ovan.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "regeringsmakt",
-        "statsminister"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9353051",
-      "title": "Bilbranschen förvirrad: ”Politiken har inte varit tydlig”",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-01",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Sänkt skatt på bensin och diesel förvirrar bilbranschen, enligt Motorbranschens riksförbund, som kritiserar politikens otydlighet. Moderaterna, Kristdemokraterna och Liberalerna vill främja elektrifieringen med 340 miljoner kronor i elbilsstöd, men föreslår samtidigt sänkt drivmedelsskatt för 2,5 miljarder kronor. ”Det är ju förvånade hur svårt man har att kommunicera den här biten,” säger bilexperten Ronny Svensson.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9353051'",
-      "matched_terms": [
-        "Kristdemokraterna",
-        "Liberalerna",
-        "Moderaterna"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9353323",
-      "title": "Statsvetaren om nya regeringen: ”Relativt svag”",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-01",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Regeringen som ska tillträda på fredag ledd av Moderatledaren Ulf Kristersson som statsminister kan få en skakig resa. För att få igenom sina förslag i riksdagen måste, i normalfallet, ett eller flera partier från oppositionen stödja regeringen. Socialdemokraterna, Vänsterpartiet och Miljöpartiet har tillsammans fler röster än de fyra borgerliga partierna i riksdagen. De nio centerpartister som inte röstade för regeringen partiet ska ingå i kan också innebära problem för regeringen.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9353323'",
-      "matched_terms": [
-        "statsminister",
-        "Centerpartiet",
-        "Miljöpartiet",
-        "Moderaterna",
-        "Socialdemokraterna",
-        "Vänsterpartiet"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.svd.se/a/KLynPE/ida-gabrielssons-twittrande-har-nagot-profetiskt-over-sig",
-      "title": "Det säger tweetsen om regeringskaoset",
+      "url": "https://www.svd.se/a/EbpldG/eisenkots-forandringsblock-narmare-na-regering",
+      "title": "Eisenkots förändringsblock närmare nå regering",
       "source": "SvD Ledare",
       "kind": "kommentar",
-      "published": "2026-11-30",
-      "author": "Thomas Engström",
+      "published": "2026-12-01",
+      "author": "TT",
       "commentator": "",
-      "summary": "Är den stora boken om regeringsbildningen redan skriven? Ida Gabrielssons samlade tweets uppgår till…",
-      "fulltext": "Är den stora boken om regeringsbildningen redan skriven? Ida Gabrielssons samlade tweets uppgår till 97 sidor – och visar på tydliga mönster.\nDetta är en kommentar. Eventuella åsikter som uttrycks är skribentens egna.\nS aker som inträffar vart fjärde år: Det går åt helvete i herrarnas fotbolls-vm och Jimmie Åkesson avgör vem som blir statsminister.\nKontrasten mot hur de rödgröna spelat sina kort efter ett val de vann kan inte bli mycket bjärtare. Medan Åkesson grubblade och för det mesta teg satt V:s vice partiledare Ida Gabrielsson på twitter och tänkte högt. Kanske är denna ansamling av tweets det närmaste vi just nu kan komma en inifrån­skildring av regerings­bildningen? Efter att ha plöjt SvD-kollegans Torbjörn Nilssons sammanställning av denna gärning – Gabrielssons samlade inlägg efter valet upptar 97 normala boksidor – blir ett antal saker extremt tydliga.",
+      "summary": "Gadi Eisenkot, ledare för partiet Yashar, tar täten i Israels regeringsbildning och meddelar…",
+      "fulltext": "Gadi Eisenkot, ledare för partiet Yashar, tar täten i Israels regeringsbildning och meddelar på tisdagen att en överenskommelse inom hans koalition har nåtts.\n– Vi avser att snabbt lägga fram en regering för godkännande, säger han.\nEtt koalitionsavtal mellan Eisenkots parti och Naftali Bennetts parti Beyahad – två av de största partierna i Israels ”förändringsblock” – uppges vara inom räckhåll, rapporterar israeliska medier. Parterna uppges bland annat vara överens om fördelningen av ministerposter i en kommande regeringsbildning.\n– Vi är närmare än någonsin att åstadkomma den förändring som alla israeler behöver, säger Eisenkot och tillägger att han lovar att fortsätta arbetet med att bredda koalitionen, skriver The Times of Israel .\nEn av många stötestenar i de pågående förhandlingarna rapporteras vara frågan om militärtjänstgöring för ultraortodoxa judar. I parlamentet skulle förändringsblockets fyra partier vara beroende av stöd från ytterligare partier, bland annat det ultraortodoxa Torahpartiet – vilket motsätter sig tvingande värvning till militären.\nEisenkot och Bennett kommer att träffas under tisdagskvällen för ytterligare samtal.",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
         "regeringsbildning"
       ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
+      "first_seen": "2026-12-01T14:03:04.218716+00:00"
     },
     {
-      "url": "https://www.svd.se/a/OyQomO/vanstern-m-kop-av-domannamn-vacker-fragor",
-      "title": "Vänstern: M-köp av domännamn väcker frågor",
-      "source": "SvD Ledare",
-      "kind": "kommentar",
-      "published": "2026-11-30",
-      "author": "TT",
-      "commentator": "",
-      "summary": "Att Moderaterna köpte domännamnet ”samarbetsregeringen.se” dagen efter att Sverigedemokraterna…",
-      "fulltext": "Att Moderaterna köpte domännamnet ”samarbetsregeringen.se” dagen efter att Sverigedemokraterna släppt kravet på ministerposter väcker frågor hos Vänsterpartiet.\nStrax före måndagens statsministeromröstning i riksdagen klargjorde M-ledaren Ulf Kristersson att hans blivande koalition mellan M, C, KD och L ska kallas ”samarbetsregeringen”.\nExpressen rapporterade, vilket S-profilen Emil Nordfjell då uppmärksammat på X, att domännamnet köptes redan den 7 november, dagen efter att SD släppt sitt krav och sagt sig planera för att tolerera Kristersson i en riksdagsomröstning.\nVänsterpartiet har anklagat Centerpartiet för att hela tiden ha velat gå högerut, och nu reagerar Samuel Gonzalez Westling, partiets gruppledare i riksdagen, över domänköpet.\n– Det är klart att en sådan här sak gör att en hel del frågor väcks, säger han till Aftonbladet .\nHan säger att Centerpartiet blev mera tillknäppta i de rödgröna regeringsförhandlingarna just kring tiden för SD:s utspel och för domänköpet.\nUppgifterna från C om att det tvärtom var V som var ovilligt att förhandla och därför sköt det rödgröna alternativet i sank avfärdar Samuel Gonzalez Westling.\nPå Aftonbladets fråga till M om hur det kommer sig att domänen köptes redan för flera veckor sedan svarar biträdande partisekreterare Martin Borgs:\n”Vi förbereder oss noga inför många olika scenarier. Alltifrån att regera landet, till extraval till domäner”.",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "Moderaterna",
-        "Sverigedemokraterna"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.svt.se/nyheter/inrikes/splittringen-i-c-kan-stalla-till-det-for-den-har-regeringen",
-      "title": "”Splittringen i C kan ställa till det för den här regeringen”",
-      "source": "SVT Nyheter",
+      "url": "https://www.sverigesradio.se/artikel/9353506",
+      "title": "Danska reaktionen på C-svängen: ”Högförräderi mitt på ljusa dagen”",
+      "source": "Ekot, Sveriges Radio",
       "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Natalie Radlovacki",
-      "commentator": "Elisabeth Marmorstein",
-      "summary": "Ulf Kristersson (M) får fortsätta som statsminister. Men den nya regeringen med det splittrade Centerpartiet går en turbulent tid till mötes, enligt SVT:s inrikespolitiska kommentatorer. – Ytterst anmärkningsvärt att sju ledamöter väljer att rösta emot en regering som partiet ingår i. Hur man ska komma runt det där är en gåta i dagsläget, säger Elisabeth Marmorstein.",
-      "fulltext": "Ulf Kristersson (M) får fortsätta som statsminister. Men den nya regeringen med det splittrade Centerpartiet går en turbulent tid till mötes, enligt SVT:s inrikespolitiska kommentatorer.\n– Ytterst anmärkningsvärt att sju ledamöter väljer att rösta emot en regering som partiet ingår i. Hur man ska komma runt det där är en gåta i dagsläget, säger Elisabeth Marmorstein.\nNär riksdagen röstade om statsministerposten på måndagen stod det klart att Kristersson får förnyat förtroende. Samtidigt väntar en parlamentarisk utmaning. Den nya regeringen blir beroende av stöd från andra partier, inte minst Sverigedemokraterna.\n– Det är det enda sättet att få igenom budgeten, säger SVT:s Mats Knutson.\nSamtidigt går Centerpartiet ur regeringsprocessen med interna sår. Trots partiledningens besked inför omröstningen valde sju C-ledamöter att rösta nej till Kristersson, medan ytterligare två avstod. En tydlig markering mot partiets nya politiska vägval.\n– Eftersom den här regeringen redan från början är svag så kan det spela roll, säger SVT:Elisabeth Marmorstein.\nMen vad innebär det för Kristerssons möjligheter att styra landet? Och hur djup är splittringen inom Centerpartiet.\nSe mer av Mats Knutson och Elisabeth Marmorstein analys av det nya politiska läget i klippet ovan.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "statsminister",
-        "Centerpartiet"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.svt.se/nyheter/inrikes/lilla-aktuellt-chattar-om-politik",
-      "title": "Lilla Aktuellt chattar om politik",
-      "source": "SVT Nyheter",
-      "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Lovis Häkkinen",
+      "published": "2026-12-01",
+      "author": "Ekot",
       "commentator": "",
-      "summary": "Efter 78 dagar kan Sverige få en ny regering med Ulf Kristersson som statsminister. Lilla Aktuellt svarar på barnens frågor mellan 16.30-17.15",
-      "fulltext": "Efter 78 dagar kan Sverige få en ny regering med Ulf Kristersson som statsminister. Lilla Aktuellt svarar på barnens frågor mellan 16.30-17.15\nTack för alla era smarta frågor! Vi kommer att berätta mer om politiken i veckans Lilla Aktuellt, och redan i kväll. Så kolla vår sändning 18:15 i SVT Play. Vi ses i nästa chatt! Kramar på er.\nfrida • HEJ DÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅ\nSiri • Varför blev inte Magdalena stadsminister, trots att hon vann valet?\nEfter valet hade den rödgröna sidan, med S, V, MP och C flest röster. Men sen dess har det hänt en massa saker. Den rödgröna sidan har inte kunnat komma överens, och till slut valde Centerpartiet att gå över till Ulf Kristerssons sida istället.\nMaria • Kan du snälla svara mig!! Kolla jag har en viktig fråga 🙋‍♀️ varför har vi inte bildat en regering än fast det lutar pt att vänstern vinner!\nSverige har fått en ny regering idag, och Ulf Kristersson är ny statsminister\nKlara • Varför svarar ni aldrig mig 😭. Jag undrar bara om det är helt klart att Ulf Kristersson är våran stadsminister. Eller finns det fler frågetecken? Jag älskar lilla aktuella och det skulle betyda super mycket för mig om ni svarar ❤️. Please 🙏\nDet är helt klart nu. Nu ska han bara berätta vilka ministrar han vill ha i sin regering.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "summary": "Sveriges utdragna regeringsbildning väcker stort intresse i nordiska grannländer, där medierna beskriver både svek och politisk förvirring. I danska medier riktas kritik mot Centerns vägval, medan norska VG lägger ansvaret på både Vänsterpartiet och Socialdemokraterna för situationen på den rödgröna sidan. I Finland väcker den nya regeringens framtid frågor och där är synen på röda linjer och svaga minoritetsregeringar annorlunda än i Sverige.",
+      "fulltext": "",
       "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "statsminister"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.svt.se/nyheter/inrikes/andersson-s-om-c-beskedet-en-regering-folket-inte-ville-ha",
-      "title": "Andersson (S) om C-beskedet: ”En regering folket inte ville ha”",
-      "source": "SVT Nyheter",
-      "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Astor Fogström, Nora Holand",
-      "commentator": "",
-      "summary": "Ulf Kristersson (M) har röstats igenom som statsminister. De rödgröna kritiserar Centerpartiets sidbyte – som möjliggör den nya ”Samarbetsregeringen”. – Vi har gjort allt vi har kunnat, det var Centerpartiet som lämnade, inte vi, säger partiledare Nooshi Dadgostar (V).",
-      "fulltext": "Ulf Kristersson (M) har röstats igenom som statsminister.\nDe rödgröna kritiserar Centerpartiets sidbyte – som möjliggör den nya ”Samarbetsregeringen”.\n– Vi har gjort allt vi har kunnat, det var Centerpartiet som lämnade, inte vi, säger partiledare Nooshi Dadgostar (V).\nUnder måndagen blev det klart – Ulf Kristersson (M) har valts som statsminister av riksdagen.\nInnan omröstningen presenterade han tillsammans med C, KD och L partiernas nya regeringssamarbete.\n– Historien går aldrig igen. Vi har valt att kalla oss för Samarbetsregeringen, sa Kristersson på pressträffen – och uppgav att det var för att skicka en signal även till de andra partierna i riksdagen.\nInom de rödgröna partierna råder stor besvikelse över C:s högersväng.\n– Nu kommer Sverige få en statsminister som folket inte ville ha. En regering som folket inte ville ha. Den kommer vara historiskt svag och instabil, säger Magdalena Andersson (S) till SVT innan omröstningen.\nHon kritiserar det faktum att C gick till val på att ha henne som statsministerkandidat, för att sedan rösta igenom Kristersson. 78 dagar gick mellan valet och en ny statsminister, och långdragna förhandlingar ledde inte till en rödgrön regering.\n– Centerpartiet valde att svika sina löften, säger partiledare Nooshi Dadgostar (V) efter omröstningen.\nÄven MP:s språkrör Daniel Helldén kritiserar Thand Ringqvist efteråt.\n– Att se det här spektaklet när Thand Ringqvist släpper fram Kristersson i en regering som hon sagt att hon inte skulle släppa fram, som har stöd av SD på det sättet, det är sorgligt.\nInför omröstningen begärde bland andra Lena Hallengren (S) ordet.\n– Det avtal som ska ligga till grund för den nya regeringen är fullt av vackra ord, men det innehåller inga konkreta reformer, inga lösningar på Sveriges stora samhällsproblem, sa hon.\nÄven Annika Hirvonen (MP) var kritisk då hon fick ordet innan omröstningen:\n– Vi får konstatera att det väljarna röstade för och det som ligger på bordet för riskdagen att ta ställning till är två olika saker.\nÄven inom Centerpartiet höjs kritiska röster.\nI SVT:s Morgonstudion beskrev C:s andre vice partiledare Ulrika Heie det som ”känslosamt” för många och ”en tuff stund för Centerpartiet” – men enligt henne rätt beslut.\nC:s förtroenderåd fattade på söndagen beslutet att rösta ja till Kristersson, med 36-23 till fördel högersväng. Men 7 C-ledamöter röstade nej till Kristersson, och flera avhopp har skett under de senaste dagarna.\nRickard Nordin, Centerpartiets vice partiledare, var en av två som röstade gult .\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "statsminister",
-        "partiledar",
-        "Centerpartiet"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.svt.se/nyheter/inrikes/ulf-kristersson-vald-till-statsminister-det-har-hander-nu",
-      "title": "Ulf Kristersson vald till statsminister – det här händer nu",
-      "source": "SVT Nyheter",
-      "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Julia Selin, Sofia Sannemalm",
-      "commentator": "",
-      "summary": "På måndagen röstade 127 ledamöter fram Ulf Kristersson (M) till statsminister. SD lade ned sin röst och tryckte gult, tillsammans med ett antal centerpartister. Nu står det klart att den nya regeringen består av M, KD, L och C.",
-      "fulltext": "På måndagen röstade 127 ledamöter fram Ulf Kristersson (M) till statsminister. SD lade ned sin röst och tryckte gult, tillsammans med ett antal centerpartister. Nu står det klart att den nya regeringen består av M, KD, L och C.\nI måndagens omröstning i riksdagen röstade 127 ledamöter grönt för Ulf Kristersson som statsminister, och 158 ledamöter röstade rött. SD:s ledamöter röstade gult.\nDet står därmed klart att Sverige får en ny regeringen bestående av M, KD, L och C ledd av Kristersson.\nCenterpartiet var splittrat, 16 röstade för Ulf Kristersson och 7 röstade mot. 2 centerpartister avstod från att rösta.\nFör att Ulf Kristersson skulle falla hade det krävts att 175 av riksdagens 349 ledamöter röstade emot honom.\nKammaren har röstat fram en statsminister, som bestämmer vilka ministrar som ska ingå i regeringen. Ulf Kristersson ska så snart som möjligt anmäla till riksdagen vilka personer han har utsett. Därefter presenteras den nya regeringen.\nKristersson kommer att hålla sin regeringsförklaring fredagen den 4 december, enligt talmannen Andreas Norlén.\nInnan regeringen kan tillträda hålls en skifteskonselj vid slottet tillsammans med kungen. Konseljen är det formella regeringsskiftet, där bland annat statsråden presenteras.\nVid regeringssammanträdet redogör talmannen för riksdagens beslut. Kungen är ordförande under sammanträdet, och är den som konstaterar att ett regeringsskifte har ägt rum.\nEfter omröstningen meddelade talmannen att skifteskonseljen kommer att hållas på fredag, den 4 december.\nTidigare under hösten, den 12 november, lade den sittande övergångsregeringen fram en så kallad övergångsbudget, eftersom regeringsbildningen dragit ut på tiden. Då lade även Socialdemokraterna fram sitt budgetförslag.\nMellan 9 december och 18 december debatterar riksdagen om de olika utgiftsområdena, för att tillsammans bearbeta förslagen som lagts fram och ta beslut om budgeten för 2027.\nSammanställningen överlämnas till regeringen dagarna före jul. Budgeten börjar gälla den 1 januari året som följer.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "statsminister",
-        "Centerpartiet"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/protokoll/_he0925",
-      "title": "Protokoll 2026/27:25 Måndagen den 30 november",
-      "source": "Riksdagen",
-      "kind": "officiell",
-      "published": "2026-11-30",
-      "author": "riksdagsinformation@riksdagen.se",
-      "commentator": "",
-      "summary": "… Den här regeringen kommer att ge ytterkanten ett enormt inflytande av den enkla anledningen att den annars faller. Herr talman! Jag är den första att beklaga att regeringsbildningen inte ledde fram till en ny, progressiv, rödgrön regering. Låsta positioner och en ovilja, från flera partier, att genuint kompromissa efter valresultatet har bäddat för det här läget. Men ytterst är det Centerpartiets beslut att 2026-11-30",
-      "fulltext": "Protokoll Riksdagens protokoll 2026/27:25\nI kammarens protokoll finns allt som sägs i kammaren nedskrivet. I protokollet står det också hur partierna har röstat. Ett snabbprotokoll publiceras ungefär sex timmar efter att dagens sista debatt i kammaren är slut. Det slutliga protokollet är färdigt efter några veckor.\nI kammarens protokoll finns allt som sägs i kammaren nedskrivet. I protokollet står det också hur partierna har röstat. Ett snabbprotokoll publiceras ungefär sex timmar efter att dagens sista debatt i kammaren är slut. Det slutliga protokollet är färdigt efter några veckor.",
-      "paywall": false,
-      "fetch_error": "",
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9353506'",
       "matched_terms": [
         "regeringsbildning",
-        "talman",
-        "valresultat",
-        "Centerpartiet"
+        "Socialdemokraterna",
+        "Vänsterpartiet"
       ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
+      "first_seen": "2026-12-01T14:03:04.218716+00:00"
     },
     {
-      "url": "https://www.sverigesradio.se/artikel/9353289",
-      "title": "De kan bli nya ministrar",
+      "url": "https://www.sverigesradio.se/artikel/9353500",
+      "title": "Ulf Kristersson: ”Mycket kommer bli svårt, ärligt talat”",
       "source": "Ekot, Sveriges Radio",
       "kind": "nyhet",
-      "published": "2026-11-30",
+      "published": "2026-12-01",
       "author": "Ekot",
       "commentator": "",
-      "summary": "Efter att Ulf Kristersson valts till statsminister spekulerar liberala opinionsbildare om vilka som kan bli ministrar i regeringen. Svenska Dagbladets Mattias Svensson tror att Hanna Wagenius (C) kan bli ny landsbygdsminister och att Niels Paarup-Petersen (C) kan få ta hand om migrationsfrågorna. Moa Bergslöf på Sydsvenskan tror att Christoffer Fjellner (M) kommer bli ny minister och Matilda Molander, chef på den liberala tankesmedjan Fores tror på Daniel Bäckström (C) som civilförsvarsmininster.",
+      "summary": "Statsminister Ulf Kristersson ser i längden framför sig kompromisser i enskilda frågor med såväl Socialdemokraterna som Sverigedemokraterna. Det uppgav han när han idag gästade P1 Morgon. Där konstaterade han också att det inte kommer att bi lätt att styra med en minoritetsregering. ”Vi är ju helt överens om att vi kommer prata med alla partier i Sveriges riksdag, i alla utskotten systematiskt. Det måste minoritetsregeringen kunna göra”, säger Ulf Kristersson.",
       "fulltext": "",
       "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9353289'",
-      "matched_terms": [
-        "statsminister"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9353259",
-      "title": "Furtenbach: Det blir svårast för den nya regeringen",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Ekot",
-      "commentator": "Fredrik Furtenbach",
-      "summary": "Ulf Kristersson har röstats fram som statsminister för en borgerlig minoritetsregering med Moderaterna, Centerpartiet, Kristdemokraterna och Liberalerna. Regeringen säger sig vilja samarbeta med olika partier, men Ekots politikkommentator Fredrik Furtenbach bedömer att Sverigedemokraterna får en avgörande vågmästarroll. Budgeten kan bli den stora prövningen för regeringen, enligt Furtenbach.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9353259'",
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9353500'",
       "matched_terms": [
         "statsminister",
-        "vågmästar",
-        "Centerpartiet",
-        "Kristdemokraterna",
-        "Liberalerna",
-        "Moderaterna",
-        "Sverigedemokraterna"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9353221",
-      "title": "Thand Ringqvist: ”Sorgligt att man inte följer förtroenderådet”",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Under måndagens statsministeromröstning röstade sju av Centerpartiets riksdagsledamöter emot vad förtroenderådet kom överens om under söndagen. Centerledaren Elisabeth Thand Ringqvist säger att det är ”sorgligt att man inte följer förtroenderådet”, men även att hon ”får acceptera det idag”. Ekots politikkommentator Helena Gissén har svårt att se att dissidenterna ska vara aktuella för ministerposter.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9353221'",
-      "matched_terms": [
-        "statsminister",
-        "ministerpost",
-        "Centerpartiet"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9353158",
-      "title": "Kristersson släpps fram som statsminister – 78 dagar efter valet",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Moderatledaren Ulf Kristersson har släppts fram som statsminister och bildat regering tillsammans med Liberalerna, Kristdemokraterna och Centerpartiet. Men en tredjedel av centerns ledamöter avstod från att aktivt rösta för en regering som deras parti ingår i. Vänsterledaren Nooshi Dadgostar var positiv inför möjligheterna att eventuellt få igenom en rödgrön budget, eftersom S, V och MP är större än de fyra borgerliga partierna.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9353158'",
-      "matched_terms": [
-        "statsminister",
-        "Centerpartiet",
-        "Kristdemokraterna",
-        "Liberalerna",
-        "Moderaterna"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9353060",
-      "title": "Kristersson vald – det här händer nu",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Det tog 78 dagar efter riksdagsvalet 2026 för att en ny statsminister skulle väljas i kammaren. 127 röstade ja till Ulf Kristersson (M) i dagens statsministeromröstning. 158 röstade nej och 63 avstod. Därmed stod det klart att Ulf Kristersson blir Sveriges statsminister efter valet 2026. Nu väntar flera steg innan regeringsbildningen är klar.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9353060'",
-      "matched_terms": [
-        "regeringsbildning",
-        "statsminister",
-        "riksdagsval"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.dn.se/sverige/kristersson-omvald-vad-hander-nu-stall-dina-fragor",
-      "title": "Kristersson omvald – statsvetaren Oskar Hultin Bäckersten chattade med läsarna",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Frida Bergkvist",
-      "commentator": "",
-      "summary": "Hur kunde Socialdemokraterna misslyckas? Varför svängde Centern? Och hur mycket inflytande kommer Sverigedemokraterna att få egentligen? Statsvetaren Oskar Hultin Bäckersten chattade med läsarna.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-01 07:03\nArtikelns ursprungsadress: https://www.dn.se/sverige/kristersson-omvald-vad-hander-nu-stall-dina-fragor/\nHur kunde Socialdemokraterna misslyckas? Varför svängde Centern? Och hur mycket inflytande kommer Sverigedemokraterna att få egentligen?\nStatsvetaren Oskar Hultin Bäckersten chattade med läsarna.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nHär är politiken som Kristerssons nya regering ska driva\nSusanne Nyström: Jimmie Åkesson gillrade en fälla – halva Centern hoppar glatt däri\nGabriel Zetterström: Nazisterna har tagit sig in i den klassiska Bob Hund-låten",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
         "Socialdemokraterna",
         "Sverigedemokraterna"
       ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
+      "first_seen": "2026-12-01T14:03:04.218716+00:00"
     },
     {
-      "url": "https://www.dn.se/sverige/thand-ringqvist-onskar-att-alla-foljde-beslutet",
-      "title": "Thand Ringqvist: Önskar att alla följde beslutet",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Frida Bergkvist",
+      "url": "https://www.dn.se/ledare/c-hade-pistolen-mot-huvudet-men-det-svaraste-ar-kvar",
+      "title": "Ledare: C hade pistolen mot huvudet – men det svåraste är kvar",
+      "source": "DN Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-01",
+      "author": "DN:s ledarredaktion",
       "commentator": "",
-      "summary": "Sju centerpartister röstade emot partilinjen i statsministeromröstningen. Två lade ned sina röster. C-ledaren Elisabeth Thand Ringqvist accepterar det – i dag. – I fortsättningen har man sagt att man kommer följa partilinjen, säger hon till Sveriges Radio.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-01 07:02\nArtikelns ursprungsadress: https://www.dn.se/sverige/thand-ringqvist-onskar-att-alla-foljde-beslutet/\nSju centerpartister röstade emot partilinjen i statsministeromröstningen. Två lade ned sina röster.\nC-ledaren Elisabeth Thand Ringqvist accepterar det – i dag.\n– I fortsättningen har man sagt att man kommer följa partilinjen, säger hon till Sveriges Radio.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nI söndags fattade Centerpartiets förtroenderåd beslut om att rösta ja till Ulf Kristersson som statsminister. Rådet är ett av partiets högsta beslutande organ och består av ledamöter från alla Centerns distrikt.\nSju centerpartister valde att trotsa beslutet och trycka nej till M-ledaren, bland andra tidigare partiledaren Muharrem Demirok och C-toppen Birgitta Ohlsson. Två röstade gult, det vill säga lade ned sina röster. En av dem är vice partiledare Rickard Nordin.\n– Jag accepterar det i dag, men i fortsättningen har man sagt att man kommer följa partilinjen, säger Elisabeth Thand Ringqvist til l Ekot.\nC-ledaren menar att hon har förståelse för att det kan vara svårt att ställa om på så kort tid. Vissa inom partiet har varit starkt kritiska till Kristerssonlinjen.\nSamtidigt hade hon önskat att alla följde rådets beslut.\nPå frågan om de sju som röstade rött kan få ministerposter svarar hon:\nI den nya regeringen kommer Moderaterna, Kristdemokraterna, Liberalerna och Centerpartiet att ingå.\nEftersom regeringen bara samlar 136 mandat i riksdagen behöver den stöd från andra partier.\nSD-ledaren Jimmie Åkesson, som gått i opposition, har sagt till DN att han kan tänka sig att fälla regeringen. Först vill han dock se vad den levererar.\n– Men det är klart att om en regering tillträder och inte får igenom sin politik i riksdagen och inte klarar av att styra landet, då måste ju riksdagen agera. Det är riksdagens jobb att göra det, sade han i helgen.\nElisabeth Thand säger att det är en del av att vara en minoritetsregering.\n– Det är bra att det hotet finns, säger hon till radion.\nHär är de sju centerpartister som röstade rött\nÅkesson kan fälla Kristerssonregering: ”Måste vi kunna vara beredda att göra”\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nHär är politiken som Kristerssons nya regering ska driva\nTunga C-profilen om avhoppet: ”Tittat väljarna i ögonen”\nLedare: C hade pistolen mot huvudet – men det svåraste är kvar",
+      "summary": "Gränsen har flyttats och Centern har svikit ett viktigt löfte. Men om centerpartisterna inte vill att deras parti ska gå samma väg som Liberalerna så kan de sätta stopp.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-01 15:02\nArtikelns ursprungsadress: https://www.dn.se/ledare/c-hade-pistolen-mot-huvudet-men-det-svaraste-ar-kvar/\nGränsen har flyttats och Centern har svikit ett viktigt löfte. Men om centerpartisterna inte vill att deras parti ska gå samma väg som Liberalerna så kan de sätta stopp.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nCenterpartiet har gjort vad man lovat och bytt regering. Det förklarade Elisabeth Thand Ringqvist på den gemensamma pressträffen med Ulf Kristersson, Ebba Busch och Simona Mohamsson inför statsministervoteringen på måndagen.\nDet är nog inte många som håller med henne om den beskrivningen. C hade en skarp röd linje mot alla former av samarbete med Sverigedemokraterna. Nu bildar man en regering byggd på SD:s mandat.\nFrågan är hur långt den röda linjen har flyttats – och om den kommer att raderas helt under de närmaste åren.\nDet är dags att ”komma hem” till borgerligheten, vädjade de profilerade C-syskonen Karin och Emil Källström. Det är hos M, KD och L som partiet hör hemma, och bara med dem som Centern kan få igenom sin sakpolitik, menar de.\nDet är en inställning som dels utgår från en mycket grund syn på sakpolitik (barn i fängelse och tonårsutvisningar klassas alltså som något annat), dels leder till att den röda linjen inte bara flyttas, utan snabbt suddas ut helt och hållet.\nVi vet alla hur det gick för M, KD och L. Där började det med snack om samarbete där man tyckte lika med sakfrågorna i fokus och fortsatte med Tidöavtalet. I år gick de till val med löfte om SD-ministrar och lovade på förhand bort stora bitar sakpolitik – hela migrationsområdet och hundratusentals permanenta uppehållstillstånd – till Jimmie Åkesson.\nMen de flesta centerpartister som argumenterat för den här lösningen har inte gjort det utifrån syskonen Källströms resonemang. Riksdagsledamoten Niels Paarup-Petersen, som frontat partiledarens vägval utåt, har uppenbart plågad förklarat sin syn: Att detta var det minst dåliga av flera dåliga alternativ för ett parti som absolut ville undvika extra val och som såg det som högsta prioritet att ytterkantspartierna hölls borta från Rosenbad. Han har varit tydlig med att regeringen alltid måste söka stöd hos S och MP, och hellre förlora voteringar än att placera sig i Åkessons händer.\nOch frågan är om partiledningen kan välja något annat. Motståndet mot SD:s aggressiva nationalism sitter djupt i Centern. Nio av partiets riksdagsledamöter – mer än var tredje – gick emot partilinjen genom att antingen rösta rött eller gult i måndagens votering. Förtroenderådet valde Kristersson först efter att Thand Ringqvist hotat med att ta C till extra val och avgå inför det om hon inte fick som hon ville.\nPartiet kände pistolen mot huvudet – tiden var knapp, möjligheterna att manövrera uppfattades som obefintliga.\nGränsen har flyttats och det är ett jättesvek. Men C är inte L. Och om centerpartisterna inte vill att deras parti ska bli det så kan de sätta stopp.\nMen det kräver att de inser att de inte kommit hem till en borgerlig familj där alla vill samma sak, att de kommer att behöva vara obekväma under den här mandatperioden, och gå till val ensamma på nytt nästa gång.\nCenterpartisterna kommer att behöva hålla gränsen – M, KD och L kommer inte att göra det åt dem. Och om de vill göra det så är partistämman 2027 ett ypperligt tillfälle att, inte minst gentemot den egna ledningen, visa exakt var gränsen går.\nDN:s ledarredaktion: Ulf Kristersson brukade hata den typ av regering han nu ska leda\nDN:s ledarredaktion: C-ledningen har stirrat sig blind på en enda fråga\n”Nooshi är tyst, men hennes sambo pratar”\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nLedare: Ulf Kristersson brukade hata den typ av regering han nu ska leda\nLedare: C-ledningen har stirrat sig blind på en enda fråga\nOm Centerns högersväng: ”Ett plåster som långsamt dras av”",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "statsminister",
-        "Centerpartiet"
+        "Centerpartiet",
+        "Liberalerna"
       ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.dn.se/sverige/tomas-ramberg-rekordrevolten-i-c-baddar-for-nya-partidrommar",
-      "title": "Tomas Ramberg: Rekordrevolten i C bäddar för nya partidrömmar",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Tomas Ramberg",
-      "commentator": "Tomas Ramberg",
-      "summary": "Centern slog rekord i splittring när Ulf Kristersson valdes till statsminister. Aldrig tidigare har så många ledamöter gjort myteri mot en partiledning i en statsministeromröstning. Revolten göder spekulationerna om ett nytt socialliberalt parti.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-01 07:03\nArtikelns ursprungsadress: https://www.dn.se/sverige/tomas-ramberg-rekordrevolten-i-c-baddar-for-nya-partidrommar/\nCentern slog rekord i splittring när Ulf Kristersson valdes till statsminister. Aldrig tidigare har så många ledamöter gjort myteri mot en partiledning i en statsministeromröstning.\nRevolten göder spekulationerna om ett nytt socialliberalt parti.\nCyber Monday! Läs DN i 6 mån för bara 9 kr.\nSedan 59 kr/mån i 4 mån. Därefter 249 kr/mån. Ingen bindningstid.\nCyber Monday! Läs DN i 6 mån för bara 9 kr.\nSedan 59 kr/mån i 4 mån. Därefter 249 kr/mån. Ingen bindningstid.",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "statsminister"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.dn.se/sverige/har-ar-de-sju-centerpartister-som-rostade-rott",
-      "title": "Här är de sju centerpartister som röstade rött",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Frida Bergkvist",
-      "commentator": "",
-      "summary": "Sju centerpartister av totalt 25 röstade rött till Ulf Kristersson (M) i statsministeromröstningen. Bland dem finns Birgitta Ohlsson, Martin Ådahl och Muharrem Demirok. – Jag kommer vara en klar röst för det jag står för, säger Birgitta Ohlsson.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '406 Not Acceptable' for url 'https://www.dn.se/sverige/har-ar-de-sju-centerpartister-som-rostade-rott'",
-      "matched_terms": [
-        "statsminister",
-        "Centerpartiet"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
-    },
-    {
-      "url": "https://www.dn.se/sverige/magdalena-andersson-tanker-inte-avga",
-      "title": "Magdalena Andersson tänker inte avgå",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-11-30",
-      "author": "Frida Bergkvist",
-      "commentator": "",
-      "summary": "Socialdemokraternas ungdomsförbundsdistrikt i Kronoberg kräver att Magdalena Andersson och hela partistyrelsen avgår. Men S-ledaren anser att hon kan sitta kvar som partiledare, trots att hon misslyckats med att bli statsminister. – Ja, det kan jag, säger Andersson efter måndagens votering i riksdagen.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '406 Not Acceptable' for url 'https://www.dn.se/sverige/magdalena-andersson-tanker-inte-avga'",
-      "matched_terms": [
-        "statsminister",
-        "partiledar",
-        "Socialdemokraterna"
-      ],
-      "first_seen": "2026-12-01T06:03:06.361625+00:00"
+      "first_seen": "2026-12-01T14:03:04.218716+00:00"
     }
   ]
 }
