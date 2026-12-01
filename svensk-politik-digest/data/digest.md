@@ -1,114 +1,111 @@
-# Svensk politik och regeringsförhandlingarna — 2026-11-30
+# Svensk politik och regeringsförhandlingarna — 2026-12-01
 
-21 nya poster sedan förra utskicket (40 redan utskickade, 112 utanför ämnet).
+20 nya poster sedan förra utskicket (45 redan utskickade, 107 utanför ämnet).
 
 ## Analys och kommentar
 
-### [Kristersson vald: Kommer inte bli som Tidö](https://www.svd.se/a/PvR49R/ulf-kristersson-vald-till-statsminister-igen)
-SvD Ledare · 2026-11-30 · Etezaz Yousuf
+### [Det säger tweetsen om regeringskaoset](https://www.svd.se/a/KLynPE/ida-gabrielssons-twittrande-har-nagot-profetiskt-over-sig)
+SvD Ledare · 2026-11-30 · Thomas Engström
 
-Ulf Kristersson har valts till statsminister mot alla odds. Det nya samarbetet kommer inte kallas…
+Är den stora boken om regeringsbildningen redan skriven? Ida Gabrielssons samlade tweets uppgår till…
 
-### [Kristersson vald till statsminister](https://www.svd.se/a/lMEVP7/m-kd-c-och-l-kallar-till-presstraff)
-SvD Ledare · 2026-11-30 · Peter Wallberg/TT, Anja Haglund/TT, Niklas Svahn/TT
+### [Vänstern: M-köp av domännamn väcker frågor](https://www.svd.se/a/OyQomO/vanstern-m-kop-av-domannamn-vacker-fragor)
+SvD Ledare · 2026-11-30 · TT
 
-Ulf Kristersson (M) har röstats fram som statsminister av riksdagen - och Sverige kommer därmed att…
-
-### [Tack för julklappen – vi har en regering!](https://www.expressen.se/ledare/tack-for-julklappen-vi-har-en-regering)
-Expressen Ledare · 2026-11-30 · ledarredaktionen
-
-Ulf Kristersson är vald till Sveriges statsminister. Det är bra för Sveriges framtid.
+Att Moderaterna köpte domännamnet ”samarbetsregeringen.se” dagen efter att Sverigedemokraterna…
 
 ## Rapportering
 
-### [Kristersson (M) vald till statsminister – presenterar ”Samarbetsregeringen”](https://www.svt.se/nyheter/inrikes/ny-regering-med-m-c-kd-och-l-presenterad-samarbetsregeringen)
-SVT Nyheter · 2026-11-30 · Astor Fogström
+### [Mats Knutson: Här är vinnarna – och förlorarna](https://www.svt.se/nyheter/inrikes/mats-knutson-har-ar-vinnarna-och-forlorarna) **[kommentator]**
+SVT Nyheter · 2026-12-01 · Filip Brusman
 
-Under måndagen röstades Ulf Kristersson (M) igenom som statsminister i riksdagen. Han kommer bilda ”Samarbetsregeringen” tillsammans med C, KD och L. Det meddelade partierna på en gemensam pressträff innan omröstningen. – Vi vill skicka en signal att vi är vana vid att samarbeta mellan varandra, säger Kristersson på pressträffen.
+Efter 78 dagar och otaliga vändningar kunde riksdagen på måndagen till slut välja Sveriges nästa statsminister. Men klart är att turbulensen satt sina spår. Från höger till vänster finns både vinnare och förlorare i kampen om regeringsmakten.
 
-### [Här är centerpartisterna som kan knipa ministerposter](https://www.svt.se/nyheter/inrikes/har-ar-centerpartisterna-som-kan-knipa-ministerposter)
-SVT Nyheter · 2026-11-30 · Sebastian Strandberg
+### [Bilbranschen förvirrad: ”Politiken har inte varit tydlig”](https://www.sverigesradio.se/artikel/9353051)
+Ekot, Sveriges Radio · 2026-12-01 · Ekot _(brödtext ej hämtad — endast ingress)_
 
-Centerpartiets besked om att rösta ja till Ulf Kristersson som statsminister har blottat en djup splittring i partiet. Samtidigt väntas partiet få flera tunga ministerposter i en ny regering. Hur påverkar den interna turbulensen vilka som får ta plats i regeringen? – Jag tror det blir väldigt svårt för Elisabeth Thand Ringqvist, säger politikreporter Kristoffer Törnmalm i Morgonstudion.
+Sänkt skatt på bensin och diesel förvirrar bilbranschen, enligt Motorbranschens riksförbund, som kritiserar politikens otydlighet. Moderaterna, Kristdemokraterna och Liberalerna vill främja elektrifieringen med 340 miljoner kronor i elbilsstöd, men föreslår samtidigt sänkt drivmedelsskatt för 2,5 miljarder kronor. ”Det är ju förvånade hur svårt man har att kommunicera den här biten,” säger bilexperten Ronny Svensson.
 
-### [Så gled makten Magdalena Andersson ur händerna](https://www.svt.se/nyheter/inrikes/sa-gled-makten-magdalena-andersson-ur-handerna)
-SVT Nyheter · 2026-11-30 · Filip Brusman
+### [Statsvetaren om nya regeringen: ”Relativt svag”](https://www.sverigesradio.se/artikel/9353323)
+Ekot, Sveriges Radio · 2026-12-01 · Ekot _(brödtext ej hämtad — endast ingress)_
 
-För fem år sedan blev Magdalena Andersson (S) historisk som Sveriges första kvinnliga statsminister. Nu står hon i centrum av vad som beskrivs som socialdemokratins största nederlag någonsin. Här är turerna som ledde fram till att makten gled S-ledaren ur händerna.
+Regeringen som ska tillträda på fredag ledd av Moderatledaren Ulf Kristersson som statsminister kan få en skakig resa. För att få igenom sina förslag i riksdagen måste, i normalfallet, ett eller flera partier från oppositionen stödja regeringen. Socialdemokraterna, Vänsterpartiet och Miljöpartiet har tillsammans fler röster än de fyra borgerliga partierna i riksdagen. De nio centerpartister som inte röstade för regeringen partiet ska ingå i kan också innebära problem för regeringen.
 
-### [Här är Ulf Kristerssons stökiga resa till makten](https://www.svt.se/nyheter/inrikes/har-ar-ulf-kristerssons-stokiga-resa-till-makten)
-SVT Nyheter · 2026-11-30 · Filip Brusman, Malvina Britts
+### [”Splittringen i C kan ställa till det för den här regeringen”](https://www.svt.se/nyheter/inrikes/splittringen-i-c-kan-stalla-till-det-for-den-har-regeringen) **[kommentator]**
+SVT Nyheter · 2026-11-30 · Natalie Radlovacki
 
-Dagarna efter valet var det få som trodde att Sveriges statsminister de kommande fyra åren skulle heta Ulf Kristersson. När M-ledaren nu återigen kommer att inta statsministerposten gör han det med en omtumlande tid bakom sig.
+Ulf Kristersson (M) får fortsätta som statsminister. Men den nya regeringen med det splittrade Centerpartiet går en turbulent tid till mötes, enligt SVT:s inrikespolitiska kommentatorer. – Ytterst anmärkningsvärt att sju ledamöter väljer att rösta emot en regering som partiet ingår i. Hur man ska komma runt det där är en gåta i dagsläget, säger Elisabeth Marmorstein.
 
-### [Röda C-röster väntar – och fler avhopp kan ske](https://www.svt.se/nyheter/inrikes/roda-c-roster-vantar-och-fler-avhopp-kan-ske)
-SVT Nyheter · 2026-11-30 · Emma Blomström
+### [Lilla Aktuellt chattar om politik](https://www.svt.se/nyheter/inrikes/lilla-aktuellt-chattar-om-politik)
+SVT Nyheter · 2026-11-30 · Lovis Häkkinen
 
-Centerpartiets förtroenderåd fattade beslut om att släppa fram Kristersson som statsminister – något som splittrat partiet och lett till både tårar och avhopp. Inför dagens statsministeromröstning har flera C-ledamöter uppgett att de röstar rött, och fler röda röster väntar.
+Efter 78 dagar kan Sverige få en ny regering med Ulf Kristersson som statsminister. Lilla Aktuellt svarar på barnens frågor mellan 16.30-17.15
 
-### [Nu röstar riksdagen efter C:s vägval: ”Chock”](https://www.svt.se/nyheter/inrikes/nu-rostar-riksdagen-efter-cs-vagval-chock)
-SVT Nyheter · 2026-11-30 · Gustav Motte
+### [Andersson (S) om C-beskedet: ”En regering folket inte ville ha”](https://www.svt.se/nyheter/inrikes/andersson-s-om-c-beskedet-en-regering-folket-inte-ville-ha)
+SVT Nyheter · 2026-11-30 · Astor Fogström, Nora Holand
 
-Det tog 78 dagar efter valet. Två misslyckade statsministeromröstningar. Ett splittrat förtroenderåd med knapp majoritet – och extraförlängda sonderingsuppdrag. Nu kan Sverige vara på väg att få en ny statsminister. – Centerpartiet befinner sig i chock, säger SVT:s politikreporter Kristoffer Törnmalm i Morgonstudion.
+Ulf Kristersson (M) har röstats igenom som statsminister. De rödgröna kritiserar Centerpartiets sidbyte – som möjliggör den nya ”Samarbetsregeringen”. – Vi har gjort allt vi har kunnat, det var Centerpartiet som lämnade, inte vi, säger partiledare Nooshi Dadgostar (V).
 
-### [Riksdagen röstar om Ulf Kristersson – så sänder SVT](https://www.svt.se/nyheter/inrikes/riksdagen-rostar-om-ulf-kristersson-sa-sander-svt)
-SVT Nyheter · 2026-11-30 · Julia Wide
+### [Ulf Kristersson vald till statsminister – det här händer nu](https://www.svt.se/nyheter/inrikes/ulf-kristersson-vald-till-statsminister-det-har-hander-nu)
+SVT Nyheter · 2026-11-30 · Julia Selin, Sofia Sannemalm
 
-I dag röstar riksdagen om talmannens förslag att utse Moderaternas partiledare Ulf Kristersson till statsminister. Här är alla sändningstider i SVT Play.
+På måndagen röstade 127 ledamöter fram Ulf Kristersson (M) till statsminister. SD lade ned sin röst och tryckte gult, tillsammans med ett antal centerpartister. Nu står det klart att den nya regeringen består av M, KD, L och C.
 
-### [Magdalena Andersson: Jag kan sitta kvar som partiledare](https://www.sverigesradio.se/artikel/9352962)
+### [De kan bli nya ministrar](https://www.sverigesradio.se/artikel/9353289)
 Ekot, Sveriges Radio · 2026-11-30 · Ekot _(brödtext ej hämtad — endast ingress)_
 
-Magdalena Andersson (S) säger till Ekot att hon kan sitta kvar som Socialdemokraternas partiledare: ”Jag var tydlig före valet att alla de här röda linjerna skulle kunna göra att det blev en komplicerad regeringsbildning.” Hon får också frågan vad hon sa till Kristersson, precis efter det att han röstats igenom då Kristersson gick fram och skakade hennes hand. ”Jag tänkte komma fram till honom, han stal min show.” Andersson menar att Centerpartiet nu får stå för vad hon kallar ett ”stort svek” mot väljarna, och för att de sa en sak före valet och gjorde en sak efter valet.
+Efter att Ulf Kristersson valts till statsminister spekulerar liberala opinionsbildare om vilka som kan bli ministrar i regeringen. Svenska Dagbladets Mattias Svensson tror att Hanna Wagenius (C) kan bli ny landsbygdsminister och att Niels Paarup-Petersen (C) kan få ta hand om migrationsfrågorna. Moa Bergslöf på Sydsvenskan tror att Christoffer Fjellner (M) kommer bli ny minister och Matilda Molander, chef på den liberala tankesmedjan Fores tror på Daniel Bäckström (C) som civilförsvarsmininster.
 
-### [Helena Gissén: Det väntas den nya regeringen fokusera på](https://www.sverigesradio.se/artikel/9352944)
+### [Furtenbach: Det blir svårast för den nya regeringen](https://www.sverigesradio.se/artikel/9353259) **[kommentator]**
 Ekot, Sveriges Radio · 2026-11-30 · Ekot _(brödtext ej hämtad — endast ingress)_
 
-Riksdagen röstar ja till Ulf Kristersson (M) som statsminister och Helena Gissén, inrikespolitisk kommentator, förespår ett nytt fokus för politiken: ”Nu blir det en ny sorts politik, ett höger med hjärta, som Kristdemokraterna uttryckte det”. Hon tror även att det kommer bli svårt för Centerpartiet att samla sitt parti, där sju ledamöter röstade nej till regeringen: ”Det är anmärkningsvärt”.
+Ulf Kristersson har röstats fram som statsminister för en borgerlig minoritetsregering med Moderaterna, Centerpartiet, Kristdemokraterna och Liberalerna. Regeringen säger sig vilja samarbeta med olika partier, men Ekots politikkommentator Fredrik Furtenbach bedömer att Sverigedemokraterna får en avgörande vågmästarroll. Budgeten kan bli den stora prövningen för regeringen, enligt Furtenbach.
 
-### [Kristersson (M) vald till statsminister](https://www.sverigesradio.se/artikel/9352891)
+### [Thand Ringqvist: ”Sorgligt att man inte följer förtroenderådet”](https://www.sverigesradio.se/artikel/9353221)
 Ekot, Sveriges Radio · 2026-11-30 · Ekot _(brödtext ej hämtad — endast ingress)_
 
-Ulf Kristersson (M) blir vald till statsminister. Det stod klart i dagens statsministeromröstning. Rösterna blev 127 för, 158 röstade emot och 63 avstod från att rösta. En var frånvarande.
+Under måndagens statsministeromröstning röstade sju av Centerpartiets riksdagsledamöter emot vad förtroenderådet kom överens om under söndagen. Centerledaren Elisabeth Thand Ringqvist säger att det är ”sorgligt att man inte följer förtroenderådet”, men även att hon ”får acceptera det idag”. Ekots politikkommentator Helena Gissén har svårt att se att dissidenterna ska vara aktuella för ministerposter.
 
-### [Fredrik Furtenbach: ”Det är en triumf för Kristersson”](https://www.sverigesradio.se/artikel/9352842) **[kommentator]**
+### [Kristersson släpps fram som statsminister – 78 dagar efter valet](https://www.sverigesradio.se/artikel/9353158)
 Ekot, Sveriges Radio · 2026-11-30 · Ekot _(brödtext ej hämtad — endast ingress)_
 
-Idag hålls statsministeromröstningen om Ulf Kristersson (M). Inför omröstningen verkar Ulf Kristersson ha goda chanser för att bli vald som statsminister. ”Det är en triumf för Kristersson”, säger Ekots inrikespolitiske kommentator Fredrik Furtenbach.
+Moderatledaren Ulf Kristersson har släppts fram som statsminister och bildat regering tillsammans med Liberalerna, Kristdemokraterna och Centerpartiet. Men en tredjedel av centerns ledamöter avstod från att aktivt rösta för en regering som deras parti ingår i. Vänsterledaren Nooshi Dadgostar var positiv inför möjligheterna att eventuellt få igenom en rödgrön budget, eftersom S, V och MP är större än de fyra borgerliga partierna.
 
-### [Pedro Sánchez avgår som partiledare](https://www.sverigesradio.se/artikel/9352770)
+### [Kristersson vald – det här händer nu](https://www.sverigesradio.se/artikel/9353060)
 Ekot, Sveriges Radio · 2026-11-30 · Ekot _(brödtext ej hämtad — endast ingress)_
 
-Spaniens nuvarande premiärminister Pedro Sánchez avgår som partiledare för Socialistpartiet (PSOE) efter söndagens valförlust, skriver El Pais. Konservativa PP gick segrande ur det spanska valet.
+Det tog 78 dagar efter riksdagsvalet 2026 för att en ny statsminister skulle väljas i kammaren. 127 röstade ja till Ulf Kristersson (M) i dagens statsministeromröstning. 158 röstade nej och 63 avstod. Därmed stod det klart att Ulf Kristersson blir Sveriges statsminister efter valet 2026. Nu väntar flera steg innan regeringsbildningen är klar.
 
-### [Gissén: Allt du behöver veta om dagens omröstning](https://www.sverigesradio.se/artikel/9352747)
-Ekot, Sveriges Radio · 2026-11-30 · Ekot _(brödtext ej hämtad — endast ingress)_
+### [Kristersson omvald – statsvetaren Oskar Hultin Bäckersten chattade med läsarna](https://www.dn.se/sverige/kristersson-omvald-vad-hander-nu-stall-dina-fragor)
+DN Nyheter · 2026-11-30 · Frida Bergkvist
 
-Sveriges näst längsta regeringsbildning hittills ser ut att börja gå mot sitt slut, när riksdagen i dag ska rösta om Ulf Kristersson (M) som statsminister. Helena Gissén, Ekots inrikespolitiska kommentator, går igenom vad som kommer hända under dagen. Under förmiddagen håller partierna gruppmöten med sina ledamöter och klockan 13 samlas alla i riksdagen. Då ska omröstningen ske. I riksdagen väntas företrädare för alla riksdagspartier kliva upp i talarstolen och redogöra för hur de tänker. Sannolikt kommer S, V och MP rösta nej, SD kommer avstå, och KD, C, L och M kommer att rösta ja. Då får Kristersson (M) inte en majoritet emot sig och kommer väljas till statsminister. Det har ingen betydelse för utfallet att enstaka Centerpartister bestämt sig för att rösta nej, enligt Helena Gissén.
+Hur kunde Socialdemokraterna misslyckas? Varför svängde Centern? Och hur mycket inflytande kommer Sverigedemokraterna att få egentligen? Statsvetaren Oskar Hultin Bäckersten chattade med läsarna.
 
-### [Guide: Det händer under statsministeromröstningen idag](https://www.sverigesradio.se/artikel/9352652)
-Ekot, Sveriges Radio · 2026-11-30 · Ekot _(brödtext ej hämtad — endast ingress)_
+### [Thand Ringqvist: Önskar att alla följde beslutet](https://www.dn.se/sverige/thand-ringqvist-onskar-att-alla-foljde-beslutet)
+DN Nyheter · 2026-11-30 · Frida Bergkvist
 
-Idag klockan 13 kommer riksdagen att rösta om talmannen Andreas Norléns förslag om Ulf Kristersson (M) som statsminister. Omröstningen inleds med att alla partiers gruppledare meddelar hur de ställer sig till förslaget om ny statsminister och motiverar varför partierna kommer rösta som de kommer rösta. Efter det hålls själva omröstningen och det väntas hålla vid 13.30. Ekot sänder direkt i appen Sveriges Radio från klockan 12:45 med analys och kommentar.
+Sju centerpartister röstade emot partilinjen i statsministeromröstningen. Två lade ned sina röster. C-ledaren Elisabeth Thand Ringqvist accepterar det – i dag. – I fortsättningen har man sagt att man kommer följa partilinjen, säger hon till Sveriges Radio.
 
-### [Hallengren (S): Magdalena Andersson kan sitta kvar](https://www.sverigesradio.se/artikel/9352609)
-Ekot, Sveriges Radio · 2026-11-30 · Ekot _(brödtext ej hämtad — endast ingress)_
+### [Tomas Ramberg: Rekordrevolten i C bäddar för nya partidrömmar](https://www.dn.se/sverige/tomas-ramberg-rekordrevolten-i-c-baddar-for-nya-partidrommar) **[kommentator]**
+DN Nyheter · 2026-11-30 · Tomas Ramberg
 
-Socialdemokraternas gruppledare Lena Hallengren säger i P1 Morgon att Magdalena Andersson kan sitta kvar som partiledare, trots att hon inte har lyckats bilda regering. ”Nu tillträder en historisk svag regering och då behöver vi se till att vi som socialdemokrater är redo att utmana den”, säger Hallengren. Socialdemokraterna har sagt att de kommer att gå i full opposition mot den väntade fyrpartiregeringen, där Centerpartiet ingår. Detta då man inte tror att Moderaterna kommer söka Socialdemokraternas stöd i riksdagen, enligt Hallengren.
+Centern slog rekord i splittring när Ulf Kristersson valdes till statsminister. Aldrig tidigare har så många ledamöter gjort myteri mot en partiledning i en statsministeromröstning. Revolten göder spekulationerna om ett nytt socialliberalt parti.
 
-### [Ulf Kristersson vald – men sju centerpartister sa nej](https://www.dn.se/sverige/ulf-kristersson-vald-till-statsminister)
-DN Nyheter · 2026-11-30 · Frida Bergkvist, Sofia Clason, Pia Gripenberg
+### [Här är de sju centerpartister som röstade rött](https://www.dn.se/sverige/har-ar-de-sju-centerpartister-som-rostade-rott)
+DN Nyheter · 2026-11-30 · Frida Bergkvist _(brödtext ej hämtad — endast ingress)_
 
-Riksdagen har valt Ulf Kristersson till statsminister – efter 78 dagars försök att bilda en ny regering. Han kommer att leda en minoritetsregering som inte ens har stöd av alla sina egna ledamöter. – Vi är redo att axla uppgiften, säger Moderatledaren.
+Sju centerpartister av totalt 25 röstade rött till Ulf Kristersson (M) i statsministeromröstningen. Bland dem finns Birgitta Ohlsson, Martin Ådahl och Muharrem Demirok. – Jag kommer vara en klar röst för det jag står för, säger Birgitta Ohlsson.
 
-### [Här är stegen som återstår i regeringsbildningen](https://www.dn.se/sverige/har-ar-stegen-som-aterstar-i-regeringsbildningen)
-DN Nyheter · 2026-11-30 · William Svensson
+### [Magdalena Andersson tänker inte avgå](https://www.dn.se/sverige/magdalena-andersson-tanker-inte-avga)
+DN Nyheter · 2026-11-30 · Frida Bergkvist _(brödtext ej hämtad — endast ingress)_
 
-När riksdagen nu utsett Ulf Kristersson (M) till statsminister för en fyrpartiregering med M, KD, L och C går regeringsbildningen vidare. Enligt källor till DN siktar Kristersson på att ha sina nya statsråd på plats redan på fredag.
+Socialdemokraternas ungdomsförbundsdistrikt i Kronoberg kräver att Magdalena Andersson och hela partistyrelsen avgår. Men S-ledaren anser att hon kan sitta kvar som partiledare, trots att hon misslyckats med att bli statsminister. – Ja, det kan jag, säger Andersson efter måndagens votering i riksdagen.
 
-### [Statsvetaren om C-ledamöterna: ”Aldrig hänt förut”](https://www.dn.se/sverige/statsvetaren-om-c-ledamoterna-aldrig-hant-forut)
-DN Nyheter · 2026-11-30 · Sofia Clason
+## Officiella besked
 
-Ulf Kristersson har vind i seglen inför statsministeromröstningen. Samtidigt riktas blickarna mot C och de ledamöter som tänker fatta det historiska beslutet att rösta rött. – Det är ett parti som är splittrat och står på randen till en partisprängning, säger statsvetaren Tommy Möller.
+### [Protokoll 2026/27:25 Måndagen den 30 november](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/protokoll/_he0925)
+Riksdagen · 2026-11-30 · riksdagsinformation@riksdagen.se
 
-_Genererat 2026-11-30T14:03:09.783307+00:00._
+… Den här regeringen kommer att ge ytterkanten ett enormt inflytande av den enkla anledningen att den annars faller. Herr talman! Jag är den första att beklaga att regeringsbildningen inte ledde fram till en ny, progressiv, rödgrön regering. Låsta positioner och en ovilja, från flera partier, att genuint kompromissa efter valresultatet har bäddat för det här läget. Men ytterst är det Centerpartiets beslut att 2026-11-30
+
+_Genererat 2026-12-01T06:03:06.361625+00:00._
