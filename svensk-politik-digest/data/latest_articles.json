@@ -1,41 +1,41 @@
 {
-  "fetched_at": "2026-12-02T06:03:09.722355+00:00",
-  "new_count": 12,
+  "fetched_at": "2026-12-02T14:03:15.400704+00:00",
+  "new_count": 3,
   "skipped": {
-    "seen": 50,
-    "offtopic": 110,
-    "old": 13
+    "seen": 58,
+    "offtopic": 138,
+    "old": 11
   },
-  "fetch_errors": 5,
+  "fetch_errors": 1,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 5,
+      "new": 0,
       "ok": true
     },
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 3,
+      "new": 2,
       "ok": true
     },
     {
       "name": "DN Ledare",
-      "feed": "",
-      "new": 0,
-      "ok": false
+      "feed": "https://www.dn.se/ledare/rss/",
+      "new": 1,
+      "ok": true
     },
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
@@ -53,231 +53,71 @@
     {
       "name": "Regeringen.se",
       "feed": "https://www.regeringen.se/Filter/RssFeed?filterType=Taxonomy&filterByType=FilterablePageBase&rootPageReference=0&displayLocal=true",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
       "name": "Riksdagen",
       "feed": "https://data.riksdagen.se/dokumentlista/?sok=regeringsbildning&sort=datum&sortorder=desc&utformat=rss",
-      "new": 1,
+      "new": 0,
       "ok": true
     }
   ],
   "articles": [
     {
-      "url": "https://www.svd.se/a/bknkXq/jakob-forssmed-svarar-ny-regering-sakrar-anslag-till-psykiatrin",
-      "title": "”Ny regering säkrar anslag till psykiatrin”",
-      "source": "SvD Ledare",
-      "kind": "kommentar",
+      "url": "https://www.dn.se/sverige/man-atalas-for-dodshot-mot-ebba-busch",
+      "title": "Man åtalas för dödshot mot Ebba Busch",
+      "source": "DN Nyheter",
+      "kind": "nyhet",
       "published": "2026-12-02",
-      "author": "SvD",
+      "author": "Hugo Ewald",
       "commentator": "",
-      "summary": "Socialminister Jakob Forssmed skriver att låsningen i regeringsbildningen är förklaringen till…",
-      "fulltext": "Socialminister Jakob Forssmed skriver att låsningen i regeringsbildningen är förklaringen till osäkerheten när det gäller satsningen på psykiatrin, i en replik till Svenska Psykiatriska Föreningen.\nDet här är en argumenterande text med syfte att påverka. Åsikterna som uttrycks är skribentens egna.\nI en debattartikel beskriver företrädare för Svenska Psykiatriska Föreningen de problem som uppstår när satsningar på psykiatrin saknas i övergångsregeringens budget ( SvD Debatt 29/11 ).\nJag har både en förklaring till detta och en nyhet som förändrar läget. Förklaringen är att samtliga partier i riksdagen har, utifrån grundlagar och praxis, enats om hur en övergångsbudget ska utformas. Enligt dessa principer ska tidsbegränsade satsningar inte förlängas. Därför avslutades flera satsningar, däribland en stor satsningar på psykiatrin som regeringen gjorde under föregående mandatperiod.\nNyheten är att den budgetmotion som stöds av flest ledamöter i riksdagen – Kristdemokraternas, Moderaternas och Liberalernas gemensamma – innehåller just den satsning som efterlyses av debattörerna. I budgetmotionen föreslås ett tillskott på 1,57 miljarder kronor till regionerna nästa år samt 1 miljard kronor 2028 och 2029 för att möta strukturella behov inom den psykiatriska vården, vilket innebär samma nivå som 2026. Det handlar bland annat om fler vårdplatser, kortare vårdköer särskilt inom barn- och ungdomspsykiatrin, ökad samverkan för patienter med komplexa vårdbehov och stärkt arbete mot ätstörningar och suicid. Jag kan tyvärr konstatera att motsvarande satsningar saknas i övriga budgetmotioner.\nDärtill framgår det av inriktningen för den nya samarbetsregeringen att insatser ska genomföras för ökad tillgänglighet, kvalitet och kortare köer i vården. Särskilt fokus ska läggas på breda insatser för ungas psykiska ohälsa. Psykiatrin ska fortsätta att reformeras och utvecklas både för barn och vuxna.\nJag är den förste att beklaga de låsningar som har försenat regeringsbildningen sedan valet. Men nu kommer vi äntligen vidare. Riksdagen har nu röstat för Ulf Kristersson som statsminister och därmed för en regering bestående av Moderaterna, Kristdemokraterna, Centern och Liberalerna. Vi är redo att ta ansvar och bilda en regering som samlar kraft och fokuserar på Sveriges framtida utmaningar. Det blir en helt ny samverkan, i mitten av svensk politik. Psykisk hälsa är ett område där fler partier bör ha ett starkt intresse av att stödja satsningar och utvecklingsinitiativ.\nStrategin ”Det handlar om livet” innebär en långsiktig inriktning i arbetet mot psykisk ohälsa och suicidprevention så att inte en enda person ska se det som sin utväg att ta sitt liv. Denna långsiktiga inriktning kommer jag och regeringen att fortsätta arbeta för under denna nya mandatperiod.\nJakob Forssmed (KD) socialminister i övergångsregeringen\n”Minskat anslag sänker psykiatriska vården”\nVill du debattera? Klicka här för mer info.",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "regeringsbildning"
-      ],
-      "first_seen": "2026-12-02T06:03:09.722355+00:00"
-    },
-    {
-      "url": "https://www.svt.se/nyheter/inrikes/sds-nya-maktposition-kommer-se-radikal-skiftning",
-      "title": "Tankesmedjorna om SD:s nya position: ”Kommer se radikal skiftning”",
-      "source": "SVT Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-01",
-      "author": "Emma Blomström",
-      "commentator": "",
-      "summary": "Regeringsbeskedet ritar om det politiska landskapet och ställer nya krav på både Sverigedemokraterna och Centerpartiet. – Jag tror att den linjen som C har satt upp nu är helt godtycklig och vi kommer att se en utveckling som vi sett i de andra borgliga partierna, säger Adam Danieli, chef för tankesmedjan Timbro idé.",
-      "fulltext": "Regeringsbeskedet ritar om det politiska landskapet och ställer nya krav på både Sverigedemokraterna och Centerpartiet.\n– Jag tror att den linjen som C har satt upp nu är helt godtycklig och vi kommer att se en utveckling som vi sett i de andra borgliga partierna, säger Adam Danieli, chef för tankesmedjan Timbro idé.\nM, KD, L och C fick under torsdagen igenom en minoritetsregering. För SD innebär den nya regeringskonstellationen en vågmästarroll där regeringen kommer att behöva söka deras stöd – speciellt om den rödgröna sidan går ihop och emot.\n– Jag tror att vi kommer få se en radikal skiftning, säger Adam Danieli, chef för Timbro idé, en tankesmedja finansierad av Svenskt näringsliv.\nDanieli säger att SD vill ha inflytande över regeringen men att deras tid som ett högerparti i ett Tidösamarbete är över. Han tror att partiet nu kommer att försöka locka väljare från vänster samt gå åt det hållet i den ekonomiska politiken.\nCarl Eos, analytiker på konservativa tankesmedjan Oikos med SD-kopplingar, har fått i uppdrag att göra partiets eftervalsanalys. Han säger att Sverigedemokraterna är angelägna om att få en stabil regering på plats, men att de sen kommer fokusera på den egna politiken.\n– Över tid kommer vi inte se Sverigedemokraterna vara inaktiva. Utan de kommer göra allt för att få igenom sin egen politik, säger Carl Eos,\nFör att göra det tror Eos inte att Sverigedemokraterna kommer att ha röda linjer mot något parti.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "Centerpartiet",
-        "Sverigedemokraterna"
-      ],
-      "first_seen": "2026-12-02T06:03:09.722355+00:00"
-    },
-    {
-      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/protokoll/_he0926",
-      "title": "Protokoll 2026/27:26 Tisdagen den 1 december",
-      "source": "Riksdagen",
-      "kind": "officiell",
-      "published": "2026-12-01",
-      "author": "riksdagsinformation@riksdagen.se",
-      "commentator": "",
-      "summary": "… Det är inte utan att man får hålla sig från att ställa frågan vad han tror kan vara svårast en svensk regeringsbildning eller att få till en långtidsbudget i EU. Vi får nog ändå landa i att det som kommer att ta längst tid är den europeiska långtidsbudgeten. Jag tar extra fasta på det statsministern säger om koalitionen sensible seven som har skapats. … 2026-12-01",
-      "fulltext": "Protokoll Riksdagens protokoll 2026/27:26\nI kammarens protokoll finns allt som sägs i kammaren nedskrivet. I protokollet står det också hur partierna har röstat. Ett snabbprotokoll publiceras ungefär sex timmar efter att dagens sista debatt i kammaren är slut. Det slutliga protokollet är färdigt efter några veckor.\nI kammarens protokoll finns allt som sägs i kammaren nedskrivet. I protokollet står det också hur partierna har röstat. Ett snabbprotokoll publiceras ungefär sex timmar efter att dagens sista debatt i kammaren är slut. Det slutliga protokollet är färdigt efter några veckor.",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "regeringsbildning",
-        "statsminister",
-        "koalition"
-      ],
-      "first_seen": "2026-12-02T06:03:09.722355+00:00"
-    },
-    {
-      "url": "https://www.regeringen.se/pressmeddelanden/2026/12/information-och-schema-for-regeringsskiftet-den-4-december",
-      "title": "Information och schema för regeringsskiftet den 4 december",
-      "source": "Regeringen.se",
-      "kind": "officiell",
-      "published": "2026-12-01",
-      "author": "Regeringskansliet",
-      "commentator": "",
-      "summary": "Måndagen den 30 november röstade riksdagen för talman Andreas Norléns förslag att utse Ulf Kristersson (M) till statsminister. Den tillträdande statsministern avger regeringsförklaringen i riksdagen fredagen den 4 december. Det formella regeringsskiftet sker därefter vid en konselj på slottet.",
-      "fulltext": "Måndagen den 30 november röstade riksdagen för talman Andreas Norléns förslag att utse Ulf Kristersson (M) till statsminister. Den tillträdande statsministern avger regeringsförklaringen i riksdagen fredagen den 4 december. Det formella regeringsskiftet sker därefter vid en konselj på slottet.\nDetta är gemensam pressinformation från Kungl. Hovstaterna, Sveriges riksdag och Regeringskansliet.\nFredagen den 4 december klockan 09.00 avger den tillträdande statsministern en regeringsförklaring i kammaren och anmäler vilka övriga statsråd som ska ingå i regeringen.\nDen tillträdande statsministern håller därefter en pressträff i Sammanbindningsbanan, Östra riksdagshuset, cirka klockan 10.00. Plats intas senast klockan 09.45. Riksdagens pressackreditering krävs. Säkerhetskontroll kommer att genomföras.\nFöranmälan till pressträffen (begränsat antal platser): Via e-post till Amos Friedman, presschef hos Moderaterna senast torsdagen den 3 december klockan 12.00. e-post till Amos Friedman - öppnar din e-postklient,\nInformation om riksdagens pressackreditering: Pressackreditering- Riksdagen - extern webbplats,\nDet formella regeringsskiftet sker klockan 11.30 vid en särskild konselj på Kungl. Slottet med H.M. Konungen som ordförande. H.K.H. Kronprinsessan, talmannen och den nya regeringen närvarar. Talmannen överlämnar vid konseljen förordnandet att vara statsminister till Ulf Kristersson. Kungen konstaterar därefter att regeringsskifte har ägt rum. Medieposition för foto-, film- och ljudupptagning samt skrivande reportrar i konseljsalen.\nAckreditering (begränsat antal platser): Via e-post till Kungl. Hovstaternas informationsavdelning senast den 3 december klockan 16.00. e-post till Kungl. Hovstaternas informationsavdelning - öppnar din e-postklient,\nMedia som fått beviljad ackreditering till konseljen samlas vid Västra slottsvalvet, Yttre borggården, klockan 10.30. Säkerhetskontroll kommer att genomföras.\nFototillfälle för ackrediterad media arrangeras efter konseljens slut på Lejonbackens terrass, cirka klockan 13.45. Inpassering från Mynttorget från klockan 12.45 till klockan 13.30.\nFöranmälan till fototillfället (begränsat antal platser) görs via anmälningsformuläret senast den 3 december klockan 16.00: Anmälan till fototillfälle på Lejonbacken den 4 december - extern webbplats,\nVid frågor, kontakta Regeringskansliets presstjänst: e-post till Regeringskansliets presstjänst - öppnar din e-postklient,\nSidan är uppmärkt med följande kategorier\nPublicerad 01 december 2026 · Pressmeddelande från Maria Malmer Stenergard , Utrikesdepartementet\nPublicerad 01 december 2026 · Rättsliga dokument , Skrivelse från Försvarsdepartementet , Regeringen\nPublicerad 01 december 2026 · Departementsserien och promemorior , Rättsliga dokument från Socialdepartementet",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "regeringsskifte",
-        "talman",
-        "statsminister"
-      ],
-      "first_seen": "2026-12-02T06:03:09.722355+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9354132",
-      "title": "Ulf Kristersson om avhoppet: ”Tack för den här tiden”",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-01",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Statsminister Ulf Kristersson kommenterar utrikesminister Maria Malmer Stenergards (M) avhopp från politiken med inlägg på sociala medier. ”Maria, tack för den här tiden och för allt du har gjort för mig, för regeringen och för Sverige”, skriver Kristersson. Kristersson skriver också att han beklagar att utrikesministern nu vill kliva av, och att hon är varmt välkommen tillbaka i hans lag.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9354132'",
-      "matched_terms": [
-        "statsminister"
-      ],
-      "first_seen": "2026-12-02T06:03:09.722355+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9354022",
-      "title": "Hur är det demokratiskt när majoriteten röstade för regeringsskifte?",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-01",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "I en extrasändning från Ekot besvarades lyssnarnas frågor om regeringsbildningen. Lyssnaren David undrar hur det är demokratiskt att Ulf Kristersson (M) kommer bilda regering när majoriteten röstade för ett regeringsskifte. Statsvetaren Jenny Madestam svarar.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9354022'",
-      "matched_terms": [
-        "regeringsbildning",
-        "regeringsskifte"
-      ],
-      "first_seen": "2026-12-02T06:03:09.722355+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9354035",
-      "title": "Kan regeringen behöva regera på oppositionens budget?",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-01",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "I en extrasändning från Ekot besvarades lyssnarnas frågor om regeringsbildningen. Kan regeringen behöva regera på oppositionens budget? Vad bygger det på, undrar lyssnaren Veronika. Statsvetaren Jenny Madestam svarar.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9354035'",
-      "matched_terms": [
-        "regeringsbildning"
-      ],
-      "first_seen": "2026-12-02T06:03:09.722355+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9354027",
-      "title": "Varför säger Andersson (S) att det kan bli extraval ändå?",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-01",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "I en extrasändning från Ekot besvarades lyssnarnas frågor om regeringsbildningen. Lyssnaren Marianne undrar varför Magdalena Andersson (S) efter statsministeromröstningen sa att hon tror att det kan bli extraval ändå. Ekots inrikespolitiska kommentator Helena Gissén svarar.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9354027'",
-      "matched_terms": [
-        "regeringsbildning",
-        "statsminister"
-      ],
-      "first_seen": "2026-12-02T06:03:09.722355+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9354019",
-      "title": "Hur kunde Ulf Kristersson bli statsminister?",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-01",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "I en extrasändning från Ekot besvarades lyssnarnas frågor om regeringsbildningen. Lyssnaren Anders undrar hur Ulf Kristersson (M) kunde bli statsminister när 127 riksdagsledamöter röstade för och 158 emot. Ekots inrikespolitiska kommentator Helena Gissén svarar.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9354019'",
-      "matched_terms": [
-        "regeringsbildning",
-        "statsminister"
-      ],
-      "first_seen": "2026-12-02T06:03:09.722355+00:00"
-    },
-    {
-      "url": "https://www.dn.se/sverige/avgangskraven-mot-s-ledaren-kan-vara-ratt-pa-langre-sikt",
-      "title": "Avgångskraven mot S-ledaren: ”Kan vara rätt på längre sikt”",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-01",
-      "author": "Molly Karlsson Inde",
-      "commentator": "",
-      "summary": "Trots en rödgrön majoritet och S-ledarens uttalade tro på sin förmåga som ”stenhård förhandlare” är Ulf Kristersson åter statsminister. Nu växer frågan om S väg framåt inom partiet. Flera anser dock att det vore fel att byta partiledare just nu. – Jag tror att det kan vara rätt på lite längre sikt, säger en S-källa i riksdagen.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-02 07:02\nArtikelns ursprungsadress: https://www.dn.se/sverige/avgangskraven-mot-s-ledaren-kan-vara-ratt-pa-langre-sikt/\nTrots en rödgrön majoritet och S-ledarens uttalade tro på sin förmåga som ”stenhård förhandlare” är Ulf Kristersson åter statsminister.\nNu växer frågan om S väg framåt inom partiet. Flera anser dock att det vore fel att byta partiledare just nu.\n– Jag tror att det kan vara rätt på lite längre sikt, säger en S-källa i riksdagen.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "statsminister",
-        "partiledar"
-      ],
-      "first_seen": "2026-12-02T06:03:09.722355+00:00"
-    },
-    {
-      "url": "https://www.dn.se/sverige/rodgrona-styret-utokar-sin-politiska-stab-kraftigt-osmakligt",
-      "title": "Rödgröna styret utökar sin politiska stab kraftigt: ”Osmakligt”",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-01",
-      "author": "Lars Näslund",
-      "commentator": "",
-      "summary": "Göteborgs 18 kommunalråd får en utökad stab av politiska sekreterare. Det rödgröna styrets ökar med omkring 50 procent samtidigt som oppositionens minskar. – Jag tycker det är osmakligt, säger Moderaternas Hampus Magnusson. – Jag tycker att omfördelningen är rimlig, säger Socialdemokraternas Jonas Attenius.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-02 07:03\nArtikelns ursprungsadress: https://www.dn.se/sverige/rodgrona-styret-utokar-sin-politiska-stab-kraftigt-osmakligt/\nGöteborgs 18 kommunalråd får en utökad stab av politiska sekreterare. Det rödgröna styrets ökar med omkring 50 procent samtidigt som oppositionens minskar.\n– Jag tycker det är osmakligt, säger Moderaternas Hampus Magnusson.\n– Jag tycker att omfördelningen är rimlig, säger Socialdemokraternas Jonas Attenius.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nPraxis i Göteborg har varit att partierna före valen gör upp om den kommande mandatperiodens politiska organisation. Men den här gången har samtalen dragit ut på tiden och havererat.\nEfter valet styr Socialdemokraterna, Vänsterpartiet och Miljöpartiet Göteborg med egen majoritet och i ett förslag som läggs fram för kommunstyrelsens arbetsutskott på onsdagen sker påtagliga förändringar av storleken på partiernas staber.\nI dag har S, V och MP sammantaget 22 politiska sekreterare men enligt Moderaterna innebär förslaget för kommande mandatperiod, som börjar vid årsskiftet, att den staben utökas till 33 tjänster, alltså omkring 50 procent.\nFör partierna M, D, L. KD och SD, som haft 22 tjänster, minskar de till preliminärt 16. Hur det blir för Centerpartiet, som de senaste åren haft tre, är ännu oklart.\nI sin motivering hänvisar styret till att oppositionen den senaste mandatperioden haft runt 60 procent av det totala antalet politiska tjänstemän.\nS, V och MP pekar också på den nationella nivån och skriver att ”i rikspolitiken är det en självklarhet att de partier som innehar regeringsmakten tilldelas väsentligt högre resurstilldelning (...)”.\nDen nya modellen, skriver de, ”innebär en förskjutning där styrande partier får något mer resurser och partier i opposition får något färre” men att det på totalen ”är ungefär lika många”.\nMan nämner också att det separata partistödet höjs och att det, relativt sett, mest gynnar de minsta partierna.\nOppositionens ledare Hampus Magnusson (M) säger att han har räknat till att staberna på totalen ökas med ett par tjänster.\n– Det sker i en tid då de flesta partier sagt att Göteborg måste minska på administration och kommunikation, inte minst har Jonas Attenius (S-ledaren, reds anm) själv gjort ett stort nummer av att den typen av tjänster behöver minska . Hur man man då med någon trovärdighet skära ner på annat håll?\nMagnusson menar också att det är ”osmakligt” och ”närmast odemokratiskt” att driva igenom förändringen utan att man är överens.\n– Det heter ju att det ska vara en överenskommelse, men här blir det ett ensidigt beslut från ett styre som nu, efter valet, har majoritet. Det är inte heller anständigt att komma med besked som påverkar enskilda människors tillvaro bara en månad innan vissa tvingas lämna sina jobb.\nSD-ledaren Jörgen Fogelklou resonerar på ett liknande sätt.\n– Sånt här ska man komma överens om, och givetvis före valet. För vår del får vi gå ner från fyra till tre i staben.\nJonas Attenius (S) är kommunstyrelsens ordförande. Att man inte kom överens före valet låter han förstå berodde på att Moderaterna även ville ha med SD vid förhandlingsbordet, och att partier på hans sida inte ville gå med på det.\n– Vi har haft ett gammalt lapptäcke. Nu gjorde vi ett omtag och bjöd in till samtal för ett år sedan. Men när M ville ha med SD lyckades vi inte få till det.\nÄr det inte synd att vara överens om spelreglerna för den politiska apparaten?\n– Absolut. Men nu går vi från att oppositionen haft runt 60 procent av de politiska sekreterartjänsterna till att få kring 40 medan styret nu får 60. Det kan jag tycka är rimligt och speglar ansvaret att styra rikets andra stad.\nPå totalen ökar antalet samtidigt som ni vill minsta stadens administration.\n– Ja, det blir några fler, säger han och fortsätter:\n– Men man måste se det som en helhet. Vi ökar stödet till partiernas grundläggande arbete och det gynnar främst de minsta partierna. Och eftersom oppositionen har ganska många små partier och det är rimligt att de får vissa grundläggande resurser så uppstår en viss ökning.\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nGöteborg ska spara i byråkratin – men avfärdar ”Elon Musk-metoden”\nAvgångskraven mot S-ledaren: ”Kan vara rätt på längre sikt”\nAndreas Johansson Heinö: Mitten är inte död – men nu består den av Sverigedemokraterna",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "Moderaterna",
-        "Socialdemokraterna"
-      ],
-      "first_seen": "2026-12-02T06:03:09.722355+00:00"
-    },
-    {
-      "url": "https://www.dn.se/kultur/catia-hultquist-elisabeth-thand-ringqvist-har-svidat-om-fran-flanell-till-ostermalmsk-sidenskjorta",
-      "title": "Catia Hultquist: Elisabeth Thand Ringqvist har svidat om från flanell till östermalmsk sidenskjorta",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-01",
-      "author": "Catia Hultquist",
-      "commentator": "",
-      "summary": "Centerpartiet har inte bara gjort en politisk omsvängning – partiledaren har dessutom bytt stil. Elisabeth Thand Ringqvists flanellskjortor ligger numera för utförsäljning på Tradera. Verkligheten överträffar dikten, konstaterar Catia Hultquist.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-02 07:03\nArtikelns ursprungsadress: https://www.dn.se/kultur/catia-hultquist-elisabeth-thand-ringqvist-har-svidat-om-fran-flanell-till-ostermalmsk-sidenskjorta/\nCenterpartiet har inte bara gjort en politisk omsvängning – partiledaren har dessutom bytt stil. Elisabeth Thand Ringqvists flanellskjortor ligger numera för utförsäljning på Tradera. Verkligheten överträffar dikten, konstaterar Catia Hultquist.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.",
+      "summary": "En man i 35-årsåldern bosatt i Västsverige åtalas för att ha dödshotat Kristdemokraternas partiledare Ebba Busch. Mannen ska den 18 augusti ha skrivit ”Ebba busch ska dödas!” i en kommentar till ett inlägg KD-ledaren publicerade på Instagram.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-02 15:01\nArtikelns ursprungsadress: https://www.dn.se/sverige/man-atalas-for-dodshot-mot-ebba-busch/\nEn man i 35-årsåldern bosatt i Västsverige åtalas för att ha dödshotat Kristdemokraternas partiledare Ebba Busch. Mannen ska den 18 augusti ha skrivit ”Ebba busch ska dödas!” i en kommentar till ett inlägg KD-ledaren publicerade på Instagram.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nDen misstänkta mannen nekar till brott och uppger att hans syfte inte var att hota Ebba Busch. I förhör uppger han att han skrev kommentaren på grund av vad han anser är KD-ledarens åsikter om Israel.\n– Hon var för att Israel skulle invadera Palestina. Tänk om hon skulle sätta sig i den situationen.\nHan beskriver hotet mot Ebba Busch som att det var en ”åsikt”.\n– Ja, men om hon dör, hon är lika värdig som Palestinier om man säger så, säger mannen när förhörsledaren ber honom att utveckla vad man menar med detta. I förhör beskriver Ebba Busch årets valrörelse som intensiv, med många hårda kommentarer på sociala medier. Hon uppger vidare att många kommentarer gått henne förbi, men att mannens kommentar är en av de som fastnat i och med att det var ett ”rakt dödshot”. – Inlägget är kort och explicit. Jag har inte fastnat vid den något djupare men i och med att den är kort och explicit så är den noterad och jag visste att den hade blivit anmäld av en medarbetare hos mig. Ebba Busch uppger i förhöret att kommentaren dock är långt ifrån den värsta som hon utsatts för under valrörelsen. Men hon berättar att hennes stab gjort en anmälan för att mannen som skrivit kommentaren ska kunna utredas av rättsväsendet. – Det gör jag i syfte för jag vill veta; är det här en person som är kapabel att gå från ord till handling? Jag har säkerhetsarrangemang runt mig, andra har det inte. Skriver den här personen sådana kommentarer till andra personer? Hade jag varit ny i politiken så hade en sådan sak varit nog för att man slutat.\nMannen, som misstänks för olaga hot, dömdes tidigare i april för att ha dödshotat en annan person på sociala medier. Upprinnelsen till det hotet var att han och personen hade olika politiska åsikter.\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nMax Hjelm: Dadgostar sa en sak i 78 dagar – nu vill hon att vi ska glömma den\nAvgångskraven mot S-ledaren: ”Kan vara rätt på längre sikt”\nMaria Malmer Stenergard lämnar politiken: ”Vemodigt”",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
         "partiledar",
-        "Centerpartiet"
+        "Kristdemokraterna"
       ],
-      "first_seen": "2026-12-02T06:03:09.722355+00:00"
+      "first_seen": "2026-12-02T14:03:15.400704+00:00"
+    },
+    {
+      "url": "https://www.dn.se/ledare/max-hjelm-dadgostar-sa-en-sak-i-78-dagar-nu-vill-hon-att-vi-ska-glomma-den",
+      "title": "Max Hjelm: Dadgostar sa en sak i 78 dagar – nu vill hon att vi ska glömma den",
+      "source": "DN Nyheter",
+      "kind": "kommentar",
+      "published": "2026-12-02",
+      "author": "Max Hjelm",
+      "commentator": "",
+      "summary": "Nu, när regeringsbildningen är över och de rödgröna förlorat, påstår Vänsterpartiet att de varit kompromissvilliga. Sanningen är en helt annan.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-02 15:02\nArtikelns ursprungsadress: https://www.dn.se/ledare/max-hjelm-dadgostar-sa-en-sak-i-78-dagar-nu-vill-hon-att-vi-ska-glomma-den/\nNu, när regeringsbildningen är över och de rödgröna förlorat, påstår Vänsterpartiet att de varit kompromissvilliga. Sanningen är en helt annan.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nSVT:s reporter fångade Nooshi Dadgostar i en mörk korridor under jord när hon i måndags var på språng mot riksdagens plenisal (spoilervarning: för att rösta rött till Ulf Kristersson som statsminister).\nJournalisten frågade varför Vänsterpartiet inte accepterat budet med en hel del vänsterpolitik och tjänstemän i Regeringskansliet. Nu när det i stället blir en högerregering, utan några vinster för vänstern.\nDadgostar svarade att inget de velat ha fanns på pappret, utan att: ”Centerpartiet krävde ju att hela deras politik skulle genomföras och att inflytandet från oss skulle trängas bort. Klarar man inte att kompromissa alls, då gör man som Centerpartiet gjorde nu – man lämnar.”\nFörvandla mig till en stor lägenhet och kalla mig för våning: det är en chockerande syn på vad som hänt de senaste nästan 80 dagarna sedan valet.\nC var så tydliga med att de ville lösa förhandlingarna att de lade ned sina krav kring marknadshyror redan innan valrörelsen drog igång. I det bud som presenterades förra söndagen ingick en rad godbitar från V:s program – hyresrabatter, tandvårdsreform, arbetstidsförkortning för vissa välfärdsarbetare, Vänsterns förslag om ”Sverigepriser” på el, stärkt sjuk- och aktivitetsersättning med mera! V erbjöds också tjänstemän och statssekreterare i både statsrådsberedningen och finansdepartementet.\nSkulle det vara att minimera V:s inflytande? Kräva att hela C:s politik ska genomföras? Nej, Dadgostars historieskrivning är en uppvisning i förnekelse.\nVad gjorde Vänsterpartiet medan C förhandlade och kompromissade? Företrädaren Ida Gabrielsson satt ideligen i tv och på X och lät som Oskar Linnros när han sjunger ”mitt namn är mycket – och jag vill ha mer”. Ministerposter var ett icke förhandlingsbart krav, upprepades igen och igen. I DN ( 5/11 ) förklarade hon Nooshi Dadgostars förhållningssätt som: ”Centerpartisterna får fan skylla sig själva. Nu får de äta upp all vänsterpolitik.”\nKompromiss fanns uppenbarligen inte i Dadgostars och Gabrielssons ordbok. Vi alla såg och hörde hur de stod i upplysta tv-studior och svor vid sin orubblighet. Och nu vill de att vi ska misstro våra egna ögon och öron.\nMax Hjelm: Herregud, nu får det räcka med attackerna mot Carina Bergfeldt\nMax Hjelm: Kolla vad som går att göra om man inte är beroende av Sverigedemokraterna!\nDN:s ledarredaktion: C hade pistolen mot huvudet – men det svåraste är kvar\n”Nooshi är tyst, men hennes sambo pratar”\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nLedare: C hade pistolen mot huvudet – men det svåraste är kvar\nMax Hjelm: Herregud, nu får det räcka med attackerna mot Carina Bergfeldt\nMax Hjelm: Kolla vad som går att göra om man inte är beroende av Sverigedemokraterna!",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "regeringsbildning",
+        "Vänsterpartiet"
+      ],
+      "first_seen": "2026-12-02T14:03:15.400704+00:00"
+    },
+    {
+      "url": "https://www.dn.se/ledare/andreas-johansson-heino-mitten-ar-inte-dod-men-nu-bestar-den-av-sverigedemokraterna",
+      "title": "Andreas Johansson Heinö: Mitten är inte död – men nu består den av Sverigedemokraterna",
+      "source": "DN Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-01",
+      "author": "Andreas Johansson Heinö",
+      "commentator": "",
+      "summary": "Moderaterna och Socialdemokraterna har förvandlats till statister i Ida Gabrielssons och Jimmie Åkessons show. Kristerssons nya regering är den mest oväntade i svensk politisk historia. KOLUMNEN. Andreas Johansson Heinö är doktor i statsvetenskap, förläggare vid Timbro förlag och fristående kolumnist på DN:s ledarsida.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '406 Not Acceptable' for url 'https://www.dn.se/ledare/andreas-johansson-heino-mitten-ar-inte-dod-men-nu-bestar-den-av-sverigedemokraterna'",
+      "matched_terms": [
+        "Moderaterna",
+        "Socialdemokraterna",
+        "Sverigedemokraterna"
+      ],
+      "first_seen": "2026-12-02T14:03:15.400704+00:00"
     }
   ]
 }
