@@ -10,6 +10,7 @@ När Ludvig säger "boken", "bokprojektet", "kapitlen" eller frågar om du känn
 Resten av repot är dashboards och dataflöden (SB Admin 2-mall): `valjare/`, `byggfastighet/`, `marknadspuls/`, SEB- och ING-digest. De hör inte till boken.
 
 ## Status 2026-12-02
+- Kapitel 1–5 och Wien-utkastet lästa i sin helhet; sammanfattning per kapitel finns i skillen `bostadsboken`.
 - Förslag om Accelerationskontoret inlagt i Kap 5 som spårad ändring, väntar på Ludvigs godkännande. Fakta från direktiven kontrollerade; förlängning, överklagandeförslag och 10-miljardersfond är **inte** verifierade.
 
 ## Preferenser
