@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-02T14:03:15.400704+00:00",
-  "new_count": 3,
+  "fetched_at": "2026-12-03T06:02:56.885623+00:00",
+  "new_count": 1,
   "skipped": {
-    "seen": 58,
-    "offtopic": 138,
-    "old": 11
+    "seen": 54,
+    "offtopic": 147,
+    "old": 8
   },
-  "fetch_errors": 1,
+  "fetch_errors": 0,
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -23,13 +23,13 @@
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 2,
+      "new": 1,
       "ok": true
     },
     {
       "name": "DN Ledare",
       "feed": "https://www.dn.se/ledare/rss/",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
@@ -65,59 +65,21 @@
   ],
   "articles": [
     {
-      "url": "https://www.dn.se/sverige/man-atalas-for-dodshot-mot-ebba-busch",
-      "title": "Man åtalas för dödshot mot Ebba Busch",
+      "url": "https://www.dn.se/sverige/kallor-c-ledarens-garanti-stammer-inte",
+      "title": "Källor: C-ledarens ”garanti” stämmer inte",
       "source": "DN Nyheter",
       "kind": "nyhet",
       "published": "2026-12-02",
-      "author": "Hugo Ewald",
+      "author": "Molly Karlsson Inde",
       "commentator": "",
-      "summary": "En man i 35-årsåldern bosatt i Västsverige åtalas för att ha dödshotat Kristdemokraternas partiledare Ebba Busch. Mannen ska den 18 augusti ha skrivit ”Ebba busch ska dödas!” i en kommentar till ett inlägg KD-ledaren publicerade på Instagram.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-02 15:01\nArtikelns ursprungsadress: https://www.dn.se/sverige/man-atalas-for-dodshot-mot-ebba-busch/\nEn man i 35-årsåldern bosatt i Västsverige åtalas för att ha dödshotat Kristdemokraternas partiledare Ebba Busch. Mannen ska den 18 augusti ha skrivit ”Ebba busch ska dödas!” i en kommentar till ett inlägg KD-ledaren publicerade på Instagram.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nDen misstänkta mannen nekar till brott och uppger att hans syfte inte var att hota Ebba Busch. I förhör uppger han att han skrev kommentaren på grund av vad han anser är KD-ledarens åsikter om Israel.\n– Hon var för att Israel skulle invadera Palestina. Tänk om hon skulle sätta sig i den situationen.\nHan beskriver hotet mot Ebba Busch som att det var en ”åsikt”.\n– Ja, men om hon dör, hon är lika värdig som Palestinier om man säger så, säger mannen när förhörsledaren ber honom att utveckla vad man menar med detta. I förhör beskriver Ebba Busch årets valrörelse som intensiv, med många hårda kommentarer på sociala medier. Hon uppger vidare att många kommentarer gått henne förbi, men att mannens kommentar är en av de som fastnat i och med att det var ett ”rakt dödshot”. – Inlägget är kort och explicit. Jag har inte fastnat vid den något djupare men i och med att den är kort och explicit så är den noterad och jag visste att den hade blivit anmäld av en medarbetare hos mig. Ebba Busch uppger i förhöret att kommentaren dock är långt ifrån den värsta som hon utsatts för under valrörelsen. Men hon berättar att hennes stab gjort en anmälan för att mannen som skrivit kommentaren ska kunna utredas av rättsväsendet. – Det gör jag i syfte för jag vill veta; är det här en person som är kapabel att gå från ord till handling? Jag har säkerhetsarrangemang runt mig, andra har det inte. Skriver den här personen sådana kommentarer till andra personer? Hade jag varit ny i politiken så hade en sådan sak varit nog för att man slutat.\nMannen, som misstänks för olaga hot, dömdes tidigare i april för att ha dödshotat en annan person på sociala medier. Upprinnelsen till det hotet var att han och personen hade olika politiska åsikter.\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nMax Hjelm: Dadgostar sa en sak i 78 dagar – nu vill hon att vi ska glömma den\nAvgångskraven mot S-ledaren: ”Kan vara rätt på längre sikt”\nMaria Malmer Stenergard lämnar politiken: ”Vemodigt”",
+      "summary": "C-ledaren Elisabeth Thand Ringqvist säger att de ledamöter som röstade rött till Ulf Kristersson som statsminister har garanterat att följa partilinjen framöver. Men enligt DN:s källor finns ingen sådan överenskommelse. I stället har flera nej-röstande sagt att de tänker bevaka hur regeringens samarbete utvecklas.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-03 07:02\nArtikelns ursprungsadress: https://www.dn.se/sverige/kallor-c-ledarens-garanti-stammer-inte/\nC-ledaren Elisabeth Thand Ringqvist säger att de ledamöter som röstade rött till Ulf Kristersson som statsminister har garanterat att följa partilinjen framöver.\nMen enligt DN:s källor finns ingen sådan överenskommelse.\nI stället har flera nej-röstande sagt att de tänker bevaka hur regeringens samarbete utvecklas.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "partiledar",
-        "Kristdemokraterna"
+        "statsminister"
       ],
-      "first_seen": "2026-12-02T14:03:15.400704+00:00"
-    },
-    {
-      "url": "https://www.dn.se/ledare/max-hjelm-dadgostar-sa-en-sak-i-78-dagar-nu-vill-hon-att-vi-ska-glomma-den",
-      "title": "Max Hjelm: Dadgostar sa en sak i 78 dagar – nu vill hon att vi ska glömma den",
-      "source": "DN Nyheter",
-      "kind": "kommentar",
-      "published": "2026-12-02",
-      "author": "Max Hjelm",
-      "commentator": "",
-      "summary": "Nu, när regeringsbildningen är över och de rödgröna förlorat, påstår Vänsterpartiet att de varit kompromissvilliga. Sanningen är en helt annan.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-02 15:02\nArtikelns ursprungsadress: https://www.dn.se/ledare/max-hjelm-dadgostar-sa-en-sak-i-78-dagar-nu-vill-hon-att-vi-ska-glomma-den/\nNu, när regeringsbildningen är över och de rödgröna förlorat, påstår Vänsterpartiet att de varit kompromissvilliga. Sanningen är en helt annan.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nSVT:s reporter fångade Nooshi Dadgostar i en mörk korridor under jord när hon i måndags var på språng mot riksdagens plenisal (spoilervarning: för att rösta rött till Ulf Kristersson som statsminister).\nJournalisten frågade varför Vänsterpartiet inte accepterat budet med en hel del vänsterpolitik och tjänstemän i Regeringskansliet. Nu när det i stället blir en högerregering, utan några vinster för vänstern.\nDadgostar svarade att inget de velat ha fanns på pappret, utan att: ”Centerpartiet krävde ju att hela deras politik skulle genomföras och att inflytandet från oss skulle trängas bort. Klarar man inte att kompromissa alls, då gör man som Centerpartiet gjorde nu – man lämnar.”\nFörvandla mig till en stor lägenhet och kalla mig för våning: det är en chockerande syn på vad som hänt de senaste nästan 80 dagarna sedan valet.\nC var så tydliga med att de ville lösa förhandlingarna att de lade ned sina krav kring marknadshyror redan innan valrörelsen drog igång. I det bud som presenterades förra söndagen ingick en rad godbitar från V:s program – hyresrabatter, tandvårdsreform, arbetstidsförkortning för vissa välfärdsarbetare, Vänsterns förslag om ”Sverigepriser” på el, stärkt sjuk- och aktivitetsersättning med mera! V erbjöds också tjänstemän och statssekreterare i både statsrådsberedningen och finansdepartementet.\nSkulle det vara att minimera V:s inflytande? Kräva att hela C:s politik ska genomföras? Nej, Dadgostars historieskrivning är en uppvisning i förnekelse.\nVad gjorde Vänsterpartiet medan C förhandlade och kompromissade? Företrädaren Ida Gabrielsson satt ideligen i tv och på X och lät som Oskar Linnros när han sjunger ”mitt namn är mycket – och jag vill ha mer”. Ministerposter var ett icke förhandlingsbart krav, upprepades igen och igen. I DN ( 5/11 ) förklarade hon Nooshi Dadgostars förhållningssätt som: ”Centerpartisterna får fan skylla sig själva. Nu får de äta upp all vänsterpolitik.”\nKompromiss fanns uppenbarligen inte i Dadgostars och Gabrielssons ordbok. Vi alla såg och hörde hur de stod i upplysta tv-studior och svor vid sin orubblighet. Och nu vill de att vi ska misstro våra egna ögon och öron.\nMax Hjelm: Herregud, nu får det räcka med attackerna mot Carina Bergfeldt\nMax Hjelm: Kolla vad som går att göra om man inte är beroende av Sverigedemokraterna!\nDN:s ledarredaktion: C hade pistolen mot huvudet – men det svåraste är kvar\n”Nooshi är tyst, men hennes sambo pratar”\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nLedare: C hade pistolen mot huvudet – men det svåraste är kvar\nMax Hjelm: Herregud, nu får det räcka med attackerna mot Carina Bergfeldt\nMax Hjelm: Kolla vad som går att göra om man inte är beroende av Sverigedemokraterna!",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "regeringsbildning",
-        "Vänsterpartiet"
-      ],
-      "first_seen": "2026-12-02T14:03:15.400704+00:00"
-    },
-    {
-      "url": "https://www.dn.se/ledare/andreas-johansson-heino-mitten-ar-inte-dod-men-nu-bestar-den-av-sverigedemokraterna",
-      "title": "Andreas Johansson Heinö: Mitten är inte död – men nu består den av Sverigedemokraterna",
-      "source": "DN Ledare",
-      "kind": "kommentar",
-      "published": "2026-12-01",
-      "author": "Andreas Johansson Heinö",
-      "commentator": "",
-      "summary": "Moderaterna och Socialdemokraterna har förvandlats till statister i Ida Gabrielssons och Jimmie Åkessons show. Kristerssons nya regering är den mest oväntade i svensk politisk historia. KOLUMNEN. Andreas Johansson Heinö är doktor i statsvetenskap, förläggare vid Timbro förlag och fristående kolumnist på DN:s ledarsida.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '406 Not Acceptable' for url 'https://www.dn.se/ledare/andreas-johansson-heino-mitten-ar-inte-dod-men-nu-bestar-den-av-sverigedemokraterna'",
-      "matched_terms": [
-        "Moderaterna",
-        "Socialdemokraterna",
-        "Sverigedemokraterna"
-      ],
-      "first_seen": "2026-12-02T14:03:15.400704+00:00"
+      "first_seen": "2026-12-03T06:02:56.885623+00:00"
     }
   ]
 }
