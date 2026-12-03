@@ -1,29 +1,29 @@
 {
-  "fetched_at": "2026-12-03T06:02:56.885623+00:00",
-  "new_count": 1,
+  "fetched_at": "2026-12-03T14:03:19.935070+00:00",
+  "new_count": 3,
   "skipped": {
-    "seen": 54,
-    "offtopic": 147,
+    "seen": 48,
+    "offtopic": 151,
     "old": 8
   },
-  "fetch_errors": 0,
+  "fetch_errors": 2,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 0,
+      "new": 2,
       "ok": true
     },
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
@@ -65,21 +65,61 @@
   ],
   "articles": [
     {
-      "url": "https://www.dn.se/sverige/kallor-c-ledarens-garanti-stammer-inte",
-      "title": "Källor: C-ledarens ”garanti” stämmer inte",
-      "source": "DN Nyheter",
+      "url": "https://www.svt.se/nyheter/inrikes/jubel-i-m-fastet-efter-kristerssons-comeback",
+      "title": "Jubel i M-fästet efter Kristerssons comeback",
+      "source": "SVT Nyheter",
       "kind": "nyhet",
-      "published": "2026-12-02",
-      "author": "Molly Karlsson Inde",
+      "published": "2026-12-03",
+      "author": "Jenny Lagerstedt",
       "commentator": "",
-      "summary": "C-ledaren Elisabeth Thand Ringqvist säger att de ledamöter som röstade rött till Ulf Kristersson som statsminister har garanterat att följa partilinjen framöver. Men enligt DN:s källor finns ingen sådan överenskommelse. I stället har flera nej-röstande sagt att de tänker bevaka hur regeringens samarbete utvecklas.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-03 07:02\nArtikelns ursprungsadress: https://www.dn.se/sverige/kallor-c-ledarens-garanti-stammer-inte/\nC-ledaren Elisabeth Thand Ringqvist säger att de ledamöter som röstade rött till Ulf Kristersson som statsminister har garanterat att följa partilinjen framöver.\nMen enligt DN:s källor finns ingen sådan överenskommelse.\nI stället har flera nej-röstande sagt att de tänker bevaka hur regeringens samarbete utvecklas.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.",
+      "summary": "Att Ulf Kristersson (M) har valts till statsminister välkomnas i Danderyd. Men i Moderaternas starkaste fäste finns också en oro för framtiden.",
+      "fulltext": "Att Ulf Kristersson (M) har valts till statsminister välkomnas i Danderyd. Men i Moderaternas starkaste fäste finns också en oro för framtiden.\nTrots att Moderaterna förlorade makten efter valet, så blev Ulf Kristersson vald till statsminister i veckan.\nFör många borgerliga väljarna var det ett välkommet besked.\nI Moderaternas starkaste fäste, Danderyd utanför Stockholm, är glädjen stor. Samtidigt uttrycker flera en viss oro för framtiden.\n– De blir svaga politiskt, vilket gör att det blir lite ”mellanmjölk”, säger väljaren Sofie.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "statsminister"
+        "statsminister",
+        "Moderaterna"
       ],
-      "first_seen": "2026-12-03T06:02:56.885623+00:00"
+      "first_seen": "2026-12-03T14:03:19.935070+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9355281",
+      "title": "S och M kommer samtala om budgeten: ”Desperata”",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-03",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Socialdemokraterna kommer att träffa Moderaterna i eftermiddag för att samtala om budgeten, det uppger S-källor för Ekot. Mikael Damberg, Socialdemokraternas ekonomiskpolitiska talesperson bekräftar att han är inbjuden till samtal men ser det som att regeringen är desperat. Sverigedemokraterna gav idag besked om att partiet inte kommer att rösta för den budgetmotion som M, KD och L har lagt fram, utan kommer att rösta för övergångsbudgeten.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9355281'",
+      "matched_terms": [
+        "Moderaterna",
+        "Socialdemokraterna",
+        "Sverigedemokraterna"
+      ],
+      "first_seen": "2026-12-03T14:03:19.935070+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9355144",
+      "title": "SD säger nej till regeringens budget",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-03",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Det är öppet vilken budget som kommer röstas igenom av riksdagen nästa vecka. Socialdemokraterna, Vänsterpartiet och Miljöpartiet har skrivit ihop ett budgetförslag. Det samlar fler röster än regeringspartiernas budget om inte regeringen och Sverigedemokraterna enas. Men SD ska rösta på övergångsbudgeten som var tänkt som en tillfällig lösning. SD hoppas att regeringspartierna också ska rösta på den. Annars vinner den rödgröna oppositionens budget.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9355144'",
+      "matched_terms": [
+        "Miljöpartiet",
+        "Socialdemokraterna",
+        "Sverigedemokraterna",
+        "Vänsterpartiet"
+      ],
+      "first_seen": "2026-12-03T14:03:19.935070+00:00"
     }
   ]
 }
