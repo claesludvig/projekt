@@ -1,41 +1,41 @@
 {
-  "fetched_at": "2026-12-04T06:02:19.972933+00:00",
-  "new_count": 8,
+  "fetched_at": "2026-12-04T14:02:26.908413+00:00",
+  "new_count": 17,
   "skipped": {
-    "seen": 41,
-    "offtopic": 149,
-    "old": 12
+    "seen": 35,
+    "offtopic": 124,
+    "old": 9
   },
-  "fetch_errors": 3,
+  "fetch_errors": 9,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 2,
+      "new": 3,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 3,
+      "new": 6,
       "ok": true
     },
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 1,
+      "new": 6,
       "ok": true
     },
     {
       "name": "DN Ledare",
-      "feed": "https://www.dn.se/ledare/rss/",
-      "new": 1,
-      "ok": true
+      "feed": "",
+      "new": 0,
+      "ok": false
     },
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 1,
+      "new": 2,
       "ok": true
     },
     {
@@ -65,145 +65,308 @@
   ],
   "articles": [
     {
-      "url": "https://www.sverigesradio.se/artikel/9355797",
-      "title": "I dag presenterar Kristersson sina ministrar och mål",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-04",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "I dag presenterar statsminister Ulf Kristersson regeringsförklaringen för den nya borgerliga regeringen och namnen på ministrarna i regeringen. Regeringen kan få svårt att få igenom sin politik i riksdagen eftersom den behöver stöd av Sverigedemokraterna eller något annat parti i oppositionen Det väntas en del nya ministrar, bland annat på posten som utrikesminister och näringsminister. Centerledaren Elisabeth Thand Ringqvist får en tung post.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9355797'",
-      "matched_terms": [
-        "statsminister",
-        "Sverigedemokraterna"
-      ],
-      "first_seen": "2026-12-04T06:02:19.972933+00:00"
-    },
-    {
-      "url": "https://www.dn.se/ledare/kristerssons-dokument-ar-fullt-av-fluff-och-en-fornedringsklausul",
-      "title": "Ledare: Kristerssons dokument är fullt av fluff – och en förnedringsklausul",
-      "source": "DN Ledare",
+      "url": "https://www.svd.se/a/r8gbX8/kristersson-folket-vill-se-samarbete-i-politiken",
+      "title": "Kristersson: Folket vill se samarbete i politiken",
+      "source": "SvD Ledare",
       "kind": "kommentar",
       "published": "2026-12-04",
-      "author": "DN:s ledarredaktion",
+      "author": "Peter Wallberg/TT, Maria Davidsson/TT, Anja Haglund/TT",
       "commentator": "",
-      "summary": "Tidös kriminal- och migrationspolitik ligger alltså i allt väsentligt fast. I övrigt består överenskommelsen som regeringspartierna tagit fram mest av tomma ord. Statsministern skaffar sig manöverutrymme – hur tänker han använda det?",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-04 07:01\nArtikelns ursprungsadress: https://www.dn.se/ledare/kristerssons-dokument-ar-fullt-av-fluff-och-en-fornedringsklausul/\nTidös kriminal- och migrationspolitik ligger alltså i allt väsentligt fast. I övrigt består överenskommelsen som regeringspartierna tagit fram mest av tomma ord. Statsministern skaffar sig manöverutrymme – hur tänker han använda det?\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nMan kan säga mycket om Tidöavtalet , men inte att det saknade konkretion. Vad som ska göras, hur och när – det är tydligt specificerat. Vandelskrav, visitationszoner, borttaget stöd till den havsbaserade vindkraften och mycket mer finns tydligt nedkritat. Bakom dokumentet stod också flera partier – främst Sverigedemokraterna och Moderaterna – som visste vad de ville ha uträttat.\nSamma sak gällde för januariavtalet , även om inriktningen var en helt annan. Datum för när värnskatten skulle tas bort och nya turordningsregler skulle vara på plats fanns med. Centerpartiet och Liberalerna visste vad de ville ha och såg till att Socialdemokraterna skrev under.\nÖverenskommelsen mellan Moderaterna, Kristdemokraterna, Liberalerna och Centerpartiet är något annat.\nRegeringens ekonomiska ”projekt” handlar om ”politik för strukturellt högre tillväxt, investeringar och konkurrenskraft samt fler jobb samt en offensiv agenda för AI”.\nDet ska åstadkommas genom ”skattesänkningar, regelförenklingar och bättre villkor samt lägre kostnader för både små och stora företag och åtgärder för fler jobb och bättre kompetensförsörjning i hela landet”.\nVilka skatter är det som ska sänkas? Vilka regler ska förenklas? När ska det göras?\nVård och omsorg ”ska stärkas i hela landet”. Det gäller också skolan, som dessutom ska ”utvecklas”. Bland annat genom att ”ändamålsenliga åtgärder för minskade klasstorlekar och barngrupper vidtas, samtidigt som läraryrket status höjs”.\nVad dessa ”ändamålsenliga åtgärder” är förtäljer dock inte dokumentet.\nJust detta är ett tema i överenskommelsen. Åtgärder ska införas för att stärka hushållens ekonomi, öka friheten på landsbygden, för att fler ska bli en del av det svenska samhället, för att långsiktigt bryta kriminalitet och skapa framtidstro, mot politisk och våldsbejakande extremism. Och så vidare.\nFantastiskt! Men exakt vad är det för åtgärder?\nSakpolitiken skulle vara styrkan i det här samarbetet. Och så bjuds på detta snömos.\nDet är förvisso ett par saker som är konkreta. Framför allt finns på första sidan en förnedringsklausul riktad mot Centerpartiet. Föregående mandatperiod fattades ”svåra beslut” som la ”en stabilare grund för Sverige”, slås det fast. Det får C, som drev stenhård opposition mot Tidöprojektet, skriva under på.\nLiksom att bidragsreformen och straffreformen ska genomföras. En ”utvärdering” av den sänkta straffbarhetsåldern ska ”prioriteras”. En eftergift till Centern? Faktiskt bara ett annat sätt att säga att den ska verkställas.\nKlimatet, då? EU:s mål ska nås står det. Men det sa faktiskt SD också, problemet var att partiet alltid blockerade den politik som krävs för att nå målen.\nVi är överens om en ”politik” för att klara dem, sa Elisabeth Thand Ringqvist vid presskonferensen före statsministervoteringen i måndags. Men det är just sådant som inte finns i dokumentet: konkret politik. Framför allt inte för sänkta utsläpp. Däremot står det inskrivet att det synnerligt effektiva verktyget högre drivmedelspriser inte ska användas.\nRegeringen ska få igenom sina förslag genom att samarbeta med de partier vars politik ligger närmast, står det också. Tidös kriminal- och migrationspolitik ligger alltså i allt väsentligt fast. I övrigt består detta mest av tomma ord och Ulf Kristersson har sett till att inte teckna upp sig på några konkreta förslag för minskade utsläpp – är detta möjligen skräddarsytt för att det ska gå att samarbeta med något särskilt parti?\nDN:s ledarredaktion: Vänstern pratar om en egen majoritet – har ni inte sett Spanien?\nDN:s ledarredaktion: C hade pistolen mot huvudet – men det svåraste är kvar\n”Jag är aslack att de fumlat bort det här”\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nLedare: Vänstern pratar om en egen majoritet – har ni inte sett Spanien?\nLedare: C hade pistolen mot huvudet – men det svåraste är kvar\nJohannes Klenell: C grundlurade väljarna – men jag går plus",
+      "summary": "Statsminister Ulf Kristersson pekar på utmaningar för sin nya regering.",
+      "fulltext": "Statsminister Ulf Kristersson pekar på utmaningar för sin nya regering.\n– Den här mandatperioden kommer inte att bli som den förra, säger han.\nStatsministern läste upp sin regeringsförklaring om vilken politik hans borgerliga regering med M, KD, L och C ska driva.\nTill skillnad från hans förra regering har denna ingen majoritet i riksdagen, vilket gör det osäkert vilka förslag som går att genomföra.\nKristersson efterlyste samarbetsanda i riksdagen.\n– Jag är övertygad om att svenska folket vill se sina politiska ledare samarbeta för landets bästa, inte gräla för grälets egen skull, säger han.\nKristersson lovar att vara konstruktiv och söka breda samarbeten också med oppositionen.\nSD-ledaren Jimmie Åkesson ser dock utrymme för ”en hel del konflikt” mot regeringen. Men Kristersson säger sig inte vara orolig.\n– De flesta oppositionspartier brukar med tiden vilja få inflytande och genomslag för sin egen politik, så jag tror att det kommer nog att utvecklas under mandatperioden, säger han efter regeringsförklaringen.\nDå uppgav samtidigt C-ledaren Elisabeth Thand Ringqvist att C är berett att gör upp även med SD i riksdagen.\n– Vi ska göra upp med partier i utskotten och det är S, SD, MP och V, säger hon.\n– Det är alla oppositionspartier för att få igenom det här. Men vid olika tillfällen kommer det vara olika parter, de som är mest relevanta.\nStatsministern ser färre reformer den här mandatperioden och att fokus inte längre ligger på att lösa akuta problem.\nTryggheten ska fortsätta prioriteras. Regeringen vill både stärka försvaret och fortsätta kampen mot gängen.\n– Ingen uppgift är större och viktigare än Sveriges och alla svenskars trygghet, säger Kristersson.\nCenterpartiet har i opposition ibland varit kritisk till den förra regeringens kriminalpolitik. Men den stora straffrättsreformen ska fullföljas, däremot ska vissa lagskärpningar utvärderas, som den sänkta straffbarhetsåldern och säkerhetszonerna.\nEn ny stor prioritering blir att få fart på den långsiktiga tillväxten. Det är en ”ödesfråga”, enligt statsministern, för att Sverige ska ha råd med välfärd och ett starkt försvar.\nEtt tillväxtmål för Sverige ska tas fram och det utlovas också skattesänkningar för företagen. Euromedlemskap ska utredas, och bidragsreformen med ett bidragstak ska genomföras.\nCentern har i opposition varit kritisk mot klimatpolitiken och den statliga satsningen på ny kärnkraft. Nu ska utsläppen minska ”påtagligt”, en ny klimathandlingsplan ska tas fram, liksom ett elektrifieringsmål för nyförsäljning av fordon.\nUtbyggnaden av ny kärnkraft ska fortsätta, men alla fossilfria energislag, inklusive vindkraft, ska få bättre förutsättningar.\nI valrörelsen var mer pengar till hushållen en stor fråga, men nu nämns bara att hushållens ekonomi ska ”stärkas”. Och att hushållen skyddas från högre drivmedelspriser.\nUlf Kristersson har valt sitt lag för kommande mandatperiod. Så här ser Sveriges nya regering ut:\nNäringsminister samt vice statsminister: Elisabeth Thand Ringqvist (C)\nBistånds- och utrikeshandelsminister: Johan Forssell (M)\nMinister för civilförsvar: Tobias Karlström (KD)\nSjukvårds- och äldreminister: Jakob Forssmed (KD)\nSocialförsäkringsminister: Jessica Rosencrantz (M)\nFinansmarknadsminister: Niklas Wykman (M)\nUtbildningsminister: Simona Mohamsson (L)\nHögskole- och forskningsminister: Lotta Edholm (L)\nIntegrations- och jämställdhetsminister: Romina Pourmokhtari (L)\nKlimat- och miljöminister: Emma Ytterell (C)\nKulturminister: Niels Paarup-Petersen (C)\nArbetsmarknadsminister: Magnus Demervall (C)\nBarn- och idrottsminister: Nike Örbrink (KD)\nJord- och skogsbruksminister: Peter Kullgren (KD)\nInfrastruktur- och bostadsminister: Parisa Liljestrand (M)\nLandsbygdsminister: Hanna Mattsson Wagenius (C)\nModeraterna har (inklusive statsministerposten) elva ministrar, Kristdemokraterna fem, Centerpartiet fem och Liberalerna fyra.",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
         "statsminister"
       ],
-      "first_seen": "2026-12-04T06:02:19.972933+00:00"
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
     },
     {
-      "url": "https://www.svd.se/a/yzRVdJ/sa-sjabblade-sossarna-bort-regeringsmakten",
-      "title": "Så sjabblade sossarna bort regeringsmakten",
+      "url": "https://www.svd.se/a/KLylEy/alla-ministrar-i-den-nya-regeringen-ebba-busch-blir-utrikesminister",
+      "title": "Här är ministrarna i den nya regeringen",
       "source": "SvD Ledare",
       "kind": "kommentar",
-      "published": "2026-12-03",
-      "author": "Svenska Dagbladet",
+      "published": "2026-12-04",
+      "author": "Alexandra Karlsson",
       "commentator": "",
-      "summary": "Hur kommer de att agera nu, och vem ska leda partiet?",
-      "fulltext": "PODD | 3 december. Hur kommer de att agera nu, och vem ska leda partiet?\nDet här är en text från SvD Ledare. Ledarredaktionen är partipolitiskt oavhängig med beteckningen obunden moderat.\nMed Centerns sidbyte försvann chansen för de rödgröna partierna att bilda regering. Hur tänker man inom Socialdemokraterna och de andra partierna till vänster nu? Vad ska man göra för att åter vinna väljarnas förtroende – och vem kommer att leda partiet i nästa val?\nAndreas Ericson diskuterar med Daniel Swedin, politisk redaktör för Arbetet, och Kalle Sundin, ledarskribent på Aftonbladet.\nLedarredaktionen produceras av Svenska Dagbladet och distribueras av Acast. Förutom att lyssna här på SvD.se kan du även höra podden i följande kanaler:\nHitta podcasten genom att söka efter ”Ledarredaktionen” – eller klicka på länkarna.",
-      "paywall": false,
+      "summary": "Under fredagen presenterade statsminister Ulf Kristersson (M) Sveriges nya regering.",
+      "fulltext": "Under fredagen presenterade statsminister Ulf Kristersson (M) Sveriges nya regering. Här är ministrarna som nu ska leda Sverige.\nKristersson: Folket vill se samarbete i politiken",
+      "paywall": true,
       "fetch_error": "",
       "matched_terms": [
-        "regeringsmakt"
+        "statsminister"
       ],
-      "first_seen": "2026-12-04T06:02:19.972933+00:00"
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
     },
     {
-      "url": "https://www.svt.se/nyheter/inrikes/strandhall-allvarlig-situation-for-s-lyckades-inte",
-      "title": "Strandhäll: ”Allvarlig situation för S – lyckades inte”",
+      "url": "https://www.svt.se/nyheter/inrikes/orden-som-gor-akesson-orolig-forodande",
+      "title": "Orden som gör Åkesson orolig: ”Förödande”",
       "source": "SVT Nyheter",
       "kind": "nyhet",
-      "published": "2026-12-03",
-      "author": "Erik Nilsson",
+      "published": "2026-12-04",
+      "author": "Erik Nilsson, Daniel Ingmo",
       "commentator": "",
-      "summary": "Partitoppen Annika Strandhäll anser att S befinner sig i en allvarlig situation – och manar till självrannsakan. Men hon vill inte att Magdalena Andersson ska lämna som partiledare. – Just nu tror jag inte att det gagnar någon att vi står ledarlösa.",
-      "fulltext": "Partitoppen Annika Strandhäll anser att S befinner sig i en allvarlig situation – och manar till självrannsakan.\nMen hon vill inte att Magdalena Andersson ska lämna som partiledare.\n– Just nu tror jag inte att det gagnar någon att vi står ledarlösa.\nSocialdemokraterna har misslyckats med att göra S-ledaren Magdalena Andersson till statsminister.\nInom partiet pågår nu stora diskussioner om vad som har gått fel och hur framtiden ska bli.\n– Det är en allvarlig situation för Socialdemokraterna. Vi gjorde ett inte särskilt bra valresultat och vi lyckades inte bilda en regering, säger Annika Strandhäll, ordförande för kvinnor.\nStrandhäll uppmanar nu sitt parti att gå till botten med vad man har gjort för fel.\n– Även vi socialdemokrater måste titta på vårt agerande, precis som de övriga partierna. Sammantaget blev resultatet verkligen inte bra, säger hon.\nSjälv anser Strandhäll att S borde ha ansträngt sig mer för att samla S, C, MP och V.\n– Vi borde ha jobbat mer på att få ihop ett samarbete innan valet.\nInom partiet diskuteras också partiledaren ställning. Magdalena Andersson har själv sagt hon inte planerar att avgå, och Annika Strandhäll vill inte rikta något avgångskrav.\n– Vi behöver en oppositionsledare i Sverige som vill leda ett progressivt, rödgrönt alternativ. Magdalena Andersson är den oppositionsledare som vi har i dag. Just nu tror jag inte att det gagnar någon att vi står ledarlösa, om man får uttrycka sig så.\nTror du att hon på sikt behöver lämna och ge plats åt en annan S-ledare?\n– Det är inte ett svar som jag tror någon kan ge i dag.\nSSU Kronoberg har krävt både Anderssons och partistyrelsens avgång, men ungdomsförbundets ordförande Moska Hassas säger att hon har ”fullt förtroende” för S-ledaren.\n– Det är klart att det är upprörda känslor. Det är ett SSU-distrikt som har varit ute med det, men i grund och botten riktar de sin kritik mot att S behöver lägga om sin strategi, säger hon.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "summary": "SD har släppt fram den nya regeringen – men Jimmie Åkesson anklagar statsministern för att vara vag. – Det är väldigt fluffigt och väldigt mycket ord, säger han. SD-ledaren pekar också ut en sak som gör honom orolig.",
+      "fulltext": "SD har släppt fram den nya regeringen – men Jimmie Åkesson anklagar statsministern för att vara vag.\n– Det är väldigt fluffigt och väldigt mycket ord, säger han.\nSD-ledaren pekar också ut en sak som gör honom orolig.\nStatsminister Ulf Kristersson (M) hann knappt läsa klart regeringsförklaringen innan den sågats av Jimmie Åkesson (SD).\n– Det är väldigt fluffigt och väldigt mycket ord, men också väldigt vagt, säger SD-ledaren om innehållet.\nDen omvalda statsministern Ulf Kristersson håller dock inte med.\n– Nej, den är inte fluffig. Det är klart att en regeringsförklaring är ett formellt dokument som försöker täcka alla områden. Ska man täcka alla områden blir det lite mångordigt kanske, säger han när han möter journalisterna efteråt.\nÅkesson orolig: ”Riskerar att tappa fart”\nI regeringsförklaringen slår Kristersson fast att ”den planerade utbyggnaden av ny kärnkraft fortsätter, samtidigt som den havsbaserade vindkraften framöver ses som ett viktigt kraftslag för att nå våra energi- och klimatmål”.\n– Det är fokusförflyttningen till havsvind, som jag är orolig för. Det riskerar att göra att man tappar fart i utbyggnaden av kärnkraften, säger han.\n– Jag förstår att Centerpartiet har intresse av det men det är förödande om vi tappar fart och inte får den på plats så fort som verkligheten kräver.\nDen nya energiministern Carl-Oskar Bohlin (M) säger dock att SD-ledaren inte behöver vara särskilt orolig.\n– Jimmie Åkesson kan känna viss tillförsikt till att jag är energiminister.\n– Vi har ungefär samma instinkter i frågan. Det Sverige behöver mer av är förutsägbar, stabil energiproduktion.\nEnligt Bohlin kommer fokus framöver vara att bygga planerbar elproduktion. På frågan om det blir mer havsvindkraft bollar han frågan vidare.\n– Jag personligen kommer inte bygga någon havsvindkraft. Det är privata aktörer som gör det och de får naturligtvis räkna på kalkylerna kring den. Det jag kan konstatera är att Sverige har ett väldigt starkt nationellt intresse av att bygga mer planerbar elproduktion, säger han.\nSD har släppt fram den nya regeringen, men har på förhand inget organiserat samarbete. Jimmie Åkesson säger att hans dörr är öppen för förhandlingar och att han är redo att vara konstruktiv.\nSamtidigt påpekar han att SD kommer att vara redo för att ta strid.\n– Vi kommer att vara en tuff och konfliktinriktad opposition när vi bedömer att det behövs, säger Åkesson.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "partiledar"
+        "statsminister"
       ],
-      "first_seen": "2026-12-04T06:02:19.972933+00:00"
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
     },
     {
-      "url": "https://www.svt.se/nyheter/inrikes/sd-markerar-sin-makt-over-budgeten",
-      "title": "SD markerar sin makt över budgeten",
+      "url": "https://www.svt.se/nyheter/inrikes/nya-regeringen-presenterad-har-ar-alla-nya-ministrar",
+      "title": "Nya regeringen presenterad – här är alla nya ministrar",
       "source": "SVT Nyheter",
       "kind": "nyhet",
-      "published": "2026-12-03",
-      "author": "Elisabeth Marmorstein",
-      "commentator": "Elisabeth Marmorstein",
-      "summary": "Innan regeringen ens tillträtt väljer Sverigedemokraterna att markera att deras stöd är nödvändigt för att få igenom den ekonomiska politiken. Det borde inte överraska någon men att SD i praktiken kommer att vara budgetpartner till den den borgerliga fyrklövern är något Centerpartiet har försökt att tänka bort.",
-      "fulltext": "Innan regeringen ens tillträtt väljer Sverigedemokraterna att markera att deras stöd är nödvändigt för att få igenom den ekonomiska politiken.\nDet borde inte överraska någon men att SD i praktiken kommer att vara budgetpartner till den den borgerliga fyrklövern är något Centerpartiet har försökt att tänka bort.\nSlutsatserna är journalistens egna. SVT:s medarbetare agerar inte i något politiskt parti-, företags- eller intresseorganisations intresse. Det är förenligt med SVT:s sändningstillstånd §4 att ”kommentera och belysa händelser och skeenden”.",
+      "published": "2026-12-04",
+      "author": "Oscar Schau",
+      "commentator": "",
+      "summary": "Statsminister Ulf Kristersson (M) har avgett sin regeringsförklaring och presenterat alla ministrar i den nya borgerliga fyrpartiregeringen.",
+      "fulltext": "Statsminister Ulf Kristersson (M) har avgett sin regeringsförklaring och presenterat alla ministrar i den nya borgerliga fyrpartiregeringen.\nFlera tunga ministerposter går till nya personer.\nEbba Busch (KD) blir ny utrikesminister och Elisabeth Thand Ringqvist (C) näringsminister samt vice statsminister.\nRomina Pourmokhtari (L) lämnar rollen som miljöminister och tar plats som integrationsminister.\nModeraterna får flest ministerposter, totalt elva, statsministern inräknad. Kristdemokraterna får fem, Centerpartiet också fem och Liberalerna fyra.\nMånga av ministrarna satt i den förra regeringen. Enligt statsminister Ulf Kristersson (M) bidrar de tillsammans med erfarenhet och kontinuitet, men också med förnyelse.\n– Vi lever i en tid där stabilitet och kunskap av att leda landet är viktigt, säger han.\nGunnar Strömmer (M) blir justitieminister.\nMigrationsminister blir Benjamin Dousa (M).\nMinister för civilt försvar blir Tobias Karlström (KD).\nSjukvårdsminister blir Jakob Forssmed (KD).\nSocialförsäkringsminister blir Jessica Rosencrantz (M).\nFinansminister blir Elisabeth Svantesson (M).\nFinansmarknadsminister blir Niklas Wykman (M).\nSimona Mohamsson (L) blir utbildningsminister.\nIntegrationsminister blir Romina Pourmokhtari (L).\nNäringsminister och vice statsminister blir Elisabeth Thand Ringqvist (C).\nEnergiminister blir Carl-Oskar Bohlin (M).\nKulturminister blir Niels Paarup-Petersen (C).\nBarn- och idrottsminister blir Nike Örbrink (KD).\nJordbruksminister blir Peter Kullgren (KD).\nInfrastrukturminister blir Parisa Liljestrand (M).\nLandsbygdsminister blir Hanna Wagenius (C).\nMagnus Demervall (C) blir arbetsmarknadsminister.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "Centerpartiet",
-        "Sverigedemokraterna"
+        "statsminister"
       ],
-      "first_seen": "2026-12-04T06:02:19.972933+00:00"
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
     },
     {
-      "url": "https://www.sverigesradio.se/artikel/9355643",
-      "title": "M och KD köpte tio nya domäner – redan i november",
+      "url": "https://www.svt.se/nyheter/inrikes/ebba-busch-kd-blir-ny-utrikesminister",
+      "title": "Ebba Busch (KD) blir ny utrikesminister",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-04",
+      "author": "Astor Fogström, Daniel Ingmo",
+      "commentator": "",
+      "summary": "Ebba Busch blir Sveriges nya utrikesminister. Det meddelar statsminister Ulf Kristersson (M). – Jag är tacksam, hedrad och redo att axla rollen, säger hon på presskonferensen.",
+      "fulltext": "Ebba Busch blir Sveriges nya utrikesminister.\nDet meddelar statsminister Ulf Kristersson (M).\n– Jag är tacksam, hedrad och redo att axla rollen, säger hon på presskonferensen.\nBusch är tidigare vice statsminister och energi- och näringsminister. Hon tar nu över utrikesministerposten efter Maria Malmer Stenergard (M), som i dagarna meddelar att hon lämnar politiken.\nHon går under presskonferensen in på hur Sverige internationellt fått en viktig roll, i bland annat Nato.\n– En del länder är stora i orden men desto svagare i handling. Sverige står för det motsatta ledarskapet många gånger, använder mindre bokstäver men är stora i besluten.\nHon går vidare in på hur Rysslands fullskaliga invasion av Ukraina kommer vara fortsatt prioritet för Sverige.\nEbba Busch har tidigare synts i internationella sammanhang, men är inte ett helt okontroversiellt namn.\nPå en resa till Israel 2009 kunde hon bland annat synas posera i en IDF-tröja.\n– Jag skulle aldrig få för mig att bära ett annat lands försvarsmakts märke idag, säger hon till SVT efter regeringsförklaringen.\nNu i och med spekulationerna om ifall hon skulle bli utrikesminister har kritiska röster höjts.\n– Hon är ofta slagkraftig och hon är väldigt formuleringsstark. Men är hon tillräckligt diplomatisk? frågar sig SVT:s politikreporter Kristoffer Törnmalm.\nSe fler röster om Ebba Busch i videon ovan.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "statsminister"
+      ],
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9356225",
+      "title": "Gamla Tidöpartierna överens: Röstar på övergångsbudgeten",
       "source": "Ekot, Sveriges Radio",
       "kind": "nyhet",
-      "published": "2026-12-03",
+      "published": "2026-12-04",
       "author": "Ekot",
-      "commentator": "",
-      "summary": "I måndags berättade Ulf Kristersson (M) att de har valt att kalla det nya regeringsunderlaget: ”Samarbetsregeringen”. Strax efter kom det fram att Moderaterna hade köpt domänen samarbetsregeringen.se redan den 7 november. Men även fler namn på regeringen kan ha varit påtänkta. Moderaterna köpte nämligen också andra domännamn i november, och det gjorde även Kristdemokraterna. ”Jag tror att man ska se de här domänregistreringarna som ett bevis för att partierna till höger, i alla fall Kristdemokraterna och Moderaterna, hade börjat förbereda sig på möjligheten att kanske få bilda regering”, säger Parisa Höglund, programledare i podden Det politiska spelet .",
+      "commentator": "Fredrik Furtenbach",
+      "summary": "Moderaterna, Kristdemokraterna, Liberalerna och Sverigedemokraterna är överens och kommer rösta på övergångsbudgeten, bekräftar Henrik Vinge (SD) för Ekot. ”Det är egentligen ingen som vill ha den, men det är väldigt ont om tid och Sverigedemokraterna kräver att få påverka”, säger Fredrik Furtenbach, inrikespolitisk kommentator. Den kommer innehålla några tillägg, exempelvis om elstöd. Det är ännu oklart om vilken roll Centerpartiet har haft i uppgörelsen.",
       "fulltext": "",
       "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9355643'",
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356225'",
       "matched_terms": [
-        "regeringsunderlag",
+        "Centerpartiet",
+        "Kristdemokraterna",
+        "Liberalerna",
+        "Moderaterna",
+        "Sverigedemokraterna"
+      ],
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9356226",
+      "title": "Oppositionen kritisk till regeringsförklaringen",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-04",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Oppositionspartierna är kritiska till regeringsförklaringen som statsministern och moderatledaren Ulf Kristersson presenterade på fredagen. ”Det här är en ganska fluffig önskelista där ju Ulf Kristersson inte har en aning om hur han ska få igenom det i riksdagen”, säger Socialdemokraternas partiledare Magdalena Andersson. Miljöpartiets språkrör Amanda Lind saknar konkret klimatpolitik.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356226'",
+      "matched_terms": [
+        "statsminister",
+        "partiledar",
+        "Miljöpartiet",
+        "Moderaterna",
+        "Socialdemokraterna"
+      ],
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9356213",
+      "title": "Dadgostar om Busch som utrikesminister: ”Djupt anmärkningsvärt”",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-04",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Ebba Busch (KD) blir Sveriges nya utrikesminister. Det möts av hård kritik från Vänsterpartiets partiledare Nooshi Dadgostar, som kallar det för \"djupt anmärkningsvärt\". ”En person som har sagt att Israel gör hela världen en tjänst, och har poserat i IDF-tröjor, samtidigt som det har begåtts ett folkmord på palestiner, ska representera Sverige internationellt”, säger Dadgostar. Busch menade att citatet om Israel klippts ur sitt sammanhang, och att hon idag aldrig skulle bära ett annat lands försvarsmakts märke. Bilden i fråga togs 2009.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356213'",
+      "matched_terms": [
+        "partiledar",
+        "Vänsterpartiet"
+      ],
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9356037",
+      "title": "Kristersson (M) avlade regeringsförklaringen",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-04",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Statsministern och moderatledaren Ulf Kristersson avlade på fredagen regeringsförklaringen. Bland annat får ekonomin stort utrymme i regeringsförklaringen. Euron ska utredas och satsningar på både hushåll och företag ska göras. Den planerade utbyggnaden av ny kärnkraft fortsätter, samtidigt som den havsbaserade vindkraften får en uttalad viktig ställning.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356037'",
+      "matched_terms": [
+        "statsminister",
+        "Moderaterna"
+      ],
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9356031",
+      "title": "Helena Gissén: Ebba Busch är en slugger",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-04",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Kristdemokraternas partiledare Ebba Busch blir ny utrikesminister i den nya regeringen, vilket var väntat menar Ekots inrikespolitiska kommentator Helena Gissén. ”Det som i förhandsspekulationerna har talat emot henne är att KD har en väldigt stark profil när det gäller Israel och Palestinafrågan”, säger Gissén. Busch tar över rollen som utrikesminister från moderaten Maria Malmer Stenergard, som sagt att hon kommer att lämna politiken.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356031'",
+      "matched_terms": [
+        "partiledar",
         "Kristdemokraterna",
         "Moderaterna"
       ],
-      "first_seen": "2026-12-04T06:02:19.972933+00:00"
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
     },
     {
-      "url": "https://www.sverigesradio.se/artikel/9355545",
-      "title": "John Wiström: Regeringskris inom ett år",
+      "url": "https://www.sverigesradio.se/artikel/9356033",
+      "title": "Gissén: Fokusskifte i regeringsförklaringen",
       "source": "Ekot, Sveriges Radio",
       "kind": "nyhet",
-      "published": "2026-12-03",
+      "published": "2026-12-04",
       "author": "Ekot",
       "commentator": "",
-      "summary": "John Wiström, 34, spår en regeringskris inom ett år. Trots att han ”inte har röstat på Alliansen” är hans drömminister Jimmie Åkesson för att ”göra det tydligt för Centerpartiet att det är ditåt det bär”.",
+      "summary": "Statsminister Ulf Kristersson (M) har nu läst upp sin regeringsförklaring och de nya ministrar i regeringen har presenterats. Regeringsförklaringen som presenterats i dag har ett annat fokus än det som var under Tidöregeringen, säger Ekots inrikespolitiska kommentator Helena Gissén. ”Det som är uppenbart är ju att det har kommit ett nytt parti i den här regeringen då, Centerpartiet nämligen”, säger hon.",
       "fulltext": "",
       "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9355545'",
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356033'",
       "matched_terms": [
-        "regeringskris",
+        "statsminister",
         "Centerpartiet"
       ],
-      "first_seen": "2026-12-04T06:02:19.972933+00:00"
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
     },
     {
-      "url": "https://www.dn.se/kultur/sa-ser-kulturbranschen-pa-den-nya-regeringen",
-      "title": "Så ser kulturbranschen på den nya regeringen",
+      "url": "https://www.dn.se/sverige/statsvetare-om-nya-regeringen-kommer-lida-nederlag",
+      "title": "Statsvetare om nya regeringen: ”Kommer lida nederlag”",
       "source": "DN Nyheter",
       "kind": "nyhet",
-      "published": "2026-12-03",
-      "author": "Matilda Källén, Klas Granström",
+      "published": "2026-12-04",
+      "author": "Ossi Carp",
       "commentator": "",
-      "summary": "På måndagen stod det klart att Ulf Kristersson (M) återigen röstats fram som statsminister. Vad kommer ytterligare fyra år med honom i spetsen för en regering att innebära för kultur- och mediepolitiken?",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-04 07:01\nArtikelns ursprungsadress: https://www.dn.se/kultur/sa-ser-kulturbranschen-pa-den-nya-regeringen/\nPå måndagen stod det klart att Ulf Kristersson (M) återigen röstats fram som statsminister. Vad kommer ytterligare fyra år med honom i spetsen för en regering att innebära för kultur- och mediepolitiken?\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nEn fråga som debatterades flitigt under förra mandatperioden var den om Tidöpartiernas kraftiga nedskärningar av anslagen till Sveriges studieförbund. Konsekvenserna blev bland annat uppsagd personal och stängda replokaler.\nNu väntar sig David Samuelsson, generalsekreterare för branschorganisationen Studieförbunden, att det kommer att åtgärdas. Han pekar på att framför allt C, men även L och KD, ägnade valrörelsen åt att lova förstärkningar av anslagen.\n– Förutom Moderaterna har samtliga riksdagspartier gjort tydliga vallöften om förstärkningar. Vi förväntar oss att de lever upp till det nu, säger David Samuelsson.\nMikael Brännvall, vd för Svensk scenkonst, väntar å sin sida inte några större förändringar.\n– Tittar man på regeringens budget de senaste åren, och jämför med Centerpartiets och Socialdemokraternas, kan man konstatera att de statliga anslagen till scenkonsten ligger på ungefär samma nivå, säger han och fortsätter:\n– Anslagen till institutionerna har inte räknats upp sedan 2023, och det är ännu längre sedan anslagen till den fria sektorn räknades upp. Det har skett i bred politisk enighet så jag tror inte att så mycket kommer ändras.\nMikael Brännvalls önskan är att riksdagspartierna gemensamt ska ta fram en ”ny, bredare och mer visionär” kulturpolitik. I väntan på en sådan hoppas han att statsminister Ulf Kristersson (M) tar fasta på det han sade i sitt tal på måndagen, där han talade om en regering ”för frihet, tillväxt och välfärd”.\n– Det skulle man kunna bygga en kraftfull kulturpolitik på. Men då behövs en förutsägbar finansiering och också lösningar på praktiska frågor, som kulturhyrorna. Det är ett stort problem i dag att staten leker marknad med sig själv, säger Mikael Brännvall.\nAtt flera statligt ägda kulturfastigheter fått chockhöjda hyror har blivit en het politiskt fråga det senaste året. Gunnar Ardelius, generalsekreterare för bransch- och samarbetsorganisationen Sveriges Museer, beskriver det som en punkt för den kommande regeringen att lösa. Framför allt hoppas han på en ”långsiktigt hållbar museipolitik” som också innefattar uppräkningar för stiftelsemuseer och länsmuseer.\n– När Sveriges Museer träffade riksdagens nya kulturutskott märkte vi att det finns ett intresse och en vilja från hela det politiska spektrumet att ta itu med de här frågorna under kommande mandatperiod. Så det är positivt.\nHur det kommer att visa sig i kulturbudgeten återstår dock att se.\n– I de kulturbudgetar som lagts nu ser vi inga större förändringar. Men det är sällan stora skillnader i budgeterna, oavsett partifärg. Däremot finns ju skillnader vad gäller hur man ser på kulturens frihet och relation till politiken. Hur det blir framåt beror på vem som får ansvar för kulturdepartementet.\nFilm- och tv-producenternas ordförande Eva Hamilton låter i det närmaste uppgiven när hon redogör för hur lite plats kulturfrågorna fick under den förra regeringen, eller under valrörelsen.\n– Frågan är om det betyder så himla mycket att Centern kommer in i en regering eftersom inget av de här partierna överhuvud taget har lyft kultur eller film som ett ämne, varken i valrörelsen eller i efterdebatten, säger Eva Hamilton.\nFilmbranschen välkomnade flera av slutsatserna när filmutredningen presenterades förra mandatperioden, men enligt Eva Hamilton blev det en besvikelse när resultatet skulle omvandlas till praktisk politik.\n– Det totala filmstödet har krympt ytterligare under de senaste fyra åren, medan våra nordiska grannländer ökat sitt stöd. Det är ytterst förvånande eftersom svensk film, tv- och distribution omsätter cirka 54 miljarder kronor per år enligt de senaste siffrorna, säger Eva Hamilton.\nÄndå finns förhoppningen att den nya kulturpolitiken ska prioritera filmsektorn.\n– Det är en exportfaktor, det är en sysselsättningsfaktor, det är en lönsam affär för statskassan eftersom det kommer in mer pengar än vad man betalar ut när filminspelningar väljer att stanna här istället för att spela in och redigera utomlands. Vi hoppas man ska inse det här, och vi ska göra vårt bästa för att det ska ske, säger Eva Hamilton.\nTidningsutgivarna, en branschorganisation för svenska medieföretag, har under den senaste mandatperioden drivit frågor som nollmoms på nyheter, ett nytt mediestöd och hårdare tag mot techjättar och AI-bolag. En annan viktig fråga på agendan just nu är det nya EU-förslaget om en treprocentig skatt på annonsintäkter, vilket de anser skulle slå hårt mot de etablerade medierna.\n– Här är det viktigt att den nya regeringen håller emot, säger Johan Taubert, vd för TU.\nTU tror inte att utformningen av det framtida mediestödet, efter 2029, behöver påverkas åt varken det ena eller andra hållet av den här regeringen. De lobbar för att det nya mediestödet ska innehålla nollmoms på nyheter vid sidan av de direkta stöden.\n– Den här nya regeringen tror jag varken är ett hinder för nollmomsen eller sämre för mediestödet, Moderaterna finns bland de partier som vill se nollmoms, säger Johan Taubert.\nHen kan bli kulturminister i den nya regeringen\nSå väljs en kulturminister: ”Krävs en politisk doer”\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nHen kan bli kulturminister i den nya regeringen\nSå väljs en kulturminister: ”Krävs en politisk doer”\n”Allianstango” bakom Kristerssons vändning från förlorare till vinnare",
+      "summary": "För första gången har Sverige en regering där ett av partierna är splittrat i frågan om att ens sitta med. De interna spänningarna är inte den enda svagheten som skulle kunna leda till regeringskris. – För det första är de rödgröna partierna mandatmässigt större, vilket gör det parlamentariska beroendeförhållandet till SD väldigt tydligt, säger Tommy Möller.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-04 15:01\nArtikelns ursprungsadress: https://www.dn.se/sverige/statsvetare-om-nya-regeringen-kommer-lida-nederlag/\nFör första gången har Sverige en regering där ett av partierna är splittrat i frågan om att ens sitta med. De interna spänningarna är inte den enda svagheten som skulle kunna leda till regeringskris.\n– För det första är de rödgröna partierna mandatmässigt större, vilket gör det parlamentariska beroendeförhållandet till SD väldigt tydligt, säger Tommy Möller.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nNär Ulf Kristersson (M) presenterade de 24 personer som ska styra Sverige i hans andra regering var det inte mycket som överraskade, enligt Tommy Möller, professor i statsvetenskap vid Stockholms universitet. Att Elisabeth Thand Ringqvist (C) blir vice statsminister följer praxis om att posten tilldelas regeringens näst största partis ledare, men att hennes företrädare Ebba Busch (KD) blir utrikesminister sticker ut.\n– Det är lite oväntat eftersom hon är partiledare, för det är svårt att vara både och. Bara en har varit det tidigare, och det var folkpartisten Ola Ullsten under Thorbjörn Fälldins (C) andra regering från 1979, säger Tommy Möller.\n– Det gick sådär, kan man säga, för 1982 var ett katastrofval för Ullsten, även om det inte bara berodde på att han också var utrikesminister. Men då som nu kommer man naturligtvis bort från inrikespolitiken, så det ska bli en spännande sak att se hur Ebba Busch kommer att hantera den utmaningen.\nUlf Kristerssons regeringsförklaring bestod, som de brukar, av i stora stycken allmänt hållna formuleringar. Möller tycker ändå att man kunde uppfatta en viss påverkan av att C nu ingår.\n– Visst hörde man en ambitionshöjning i klimatpolitiken och mycket betoning på landsbygdsfrågor. Varken ministerutnämningarna eller innehållet i regeringsförklaringen var oväntade med tanke på att C har betalat ett högt pris för den här kursändringen, så på det sättet hade man ett bra förhandlingsläge redan från början.\nMed bara 136 riksdagsmandat har många kallat den nya regeringen för svag. Huruvida den är ”historiskt svag”, som Magdalena Andersson (S) kallar den, beror på hur man definierar saken – flera regeringar har suttit med färre mandat, men klarat sig med olika avtal och uppgörelser.\nSedan enkammarriksdagens införande 1971 har regeringspartierna bara haft majoritet tre gånger, senast under borgerliga Alliansens första mandatperiod 2006-2010. Sverige har kort sagt en lång tradition av minoritetsregeringar.\nVad som är kännetecknande för den här regeringen är att den är svag på två sätt, enligt Tommy Möller.\n– För det första är de rödgröna partierna mandatmässigt större, vilket gör det parlamentariska beroendeförhållandet till SD väldigt tydligt.\n– Även om regeringen består av fyra partier som har erfarenhet av tidigare samarbete så är den också svag för att de har uppenbara interna spänningar. C är dessutom delat i två delar om att ens ingå i en regering – en sådan situation har vi aldrig haft förr, säger Tommy Möller.\nEn konsekvens av dessa spänningar är att de riskerar att begränsa regeringens handlingsutrymme när det gäller att kompromissa i olika sakfrågor eller konkreta förslag. Men Möller tror inte att det kommer att gå så långt som till att det blir extraval.\n– Den kommer förstås att lida nederlag även om intentionen är att vara en samarbetsregering som ska förankra politiken. Med all sannolikhet kommer situationer att uppstå där saker ställs på sin spets och man rentav inte kan utesluta regeringskris, säger Tommy Möller.\nIngvar Carlsson (S) avgick med en kabinettsfråga 1990 och Stefan Löfven (S) fälldes i en misstroendeomröstning 2021, men båda de regeringskriserna slutade med att regeringscheferna fick nytt förtroende. Att det i dagsläget saknas andra regeringsalternativ beskriver Möller som den nya regeringens trumfkort i sammanhanget.\n– Jag ser framför mig att det då skulle kunna bli en eller två talmansrundor som leder till att samma regering återkommer, möjligen i delvis ny skepnad eller att man skruvat lite på sin politik så att riksdagen tolererar den. Exempelvis skulle SD i något läge kunna känna att de måste markera mot regeringen, men jag har svårt att föreställa mig att de då skulle släppa fram en S-ledd regering i stället, säger Tommy Möller.\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nDe nya C-ministrarnas hårda ord om SD och Kristersson\nKlimatministerns kalender ligger öppen på nätet – lösenord till VU-möte i klartext",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "regeringskris"
+      ],
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
+    },
+    {
+      "url": "https://www.dn.se/sverige/har-ar-alla-ministrar-i-kristerssons-nya-regering",
+      "title": "Här är alla ministrar i Kristerssons nya regering",
+      "source": "DN Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-04",
+      "author": "Pia Gripenberg",
+      "commentator": "",
+      "summary": "KD-ledaren Ebba Busch blir utrikesminister efter Maria Malmer Stenergard (M), som lämnar politiken. C-ledaren Elisabeth Thand Ringqvist blir ny näringsminister och vice statsminister. Flera statsråd får fortsätta på sina poster. Men nya ansikten dyker också upp.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-04 15:02\nArtikelns ursprungsadress: https://www.dn.se/sverige/har-ar-alla-ministrar-i-kristerssons-nya-regering/\nKD-ledaren Ebba Busch blir utrikesminister efter Maria Malmer Stenergard (M), som lämnar politiken.\nC-ledaren Elisabeth Thand Ringqvist blir ny näringsminister och vice statsminister.\nFlera statsråd får fortsätta på sina poster. Men nya ansikten dyker också upp.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nDen nya regeringen består av 25 ministrar. Här är de:\nBakgrund: Inleder sin andra mandatperiod. Partiledare för Moderaterna sedan 2017. Riksdagsledamot i olika omgångar och har haft förtroendeuppdrag i Strängnäs och Stockholm.\nElisabeth Thand Ringqvist (C), 54, ny näringsminister.\nBakgrund: Partiledare för Centerpartiet sedan 2025. Riksdagsledamot sedan 2022. Har haft förtroendeuppdrag i Östersund och Stockholm. Tidigare bland annat managementkonsult hos McKinsey och vd för Företagarna.\nBakgrund: Tidigare vice statsminister samt energi- och näringsminister. Partiledare för Kristdemokraterna sedan 2015, sitter i riksdagen sedan 2018 och tidigare kommunalråd i Uppsala.\nSimona Mohamsson (L), 31, utbildnings- och integrationsminister.\nBakgrund: Utbildnings- och integrationsminister sedan 2025. Partiledare för Liberalerna sedan 2025 och har tidigare haft förtroendeuppdrag i Göteborg.\nElisabeth Svantesson (M), 59, finansminister.\nBakgrund: Finansminister sedan 2022. Riksdagsledamot sedan 2006. Var arbetsmarknadsminister i Fredrik Reinfeldts andra regering.\nGunnar Strömmer (M), 54, justitieminister.\nBakgrund: Justitieminister sedan 2022. Tidigare partisekreterare för Moderaterna. Grundare av stiftelsen Centrum för rättvisa.\nBenjamin Dousa (M), 33, ny migrationsminister.\nBakgrund: Bistånds- och utrikeshandelsminister sedan 2024. Tidigare förtroendevald i Stockholm och bland annat vd för Företagarna och Timbro.\nBakgrund: Försvarsminister sedan 2022. Riksdagsledamot sedan 2016 och har varit ordförande för försvarsutskottet. Har varit förtroendevald i Arvika.\nNiklas Wykman (M), 45, finansmarknadsminister.\nBakgrund: Finansmarknadsminister sedan 2022. Riksdagsledamot sedan 2014. Har varit ordförande för Moderata ungdomsförbundet.\nJohan Forssell (M), 47, ny bistånds- och utrikeshandelsminister.\nBakgrund: Migrationsminister de senaste två åren, dessförinnan bistånds- och utrikeshandelsminister. Blev riksdagsledamot 2006, men lämnade för att bli statsminister Fredrik Reinfeldts stabschef och valdes in igen 2010.\nJessica Rosencrantz (M), 39, ny socialförsäkringsminister.\nBakgrund: EU-minister sedan 2024. Riksdagsledamot sedan 2010. Har varit ordförande för EU-nämnden och socialförsäkringsutskottet.\nBakgrund: Äldre- och socialförsäkringsminister under den senaste mandatperioden. Riksdagsledamot under åren 2006-2010. Mellan riksdag och regering var hon bland annat kommunstyrelseordförande i Växjö.\nCarl-Oskar Bohlin (M), 40, ny energiminister.\nBakgrund: Civilförsvarsminister under Kristerssons första regering. Dessförinnan riksdagsledamot sedan 2010 och MUF-ordförande i Dalarna.\nParisa Liljestrand (M), 43, ny infrastruktur- och bostadsminister.\nBakgrund: Var Sveriges förra kulturminister 2022-2026. Har varit ordförande i kommunstyrelsen i Vallentuna mellan 2015 och 2022.\nHanna Mattsson Wagenius (C), 38, ny landsbygdsminister.\nBakgrund: Ledamot i Centerpartiets partistyrelse samt tjänstgörande riksdagsersättare för Per Åsling 2022. CUF-ordförande mellan 2011 och 2015. Har även varit ordförande för kommunfullmäktige i Östersunds kommun 2018.\nEmma Ytterell (C), 34, ny miljö- och klimatminister.\nBakgrund: EU-parlamentariker sedan 2021 och där ledamot av klimat- och miljöutskottet. Civilingenjör. Hette tidigare Wiesner i efternamn.\nMagnus Demervall (C), 45, ny arbetsmarknadsminister.\nBakgrund: Var stabschef och politiskt sakkunnig hos Annie Lööf under hennes tid som statsråd på Näringsdepartementet. Arbetade även som policychef för C. Lämnade politiken 2014. Mellan 2025 och 2026 var han vd för Företagarna.\nNiels Paarup-Petersen (C), 48, ny kulturminister.\nBakgrund: Riksdagsledamot sedan 2018. Har haft förtroendeuppdrag i Malmö och region Skåne.\nTobias Karlström (KD), 48, ny minister för civilt försvar.\nBakgrund: Stabschef under partiledare Ebba Busch 2020–2022 och statssekreterare i samordningskansliet sedan 2022. Har varit kommunalråd i Täby. Har även arbetat inom näringslivet, bland annat som vd för Sanoma Utbildning.\nJakob Forssmed (KD), 51, ny sjukvårds- och äldreminister.\nBakgrund: Socialminister sedan 2022. Riksdagsledamot i flera omgångar. Statssekreterare i Fredrik Reinfeldts regeringar.\nNike Örbrink (KD), 29, ny barn- och idrottsminister\nBakgrund: Kommer senast från rollen som gruppledare för Kristdemokraterna i Stockholms stad. Var mellan 2020 och 2023 förbundsordförande för KDU.\nPeter Kullgren (KD), 45, jordbruks- och skogsbruksminister.\nBakgrund: Landsbrukminister sedan 2022 och innan dess partisekreterare för KD. Tidigare kommunalråd i Karlstad kommun.\nRomina Pourmokhtari (L), 31, ny integrations- och jämställdhetsminister.\nBakgrund: Klimat- och miljöminister sedan 2022. Riksdagsledamot sedan 2022. Har varit ordförande för Liberala ungdomsförbundet.\nLotta Edholm (L), 61, gymnasie-, högskole- och forskningsminister\nBakgrund: Gymnasie-, högskole- och forskningsminister sedan 2025. Tidigare skolminister. Riksdagsledamot på 1990-talet. Har haft förtroendeuppdrag i Stockholms stad.\nLina Nordquist (L), 48, ny socialminister.\nBakgrund: Riksdagsledamot sedan 2018. Förste vice ordförande i Liberalerna och gruppledare i riksdagen. Har haft förtroendeuppdrag i region Uppsala.\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nStatsvetare om nya regeringen: ”Kommer lida nederlag”\nDe nya C-ministrarnas hårda ord om SD och Kristersson",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
         "statsminister"
       ],
-      "first_seen": "2026-12-04T06:02:19.972933+00:00"
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
+    },
+    {
+      "url": "https://www.dn.se/sverige/kritik-mot-kristerssons-regeringsforklaring-tom-pa-satsningar",
+      "title": "Kritik mot Kristerssons regeringsförklaring: ”Tom på satsningar”",
+      "source": "DN Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-04",
+      "author": "Molly Hjort, William Svensson",
+      "commentator": "",
+      "summary": "Statsminister Ulf Kristersson (M) har lagt fram sin regeringsförklaring. Nu möts den av kritik från oppositionen. – Det är anmärkningsvärt att den var så tom på satsningar på de allra mest utsatta grupperna i vårt land, säger Amanda Lind, språkrör för Miljöpartiet.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-04 15:02\nArtikelns ursprungsadress: https://www.dn.se/sverige/kritik-mot-kristerssons-regeringsforklaring-tom-pa-satsningar/\nStatsminister Ulf Kristersson (M) har lagt fram sin regeringsförklaring. Nu möts den av kritik från oppositionen.\n– Det är anmärkningsvärt att den var så tom på satsningar på de allra mest utsatta grupperna i vårt land, säger Amanda Lind, språkrör för Miljöpartiet.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "statsminister",
+        "Miljöpartiet"
+      ],
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
+    },
+    {
+      "url": "https://www.dn.se/sverige/kristersson-kommer-forhandla-med-alla-som-vill",
+      "title": "Kristersson: ”Kommer förhandla med alla som vill”",
+      "source": "DN Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-04",
+      "author": "Evelyn Jones",
+      "commentator": "",
+      "summary": "Klimat, tillväxt och välfärd ska stå i fokus för Ulf Kristerssons nya regering. Men frågan är hur konstellationen ska få igenom sin politik i minoritet. – Vi kommer att förhandla med alla partier som vill förhandla och diskutera, även ekonomisk politik, säger statsministern.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '406 Not Acceptable' for url 'https://www.dn.se/sverige/kristersson-kommer-forhandla-med-alla-som-vill'",
+      "matched_terms": [
+        "statsminister"
+      ],
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
+    },
+    {
+      "url": "https://www.dn.se/sverige/de-nya-c-ministrarnas-harda-ord-om-sd-och-kristersson",
+      "title": "De nya C-ministrarnas hårda ord om SD och Kristersson",
+      "source": "DN Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-04",
+      "author": "Linn Jönsson",
+      "commentator": "",
+      "summary": "Ulf Kristerssons nya klimatminister har kritiserat honom för att låta ”notan för omställningen växa för varje dag”. Kulturministern har raljerat om statsministerns och SD:s retorik med grova sexuella anspelningar. Och arbetsmarknadsministern har anklagat Ulf Kristersson för att svika förintelseöverlevaren Hédi Fried. Nu ska de ingå i hans regering.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '406 Not Acceptable' for url 'https://www.dn.se/sverige/de-nya-c-ministrarnas-harda-ord-om-sd-och-kristersson'",
+      "matched_terms": [
+        "statsminister"
+      ],
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
+    },
+    {
+      "url": "https://www.dn.se/sverige/sverige-har-fatt-en-ny-regering",
+      "title": "Sverige har fått en ny regering: Nya skrällar och veteraner",
+      "source": "DN Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-04",
+      "author": "Molly Karlsson Inde",
+      "commentator": "",
+      "summary": "Sverige har fått en ny regering. Åtta nya ministrar, var av två under 40 år, är med och bildar det lag som ska navigera på den svaga is som regeringsunderlaget är. – Stabilitet, kontinuitet och en rejäl dos förnyelse, beskriver statsminister Ulf Kristersson den regering där M har 11 statsråd, och KD och C får 5 var – medan L får 4.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '406 Not Acceptable' for url 'https://www.dn.se/sverige/sverige-har-fatt-en-ny-regering'",
+      "matched_terms": [
+        "regeringsunderlag",
+        "statsminister"
+      ],
+      "first_seen": "2026-12-04T14:02:26.908413+00:00"
     }
   ]
 }
