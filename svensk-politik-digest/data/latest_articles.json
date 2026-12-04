@@ -1,41 +1,41 @@
 {
-  "fetched_at": "2026-12-03T14:03:19.935070+00:00",
-  "new_count": 3,
+  "fetched_at": "2026-12-04T06:02:19.972933+00:00",
+  "new_count": 8,
   "skipped": {
-    "seen": 48,
-    "offtopic": 151,
-    "old": 8
+    "seen": 41,
+    "offtopic": 149,
+    "old": 12
   },
-  "fetch_errors": 2,
+  "fetch_errors": 3,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 1,
+      "new": 2,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 2,
+      "new": 3,
       "ok": true
     },
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
       "name": "DN Ledare",
       "feed": "https://www.dn.se/ledare/rss/",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -65,61 +65,145 @@
   ],
   "articles": [
     {
-      "url": "https://www.svt.se/nyheter/inrikes/jubel-i-m-fastet-efter-kristerssons-comeback",
-      "title": "Jubel i M-fästet efter Kristerssons comeback",
-      "source": "SVT Nyheter",
+      "url": "https://www.sverigesradio.se/artikel/9355797",
+      "title": "I dag presenterar Kristersson sina ministrar och mål",
+      "source": "Ekot, Sveriges Radio",
       "kind": "nyhet",
-      "published": "2026-12-03",
-      "author": "Jenny Lagerstedt",
+      "published": "2026-12-04",
+      "author": "Ekot",
       "commentator": "",
-      "summary": "Att Ulf Kristersson (M) har valts till statsminister välkomnas i Danderyd. Men i Moderaternas starkaste fäste finns också en oro för framtiden.",
-      "fulltext": "Att Ulf Kristersson (M) har valts till statsminister välkomnas i Danderyd. Men i Moderaternas starkaste fäste finns också en oro för framtiden.\nTrots att Moderaterna förlorade makten efter valet, så blev Ulf Kristersson vald till statsminister i veckan.\nFör många borgerliga väljarna var det ett välkommet besked.\nI Moderaternas starkaste fäste, Danderyd utanför Stockholm, är glädjen stor. Samtidigt uttrycker flera en viss oro för framtiden.\n– De blir svaga politiskt, vilket gör att det blir lite ”mellanmjölk”, säger väljaren Sofie.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "summary": "I dag presenterar statsminister Ulf Kristersson regeringsförklaringen för den nya borgerliga regeringen och namnen på ministrarna i regeringen. Regeringen kan få svårt att få igenom sin politik i riksdagen eftersom den behöver stöd av Sverigedemokraterna eller något annat parti i oppositionen Det väntas en del nya ministrar, bland annat på posten som utrikesminister och näringsminister. Centerledaren Elisabeth Thand Ringqvist får en tung post.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9355797'",
+      "matched_terms": [
+        "statsminister",
+        "Sverigedemokraterna"
+      ],
+      "first_seen": "2026-12-04T06:02:19.972933+00:00"
+    },
+    {
+      "url": "https://www.dn.se/ledare/kristerssons-dokument-ar-fullt-av-fluff-och-en-fornedringsklausul",
+      "title": "Ledare: Kristerssons dokument är fullt av fluff – och en förnedringsklausul",
+      "source": "DN Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-04",
+      "author": "DN:s ledarredaktion",
+      "commentator": "",
+      "summary": "Tidös kriminal- och migrationspolitik ligger alltså i allt väsentligt fast. I övrigt består överenskommelsen som regeringspartierna tagit fram mest av tomma ord. Statsministern skaffar sig manöverutrymme – hur tänker han använda det?",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-04 07:01\nArtikelns ursprungsadress: https://www.dn.se/ledare/kristerssons-dokument-ar-fullt-av-fluff-och-en-fornedringsklausul/\nTidös kriminal- och migrationspolitik ligger alltså i allt väsentligt fast. I övrigt består överenskommelsen som regeringspartierna tagit fram mest av tomma ord. Statsministern skaffar sig manöverutrymme – hur tänker han använda det?\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nMan kan säga mycket om Tidöavtalet , men inte att det saknade konkretion. Vad som ska göras, hur och när – det är tydligt specificerat. Vandelskrav, visitationszoner, borttaget stöd till den havsbaserade vindkraften och mycket mer finns tydligt nedkritat. Bakom dokumentet stod också flera partier – främst Sverigedemokraterna och Moderaterna – som visste vad de ville ha uträttat.\nSamma sak gällde för januariavtalet , även om inriktningen var en helt annan. Datum för när värnskatten skulle tas bort och nya turordningsregler skulle vara på plats fanns med. Centerpartiet och Liberalerna visste vad de ville ha och såg till att Socialdemokraterna skrev under.\nÖverenskommelsen mellan Moderaterna, Kristdemokraterna, Liberalerna och Centerpartiet är något annat.\nRegeringens ekonomiska ”projekt” handlar om ”politik för strukturellt högre tillväxt, investeringar och konkurrenskraft samt fler jobb samt en offensiv agenda för AI”.\nDet ska åstadkommas genom ”skattesänkningar, regelförenklingar och bättre villkor samt lägre kostnader för både små och stora företag och åtgärder för fler jobb och bättre kompetensförsörjning i hela landet”.\nVilka skatter är det som ska sänkas? Vilka regler ska förenklas? När ska det göras?\nVård och omsorg ”ska stärkas i hela landet”. Det gäller också skolan, som dessutom ska ”utvecklas”. Bland annat genom att ”ändamålsenliga åtgärder för minskade klasstorlekar och barngrupper vidtas, samtidigt som läraryrket status höjs”.\nVad dessa ”ändamålsenliga åtgärder” är förtäljer dock inte dokumentet.\nJust detta är ett tema i överenskommelsen. Åtgärder ska införas för att stärka hushållens ekonomi, öka friheten på landsbygden, för att fler ska bli en del av det svenska samhället, för att långsiktigt bryta kriminalitet och skapa framtidstro, mot politisk och våldsbejakande extremism. Och så vidare.\nFantastiskt! Men exakt vad är det för åtgärder?\nSakpolitiken skulle vara styrkan i det här samarbetet. Och så bjuds på detta snömos.\nDet är förvisso ett par saker som är konkreta. Framför allt finns på första sidan en förnedringsklausul riktad mot Centerpartiet. Föregående mandatperiod fattades ”svåra beslut” som la ”en stabilare grund för Sverige”, slås det fast. Det får C, som drev stenhård opposition mot Tidöprojektet, skriva under på.\nLiksom att bidragsreformen och straffreformen ska genomföras. En ”utvärdering” av den sänkta straffbarhetsåldern ska ”prioriteras”. En eftergift till Centern? Faktiskt bara ett annat sätt att säga att den ska verkställas.\nKlimatet, då? EU:s mål ska nås står det. Men det sa faktiskt SD också, problemet var att partiet alltid blockerade den politik som krävs för att nå målen.\nVi är överens om en ”politik” för att klara dem, sa Elisabeth Thand Ringqvist vid presskonferensen före statsministervoteringen i måndags. Men det är just sådant som inte finns i dokumentet: konkret politik. Framför allt inte för sänkta utsläpp. Däremot står det inskrivet att det synnerligt effektiva verktyget högre drivmedelspriser inte ska användas.\nRegeringen ska få igenom sina förslag genom att samarbeta med de partier vars politik ligger närmast, står det också. Tidös kriminal- och migrationspolitik ligger alltså i allt väsentligt fast. I övrigt består detta mest av tomma ord och Ulf Kristersson har sett till att inte teckna upp sig på några konkreta förslag för minskade utsläpp – är detta möjligen skräddarsytt för att det ska gå att samarbeta med något särskilt parti?\nDN:s ledarredaktion: Vänstern pratar om en egen majoritet – har ni inte sett Spanien?\nDN:s ledarredaktion: C hade pistolen mot huvudet – men det svåraste är kvar\n”Jag är aslack att de fumlat bort det här”\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nLedare: Vänstern pratar om en egen majoritet – har ni inte sett Spanien?\nLedare: C hade pistolen mot huvudet – men det svåraste är kvar\nJohannes Klenell: C grundlurade väljarna – men jag går plus",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "statsminister",
-        "Moderaterna"
+        "statsminister"
       ],
-      "first_seen": "2026-12-03T14:03:19.935070+00:00"
+      "first_seen": "2026-12-04T06:02:19.972933+00:00"
     },
     {
-      "url": "https://www.sverigesradio.se/artikel/9355281",
-      "title": "S och M kommer samtala om budgeten: ”Desperata”",
-      "source": "Ekot, Sveriges Radio",
+      "url": "https://www.svd.se/a/yzRVdJ/sa-sjabblade-sossarna-bort-regeringsmakten",
+      "title": "Så sjabblade sossarna bort regeringsmakten",
+      "source": "SvD Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-03",
+      "author": "Svenska Dagbladet",
+      "commentator": "",
+      "summary": "Hur kommer de att agera nu, och vem ska leda partiet?",
+      "fulltext": "PODD | 3 december. Hur kommer de att agera nu, och vem ska leda partiet?\nDet här är en text från SvD Ledare. Ledarredaktionen är partipolitiskt oavhängig med beteckningen obunden moderat.\nMed Centerns sidbyte försvann chansen för de rödgröna partierna att bilda regering. Hur tänker man inom Socialdemokraterna och de andra partierna till vänster nu? Vad ska man göra för att åter vinna väljarnas förtroende – och vem kommer att leda partiet i nästa val?\nAndreas Ericson diskuterar med Daniel Swedin, politisk redaktör för Arbetet, och Kalle Sundin, ledarskribent på Aftonbladet.\nLedarredaktionen produceras av Svenska Dagbladet och distribueras av Acast. Förutom att lyssna här på SvD.se kan du även höra podden i följande kanaler:\nHitta podcasten genom att söka efter ”Ledarredaktionen” – eller klicka på länkarna.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "regeringsmakt"
+      ],
+      "first_seen": "2026-12-04T06:02:19.972933+00:00"
+    },
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/strandhall-allvarlig-situation-for-s-lyckades-inte",
+      "title": "Strandhäll: ”Allvarlig situation för S – lyckades inte”",
+      "source": "SVT Nyheter",
       "kind": "nyhet",
       "published": "2026-12-03",
-      "author": "Ekot",
+      "author": "Erik Nilsson",
       "commentator": "",
-      "summary": "Socialdemokraterna kommer att träffa Moderaterna i eftermiddag för att samtala om budgeten, det uppger S-källor för Ekot. Mikael Damberg, Socialdemokraternas ekonomiskpolitiska talesperson bekräftar att han är inbjuden till samtal men ser det som att regeringen är desperat. Sverigedemokraterna gav idag besked om att partiet inte kommer att rösta för den budgetmotion som M, KD och L har lagt fram, utan kommer att rösta för övergångsbudgeten.",
-      "fulltext": "",
+      "summary": "Partitoppen Annika Strandhäll anser att S befinner sig i en allvarlig situation – och manar till självrannsakan. Men hon vill inte att Magdalena Andersson ska lämna som partiledare. – Just nu tror jag inte att det gagnar någon att vi står ledarlösa.",
+      "fulltext": "Partitoppen Annika Strandhäll anser att S befinner sig i en allvarlig situation – och manar till självrannsakan.\nMen hon vill inte att Magdalena Andersson ska lämna som partiledare.\n– Just nu tror jag inte att det gagnar någon att vi står ledarlösa.\nSocialdemokraterna har misslyckats med att göra S-ledaren Magdalena Andersson till statsminister.\nInom partiet pågår nu stora diskussioner om vad som har gått fel och hur framtiden ska bli.\n– Det är en allvarlig situation för Socialdemokraterna. Vi gjorde ett inte särskilt bra valresultat och vi lyckades inte bilda en regering, säger Annika Strandhäll, ordförande för kvinnor.\nStrandhäll uppmanar nu sitt parti att gå till botten med vad man har gjort för fel.\n– Även vi socialdemokrater måste titta på vårt agerande, precis som de övriga partierna. Sammantaget blev resultatet verkligen inte bra, säger hon.\nSjälv anser Strandhäll att S borde ha ansträngt sig mer för att samla S, C, MP och V.\n– Vi borde ha jobbat mer på att få ihop ett samarbete innan valet.\nInom partiet diskuteras också partiledaren ställning. Magdalena Andersson har själv sagt hon inte planerar att avgå, och Annika Strandhäll vill inte rikta något avgångskrav.\n– Vi behöver en oppositionsledare i Sverige som vill leda ett progressivt, rödgrönt alternativ. Magdalena Andersson är den oppositionsledare som vi har i dag. Just nu tror jag inte att det gagnar någon att vi står ledarlösa, om man får uttrycka sig så.\nTror du att hon på sikt behöver lämna och ge plats åt en annan S-ledare?\n– Det är inte ett svar som jag tror någon kan ge i dag.\nSSU Kronoberg har krävt både Anderssons och partistyrelsens avgång, men ungdomsförbundets ordförande Moska Hassas säger att hon har ”fullt förtroende” för S-ledaren.\n– Det är klart att det är upprörda känslor. Det är ett SSU-distrikt som har varit ute med det, men i grund och botten riktar de sin kritik mot att S behöver lägga om sin strategi, säger hon.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
       "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9355281'",
+      "fetch_error": "",
       "matched_terms": [
-        "Moderaterna",
-        "Socialdemokraterna",
+        "partiledar"
+      ],
+      "first_seen": "2026-12-04T06:02:19.972933+00:00"
+    },
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/sd-markerar-sin-makt-over-budgeten",
+      "title": "SD markerar sin makt över budgeten",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-03",
+      "author": "Elisabeth Marmorstein",
+      "commentator": "Elisabeth Marmorstein",
+      "summary": "Innan regeringen ens tillträtt väljer Sverigedemokraterna att markera att deras stöd är nödvändigt för att få igenom den ekonomiska politiken. Det borde inte överraska någon men att SD i praktiken kommer att vara budgetpartner till den den borgerliga fyrklövern är något Centerpartiet har försökt att tänka bort.",
+      "fulltext": "Innan regeringen ens tillträtt väljer Sverigedemokraterna att markera att deras stöd är nödvändigt för att få igenom den ekonomiska politiken.\nDet borde inte överraska någon men att SD i praktiken kommer att vara budgetpartner till den den borgerliga fyrklövern är något Centerpartiet har försökt att tänka bort.\nSlutsatserna är journalistens egna. SVT:s medarbetare agerar inte i något politiskt parti-, företags- eller intresseorganisations intresse. Det är förenligt med SVT:s sändningstillstånd §4 att ”kommentera och belysa händelser och skeenden”.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "Centerpartiet",
         "Sverigedemokraterna"
       ],
-      "first_seen": "2026-12-03T14:03:19.935070+00:00"
+      "first_seen": "2026-12-04T06:02:19.972933+00:00"
     },
     {
-      "url": "https://www.sverigesradio.se/artikel/9355144",
-      "title": "SD säger nej till regeringens budget",
+      "url": "https://www.sverigesradio.se/artikel/9355643",
+      "title": "M och KD köpte tio nya domäner – redan i november",
       "source": "Ekot, Sveriges Radio",
       "kind": "nyhet",
       "published": "2026-12-03",
       "author": "Ekot",
       "commentator": "",
-      "summary": "Det är öppet vilken budget som kommer röstas igenom av riksdagen nästa vecka. Socialdemokraterna, Vänsterpartiet och Miljöpartiet har skrivit ihop ett budgetförslag. Det samlar fler röster än regeringspartiernas budget om inte regeringen och Sverigedemokraterna enas. Men SD ska rösta på övergångsbudgeten som var tänkt som en tillfällig lösning. SD hoppas att regeringspartierna också ska rösta på den. Annars vinner den rödgröna oppositionens budget.",
+      "summary": "I måndags berättade Ulf Kristersson (M) att de har valt att kalla det nya regeringsunderlaget: ”Samarbetsregeringen”. Strax efter kom det fram att Moderaterna hade köpt domänen samarbetsregeringen.se redan den 7 november. Men även fler namn på regeringen kan ha varit påtänkta. Moderaterna köpte nämligen också andra domännamn i november, och det gjorde även Kristdemokraterna. ”Jag tror att man ska se de här domänregistreringarna som ett bevis för att partierna till höger, i alla fall Kristdemokraterna och Moderaterna, hade börjat förbereda sig på möjligheten att kanske få bilda regering”, säger Parisa Höglund, programledare i podden Det politiska spelet .",
       "fulltext": "",
       "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9355144'",
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9355643'",
       "matched_terms": [
-        "Miljöpartiet",
-        "Socialdemokraterna",
-        "Sverigedemokraterna",
-        "Vänsterpartiet"
+        "regeringsunderlag",
+        "Kristdemokraterna",
+        "Moderaterna"
       ],
-      "first_seen": "2026-12-03T14:03:19.935070+00:00"
+      "first_seen": "2026-12-04T06:02:19.972933+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9355545",
+      "title": "John Wiström: Regeringskris inom ett år",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-03",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "John Wiström, 34, spår en regeringskris inom ett år. Trots att han ”inte har röstat på Alliansen” är hans drömminister Jimmie Åkesson för att ”göra det tydligt för Centerpartiet att det är ditåt det bär”.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9355545'",
+      "matched_terms": [
+        "regeringskris",
+        "Centerpartiet"
+      ],
+      "first_seen": "2026-12-04T06:02:19.972933+00:00"
+    },
+    {
+      "url": "https://www.dn.se/kultur/sa-ser-kulturbranschen-pa-den-nya-regeringen",
+      "title": "Så ser kulturbranschen på den nya regeringen",
+      "source": "DN Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-03",
+      "author": "Matilda Källén, Klas Granström",
+      "commentator": "",
+      "summary": "På måndagen stod det klart att Ulf Kristersson (M) återigen röstats fram som statsminister. Vad kommer ytterligare fyra år med honom i spetsen för en regering att innebära för kultur- och mediepolitiken?",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-04 07:01\nArtikelns ursprungsadress: https://www.dn.se/kultur/sa-ser-kulturbranschen-pa-den-nya-regeringen/\nPå måndagen stod det klart att Ulf Kristersson (M) återigen röstats fram som statsminister. Vad kommer ytterligare fyra år med honom i spetsen för en regering att innebära för kultur- och mediepolitiken?\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nEn fråga som debatterades flitigt under förra mandatperioden var den om Tidöpartiernas kraftiga nedskärningar av anslagen till Sveriges studieförbund. Konsekvenserna blev bland annat uppsagd personal och stängda replokaler.\nNu väntar sig David Samuelsson, generalsekreterare för branschorganisationen Studieförbunden, att det kommer att åtgärdas. Han pekar på att framför allt C, men även L och KD, ägnade valrörelsen åt att lova förstärkningar av anslagen.\n– Förutom Moderaterna har samtliga riksdagspartier gjort tydliga vallöften om förstärkningar. Vi förväntar oss att de lever upp till det nu, säger David Samuelsson.\nMikael Brännvall, vd för Svensk scenkonst, väntar å sin sida inte några större förändringar.\n– Tittar man på regeringens budget de senaste åren, och jämför med Centerpartiets och Socialdemokraternas, kan man konstatera att de statliga anslagen till scenkonsten ligger på ungefär samma nivå, säger han och fortsätter:\n– Anslagen till institutionerna har inte räknats upp sedan 2023, och det är ännu längre sedan anslagen till den fria sektorn räknades upp. Det har skett i bred politisk enighet så jag tror inte att så mycket kommer ändras.\nMikael Brännvalls önskan är att riksdagspartierna gemensamt ska ta fram en ”ny, bredare och mer visionär” kulturpolitik. I väntan på en sådan hoppas han att statsminister Ulf Kristersson (M) tar fasta på det han sade i sitt tal på måndagen, där han talade om en regering ”för frihet, tillväxt och välfärd”.\n– Det skulle man kunna bygga en kraftfull kulturpolitik på. Men då behövs en förutsägbar finansiering och också lösningar på praktiska frågor, som kulturhyrorna. Det är ett stort problem i dag att staten leker marknad med sig själv, säger Mikael Brännvall.\nAtt flera statligt ägda kulturfastigheter fått chockhöjda hyror har blivit en het politiskt fråga det senaste året. Gunnar Ardelius, generalsekreterare för bransch- och samarbetsorganisationen Sveriges Museer, beskriver det som en punkt för den kommande regeringen att lösa. Framför allt hoppas han på en ”långsiktigt hållbar museipolitik” som också innefattar uppräkningar för stiftelsemuseer och länsmuseer.\n– När Sveriges Museer träffade riksdagens nya kulturutskott märkte vi att det finns ett intresse och en vilja från hela det politiska spektrumet att ta itu med de här frågorna under kommande mandatperiod. Så det är positivt.\nHur det kommer att visa sig i kulturbudgeten återstår dock att se.\n– I de kulturbudgetar som lagts nu ser vi inga större förändringar. Men det är sällan stora skillnader i budgeterna, oavsett partifärg. Däremot finns ju skillnader vad gäller hur man ser på kulturens frihet och relation till politiken. Hur det blir framåt beror på vem som får ansvar för kulturdepartementet.\nFilm- och tv-producenternas ordförande Eva Hamilton låter i det närmaste uppgiven när hon redogör för hur lite plats kulturfrågorna fick under den förra regeringen, eller under valrörelsen.\n– Frågan är om det betyder så himla mycket att Centern kommer in i en regering eftersom inget av de här partierna överhuvud taget har lyft kultur eller film som ett ämne, varken i valrörelsen eller i efterdebatten, säger Eva Hamilton.\nFilmbranschen välkomnade flera av slutsatserna när filmutredningen presenterades förra mandatperioden, men enligt Eva Hamilton blev det en besvikelse när resultatet skulle omvandlas till praktisk politik.\n– Det totala filmstödet har krympt ytterligare under de senaste fyra åren, medan våra nordiska grannländer ökat sitt stöd. Det är ytterst förvånande eftersom svensk film, tv- och distribution omsätter cirka 54 miljarder kronor per år enligt de senaste siffrorna, säger Eva Hamilton.\nÄndå finns förhoppningen att den nya kulturpolitiken ska prioritera filmsektorn.\n– Det är en exportfaktor, det är en sysselsättningsfaktor, det är en lönsam affär för statskassan eftersom det kommer in mer pengar än vad man betalar ut när filminspelningar väljer att stanna här istället för att spela in och redigera utomlands. Vi hoppas man ska inse det här, och vi ska göra vårt bästa för att det ska ske, säger Eva Hamilton.\nTidningsutgivarna, en branschorganisation för svenska medieföretag, har under den senaste mandatperioden drivit frågor som nollmoms på nyheter, ett nytt mediestöd och hårdare tag mot techjättar och AI-bolag. En annan viktig fråga på agendan just nu är det nya EU-förslaget om en treprocentig skatt på annonsintäkter, vilket de anser skulle slå hårt mot de etablerade medierna.\n– Här är det viktigt att den nya regeringen håller emot, säger Johan Taubert, vd för TU.\nTU tror inte att utformningen av det framtida mediestödet, efter 2029, behöver påverkas åt varken det ena eller andra hållet av den här regeringen. De lobbar för att det nya mediestödet ska innehålla nollmoms på nyheter vid sidan av de direkta stöden.\n– Den här nya regeringen tror jag varken är ett hinder för nollmomsen eller sämre för mediestödet, Moderaterna finns bland de partier som vill se nollmoms, säger Johan Taubert.\nHen kan bli kulturminister i den nya regeringen\nSå väljs en kulturminister: ”Krävs en politisk doer”\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nHen kan bli kulturminister i den nya regeringen\nSå väljs en kulturminister: ”Krävs en politisk doer”\n”Allianstango” bakom Kristerssons vändning från förlorare till vinnare",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "statsminister"
+      ],
+      "first_seen": "2026-12-04T06:02:19.972933+00:00"
     }
   ]
 }
