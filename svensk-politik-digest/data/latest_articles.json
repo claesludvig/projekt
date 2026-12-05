@@ -1,0 +1,175 @@
+{
+  "fetched_at": "2026-12-05T14:02:09.389533+00:00",
+  "new_count": 6,
+  "skipped": {
+    "seen": 49,
+    "offtopic": 146,
+    "old": 9
+  },
+  "fetch_errors": 2,
+  "sources": [
+    {
+      "name": "SVT Nyheter",
+      "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
+      "new": 1,
+      "ok": true
+    },
+    {
+      "name": "Ekot, Sveriges Radio",
+      "feed": "https://api.sr.se/api/rss/program/83",
+      "new": 2,
+      "ok": true
+    },
+    {
+      "name": "DN Nyheter",
+      "feed": "https://www.dn.se/nyheter/politik/rss/",
+      "new": 0,
+      "ok": true
+    },
+    {
+      "name": "DN Ledare",
+      "feed": "https://www.dn.se/ledare/rss/",
+      "new": 1,
+      "ok": true
+    },
+    {
+      "name": "SvD Ledare",
+      "feed": "https://www.svd.se/feed/articles.rss",
+      "new": 2,
+      "ok": true
+    },
+    {
+      "name": "Expressen Ledare",
+      "feed": "https://feeds.expressen.se/ledare/",
+      "new": 0,
+      "ok": true
+    },
+    {
+      "name": "Aftonbladet Ledare",
+      "feed": "https://rss.aftonbladet.se/rss2/small/pages/sections/ledare/",
+      "new": 0,
+      "ok": true
+    },
+    {
+      "name": "Regeringen.se",
+      "feed": "https://www.regeringen.se/Filter/RssFeed?filterType=Taxonomy&filterByType=FilterablePageBase&rootPageReference=0&displayLocal=true",
+      "new": 0,
+      "ok": true
+    },
+    {
+      "name": "Riksdagen",
+      "feed": "https://data.riksdagen.se/dokumentlista/?sok=regeringsbildning&sort=datum&sortorder=desc&utformat=rss",
+      "new": 0,
+      "ok": true
+    }
+  ],
+  "articles": [
+    {
+      "url": "https://www.svd.se/a/VxqLz3/s-v-och-mp-dementerar-budgetsamtal-inte-blivit-inbjudna",
+      "title": "Slår tillbaka mot C: ”Inte blivit inbjudna”",
+      "source": "SvD Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-05",
+      "author": "Alexandra Karlsson, Karin Thurfjell",
+      "commentator": "",
+      "summary": "I TV4 Nyhetsmorgon hävdade C-ledaren Elisabeth Thand Ringqvist att budgetförhandlingar pågår under…",
+      "fulltext": "I TV4 Nyhetsmorgon hävdade C-ledaren Elisabeth Thand Ringqvist att budgetförhandlingar pågår under helgen med ”alla oppositionspartier”. Något som dementeras av S, MP och V. Inte heller SD:s presschef känner till några förhandlingar.\nUnder fredagen meddelade Sverigedemokraternas Henrik Vinge att partiet hade kommit överens med de gamla Tidöpartierna om att ställa sig bakom övergångsbudgeten, med några tillägg på sammanlagt tre miljarder kronor. Tanken var att Centerpartiet också skulle stå bakom uppgörelsen, enligt källor till DN . Men partiet ska ha dragit sig ur förhandlingarna i sista stund. Anledningen ska ha varit att det inte gick att ena partiet kring i vilken form man skulle förhandla med Sverigedemokraterna.\nUppgift: C drog sig ur förhandling om budget\nTidigare Tidöpartierna överens om budgeten",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "budgetförhandling"
+      ],
+      "first_seen": "2026-12-05T14:02:09.389533+00:00"
+    },
+    {
+      "url": "https://www.svd.se/a/xJ3yrQ/thand-ringqvist-om-budgeten-forhandlingar-pagar",
+      "title": "Rödgröna förnekar budgetsamtal – ”är teater”",
+      "source": "SvD Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-05",
+      "author": "Daniel Martinsson/TT",
+      "commentator": "",
+      "summary": "Centerledaren Elisabeth Thand Ringqvist uppger att budgetförhandlingar pågår under helgen med ”alla…",
+      "fulltext": "Centerledaren Elisabeth Thand Ringqvist uppger att budgetförhandlingar pågår under helgen med ”alla oppositionspartier”.\nDetta förnekas dock av de rödgröna, som säger att de inte blivit inbjudna till några förhandlingar.\nDe tidigare Tidöpartierna SD, M, KD och L uppgav på fredagen att de gjort upp om en budget. Överenskommelsen innebär att de ställer sig bakom övergångsbudgeten, men med tillägg om ett elstöd till hushållen på cirka två miljarder kronor och en satsning på billigare jordbruksdiesel à 700 miljoner kronor.\nHur Centerpartiet ställde sig till uppgörelsen var oklart, men på lördagsmorgonen säger partiledaren Elisabeth Thand Ringqvist i TV4:s Nyhetsmorgon att ”förhandlingar pågår”.\n– Det som händer nu är att vi fortfarande förhandlar budget, nu under helgen, med alla oppositionspartier. Det är en förhandling som pågår, säger hon i TV4.\nDen bilden motsägs dock av Socialdemokraterna:\n”Vi har inte blivit inbjudna till några budgetförhandlingar, och några sådana förhandlingar pågår inte heller. Det har inte gjort det tidigare och gör det inte nu”, säger Mirjam Kontio, pressekreterare hos Socialdemokraternas ekonomisk-politiske talesperson Mikael Damberg, i en skriftlig kommentar till TT.\n”Det är viktigt att vi håller oss till fakta och ger en korrekt bild av situationen. Det här är teater”.\nÄven Miljöpartiet och Vänsterpartiet förnekar att de skulle ha fått någon inbjudan till samtal. MP:s ekonomiskpolitiska talesperson Janine Alm Ericson säger i en skriftlig kommentar till TT att partiet inte deltar i några förhandlingar under helgen.\n”De enda Thand Ringqvists regering verkar förhandla med just nu är Sverigedemokraterna – samma parti som Centerpartiet skulle hålla borta från inflytande”, skriver Alm Ericson.\nOckså V förnekar att förhandlingar skulle pågå. ”Vi har inte heller fått några aktuella inbjudningar till sådana samtal”, säger presstjänsten i en kommentar till Expressen.\nThand Ringqvist säger också i TV4 att hon ”förutsätter” att Centerns riksdagsledamöter kommer att rösta för den budget som läggs fram.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "budgetförhandling"
+      ],
+      "first_seen": "2026-12-05T14:02:09.389533+00:00"
+    },
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c",
+      "title": "Rödgröna partierna nekar till samtal om budget med C",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-05",
+      "author": "Karin Airaksinen, Thea Mossige-Norheim",
+      "commentator": "",
+      "summary": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det tillbakavisas nu av S, V och MP. – Pågår förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP).",
+      "fulltext": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det tillbakavisas nu av S, V och MP.\n– Pågår förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP).\nTidigare i veckan enades M, L, KD och SD om en budget utan Centerpartiets medverkan .\n– Budgetarbetet kom inte optimalt med den här regeringsbildningen, säger Elisabeth Thand Ringqvist.\nUnder helgen pågår budgetförhandlingar med ”alla oppositionspartier”, uppger C-ledaren Elisabeth Thand Ringqvist i en intervju i TV4:s Nyhetsmorgon på lördagen.\n– Exakt hur vi landar i den här budgeten vet vi inte än, det är inte färdigförhandlat.\nMen att det pågår några förhandlingar förnekas av såväl S som MP och V.\n– Det är viktigt att vi håller oss till fakta och ger en korrekt bild av situationen. Det här är teater, säger Mirjam Kontio, pressekreterare hos Socialdemokraternas ekonomiskpolitiska talesperson Mikael Damberg.\nMiljöpartiets ekonomiskpolitiska talesperson Janine Alm Ericson:\n– Vi har inte hört något från regeringspartierna sedan vi träffade M i torsdags, säger hon till SVT.\n”Vi ser uttalandet som en ren bluff för att rikta fokus bort från det svek de just begått mot sina väljare”.\nSVT Nyheter har haft kontakt med Centerpartiets presstjänst som ännu inte kan ge svar på vilka förhandlingar som avses.\nNästa vecka röstar riksdagen om budgeten. M, KD, L och SD har kommit överens om en uppdaterad övergångsbudget. På den rödgröna sidan har S, V och MP har enats om ett gemensamt budgetförslag.\nOm de inte får stöd från C vinner de gamla Tidöpartiernas förslag omröstningen. Centerpartiet kan även välja att lägga ned sina röster, och partiledningen har ännu inte gett besked inför omröstningen.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "budgetförhandling"
+      ],
+      "first_seen": "2026-12-05T14:02:09.389533+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9356800",
+      "title": "MP om C-uttalandet: ”De förhandlar inte med oss”",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-05",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Centerpartiet budgetförhandlar med ”alla oppositionspartier”, uppger C-ledaren Elisabeth Thand Ringqvist för TV4 . Men detta dementeras av Socialdemokraterna och Miljöpartiet. ”Hyckleri från Elisabeth Thand Ringqvist. Hon fortsätter föra sina väljare och medlemmar bakom ljuset”, säger Janine Alm Ericson, ekonomisk-politisk talesperson för MP. Socialdemokraterna skriver i ett SMS till Ekot att de inte har blivit inbjudna till några budgetförhandlingar, och att några sådana förhandlingar inte heller pågår. Ekot söker Elisabeth Thand Ringqvist.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356800'",
+      "matched_terms": [
+        "budgetförhandling",
+        "Centerpartiet",
+        "Miljöpartiet",
+        "Socialdemokraterna"
+      ],
+      "first_seen": "2026-12-05T14:02:09.389533+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9356785",
+      "title": "Thand Ringqvist (C) tappar i förtroende i Novus-mätning",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-05",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Förtroendet går ner för Centerpartiets ledare och numera vice statsminister Elisabeth Thand Ringqvist, enligt en ny mätning från Novus som TV4 Nyheterna och GP beställt. Hon tappar åtta procentenheter på en månad, och ligger nu på tio procents förtroende. ”Jag tror det har helt och hållet att göra med processen som har varit under de senaste veckorna, där det har varit svårt tror jag för många att förstå vad som egentligen händer”, säger partiledaren till TV4.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356785'",
+      "matched_terms": [
+        "statsminister",
+        "partiledar",
+        "Centerpartiet"
+      ],
+      "first_seen": "2026-12-05T14:02:09.389533+00:00"
+    },
+    {
+      "url": "https://www.dn.se/ledare/det-marks-att-kristersson-inte-trodde-att-han-skulle-bli-statsminister-igen",
+      "title": "Ledare: Det märks att Kristersson inte trodde att han skulle bli statsminister igen",
+      "source": "DN Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-05",
+      "author": "DN:s ledarredaktion",
+      "commentator": "",
+      "summary": "Den nya regeringen lider en uppenbar brist på sakpolitiska idéer. Det är bara halva problemet.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-05 15:00\nArtikelns ursprungsadress: https://www.dn.se/ledare/det-marks-att-kristersson-inte-trodde-att-han-skulle-bli-statsminister-igen/\nDen nya regeringen lider en uppenbar brist på sakpolitiska idéer. Det är bara halva problemet.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.",
+      "paywall": true,
+      "fetch_error": "",
+      "matched_terms": [
+        "statsminister"
+      ],
+      "first_seen": "2026-12-05T14:02:09.389533+00:00"
+    }
+  ]
+}
