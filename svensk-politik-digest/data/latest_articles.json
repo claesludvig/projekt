@@ -1,41 +1,41 @@
 {
-  "fetched_at": "2026-12-05T06:02:11.632443+00:00",
-  "new_count": 12,
+  "fetched_at": "2026-12-05T14:02:09.389533+00:00",
+  "new_count": 6,
   "skipped": {
-    "seen": 37,
-    "offtopic": 122,
-    "old": 14
+    "seen": 49,
+    "offtopic": 146,
+    "old": 9
   },
-  "fetch_errors": 3,
+  "fetch_errors": 2,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 2,
+      "new": 1,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 3,
+      "new": 2,
       "ok": true
     },
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 3,
+      "new": 0,
       "ok": true
     },
     {
       "name": "DN Ledare",
-      "feed": "",
-      "new": 0,
-      "ok": false
+      "feed": "https://www.dn.se/ledare/rss/",
+      "new": 1,
+      "ok": true
     },
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 1,
+      "new": 2,
       "ok": true
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Regeringen.se",
       "feed": "https://www.regeringen.se/Filter/RssFeed?filterType=Taxonomy&filterByType=FilterablePageBase&rootPageReference=0&displayLocal=true",
-      "new": 3,
+      "new": 0,
       "ok": true
     },
     {
@@ -65,223 +65,111 @@
   ],
   "articles": [
     {
-      "url": "https://www.svd.se/a/g3W3oA/socialdemokraterna-overges-i-vasternorrland",
-      "title": "”Måste släppa röda linjerna omedelbart”",
+      "url": "https://www.svd.se/a/VxqLz3/s-v-och-mp-dementerar-budgetsamtal-inte-blivit-inbjudna",
+      "title": "Slår tillbaka mot C: ”Inte blivit inbjudna”",
       "source": "SvD Ledare",
       "kind": "kommentar",
       "published": "2026-12-05",
-      "author": "Markus Lundqvist, Judit Nilsson",
+      "author": "Alexandra Karlsson, Karin Thurfjell",
       "commentator": "",
-      "summary": "Magdalena Andersson och Socialdemokraterna gick miste om regeringsmakten.",
-      "fulltext": "Magdalena Andersson och Socialdemokraterna gick miste om regeringsmakten. Samtidigt förlorade partiet stort i valet i flera kärnfästen – inte minst i ”röda Ådalen”. ”Man röstar inte på ett parti man inte har förtroende för”, säger John Åberg (S) i Sollefteå kommun.\nKRAMFORS/SOLLEFTEÅ Centrala Kramfors kryllar inte av människor en tisdagskväll i december. Längs Limstagatan, som skär genom centrum, verkar bara en sushirestaurang ha öppet. Anrika klädbutiken Wikströms har varit stängd i fem år, men skylten sitter kvar.\nSocialdemokraterna har alltid styrt här, ända sedan kommunen bildades 1971.\n”Helt uppenbart att vi behöver byta ledning”\nIntern kritik mot S: Vi fortsätter förlora\nKulturprofilerna om nya regeringen: ”Halleluja!”",
+      "summary": "I TV4 Nyhetsmorgon hävdade C-ledaren Elisabeth Thand Ringqvist att budgetförhandlingar pågår under…",
+      "fulltext": "I TV4 Nyhetsmorgon hävdade C-ledaren Elisabeth Thand Ringqvist att budgetförhandlingar pågår under helgen med ”alla oppositionspartier”. Något som dementeras av S, MP och V. Inte heller SD:s presschef känner till några förhandlingar.\nUnder fredagen meddelade Sverigedemokraternas Henrik Vinge att partiet hade kommit överens med de gamla Tidöpartierna om att ställa sig bakom övergångsbudgeten, med några tillägg på sammanlagt tre miljarder kronor. Tanken var att Centerpartiet också skulle stå bakom uppgörelsen, enligt källor till DN . Men partiet ska ha dragit sig ur förhandlingarna i sista stund. Anledningen ska ha varit att det inte gick att ena partiet kring i vilken form man skulle förhandla med Sverigedemokraterna.\nUppgift: C drog sig ur förhandling om budget\nTidigare Tidöpartierna överens om budgeten",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "regeringsmakt",
-        "Socialdemokraterna"
+        "budgetförhandling"
       ],
-      "first_seen": "2026-12-05T06:02:11.632443+00:00"
+      "first_seen": "2026-12-05T14:02:09.389533+00:00"
     },
     {
-      "url": "https://www.svt.se/nyheter/inrikes/nya-vagmastarna-sa-mycket-makt-far-sd-nu",
-      "title": "Nya vågmästarna: Så mycket makt får SD nu",
+      "url": "https://www.svd.se/a/xJ3yrQ/thand-ringqvist-om-budgeten-forhandlingar-pagar",
+      "title": "Rödgröna förnekar budgetsamtal – ”är teater”",
+      "source": "SvD Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-05",
+      "author": "Daniel Martinsson/TT",
+      "commentator": "",
+      "summary": "Centerledaren Elisabeth Thand Ringqvist uppger att budgetförhandlingar pågår under helgen med ”alla…",
+      "fulltext": "Centerledaren Elisabeth Thand Ringqvist uppger att budgetförhandlingar pågår under helgen med ”alla oppositionspartier”.\nDetta förnekas dock av de rödgröna, som säger att de inte blivit inbjudna till några förhandlingar.\nDe tidigare Tidöpartierna SD, M, KD och L uppgav på fredagen att de gjort upp om en budget. Överenskommelsen innebär att de ställer sig bakom övergångsbudgeten, men med tillägg om ett elstöd till hushållen på cirka två miljarder kronor och en satsning på billigare jordbruksdiesel à 700 miljoner kronor.\nHur Centerpartiet ställde sig till uppgörelsen var oklart, men på lördagsmorgonen säger partiledaren Elisabeth Thand Ringqvist i TV4:s Nyhetsmorgon att ”förhandlingar pågår”.\n– Det som händer nu är att vi fortfarande förhandlar budget, nu under helgen, med alla oppositionspartier. Det är en förhandling som pågår, säger hon i TV4.\nDen bilden motsägs dock av Socialdemokraterna:\n”Vi har inte blivit inbjudna till några budgetförhandlingar, och några sådana förhandlingar pågår inte heller. Det har inte gjort det tidigare och gör det inte nu”, säger Mirjam Kontio, pressekreterare hos Socialdemokraternas ekonomisk-politiske talesperson Mikael Damberg, i en skriftlig kommentar till TT.\n”Det är viktigt att vi håller oss till fakta och ger en korrekt bild av situationen. Det här är teater”.\nÄven Miljöpartiet och Vänsterpartiet förnekar att de skulle ha fått någon inbjudan till samtal. MP:s ekonomiskpolitiska talesperson Janine Alm Ericson säger i en skriftlig kommentar till TT att partiet inte deltar i några förhandlingar under helgen.\n”De enda Thand Ringqvists regering verkar förhandla med just nu är Sverigedemokraterna – samma parti som Centerpartiet skulle hålla borta från inflytande”, skriver Alm Ericson.\nOckså V förnekar att förhandlingar skulle pågå. ”Vi har inte heller fått några aktuella inbjudningar till sådana samtal”, säger presstjänsten i en kommentar till Expressen.\nThand Ringqvist säger också i TV4 att hon ”förutsätter” att Centerns riksdagsledamöter kommer att rösta för den budget som läggs fram.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "budgetförhandling"
+      ],
+      "first_seen": "2026-12-05T14:02:09.389533+00:00"
+    },
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c",
+      "title": "Rödgröna partierna nekar till samtal om budget med C",
       "source": "SVT Nyheter",
       "kind": "nyhet",
       "published": "2026-12-05",
-      "author": "Malvina Britts",
-      "commentator": "Mats Knutson",
-      "summary": "Sverigedemokraterna får inga ministerposter, men de kan ändå få ett avgörande inflytande. Som vågmästare kan partiet pressa både regeringen och oppositionen. – SD kommer kunna skaffa sig ett rejält inflytande, om de spelar sina kort rätt, säger SVT:s inrikespolitiska kommentator, Mats Knutson.",
-      "fulltext": "Sverigedemokraterna får inga ministerposter, men de kan ändå få ett avgörande inflytande. Som vågmästare kan partiet pressa både regeringen och oppositionen.\n– SD kommer kunna skaffa sig ett rejält inflytande, om de spelar sina kort rätt, säger SVT:s inrikespolitiska kommentator, Mats Knutson.\nNär de rödgröna partierna håller ihop är de större än regeringspartierna. Det innebär att SD:s röster kan bli avgörande för om olika förslag får majoritet eller röstas ner i riksdagen.\n– Som vågmästare har du alltid möjlighet att utöva utpressning mot en regering, säger Mats Knutson.\nOm SD och den nya regeringen får till ett fungerande samarbete den här mandatperioden kan det få stor betydelse, menar han.\n– Då har man i grunden ritat om den politiska skalan och på sikt gjort det mycket svårare för S att erövra regeringsmakten, säger Mats Knutson om ett scenario där de fyra högerpartierna går till val tillsammans 2030.\nHur kommer Sverigedemokraterna att använda sin vågmästarroll? Och kommer Centerpartiet behöva acceptera ett samarbete med SD nu? Se mer i videon ovan.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "author": "Karin Airaksinen, Thea Mossige-Norheim",
+      "commentator": "",
+      "summary": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det tillbakavisas nu av S, V och MP. – Pågår förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP).",
+      "fulltext": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det tillbakavisas nu av S, V och MP.\n– Pågår förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP).\nTidigare i veckan enades M, L, KD och SD om en budget utan Centerpartiets medverkan .\n– Budgetarbetet kom inte optimalt med den här regeringsbildningen, säger Elisabeth Thand Ringqvist.\nUnder helgen pågår budgetförhandlingar med ”alla oppositionspartier”, uppger C-ledaren Elisabeth Thand Ringqvist i en intervju i TV4:s Nyhetsmorgon på lördagen.\n– Exakt hur vi landar i den här budgeten vet vi inte än, det är inte färdigförhandlat.\nMen att det pågår några förhandlingar förnekas av såväl S som MP och V.\n– Det är viktigt att vi håller oss till fakta och ger en korrekt bild av situationen. Det här är teater, säger Mirjam Kontio, pressekreterare hos Socialdemokraternas ekonomiskpolitiska talesperson Mikael Damberg.\nMiljöpartiets ekonomiskpolitiska talesperson Janine Alm Ericson:\n– Vi har inte hört något från regeringspartierna sedan vi träffade M i torsdags, säger hon till SVT.\n”Vi ser uttalandet som en ren bluff för att rikta fokus bort från det svek de just begått mot sina väljare”.\nSVT Nyheter har haft kontakt med Centerpartiets presstjänst som ännu inte kan ge svar på vilka förhandlingar som avses.\nNästa vecka röstar riksdagen om budgeten. M, KD, L och SD har kommit överens om en uppdaterad övergångsbudget. På den rödgröna sidan har S, V och MP har enats om ett gemensamt budgetförslag.\nOm de inte får stöd från C vinner de gamla Tidöpartiernas förslag omröstningen. Centerpartiet kan även välja att lägga ned sina röster, och partiledningen har ännu inte gett besked inför omröstningen.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "ministerpost",
-        "vågmästar",
-        "Sverigedemokraterna"
+        "budgetförhandling"
       ],
-      "first_seen": "2026-12-05T06:02:11.632443+00:00"
+      "first_seen": "2026-12-05T14:02:09.389533+00:00"
     },
     {
-      "url": "https://www.sverigesradio.se/artikel/9356673",
-      "title": "Amanda Lind (MP): Historiskt svek från Centern",
+      "url": "https://www.sverigesradio.se/artikel/9356800",
+      "title": "MP om C-uttalandet: ”De förhandlar inte med oss”",
       "source": "Ekot, Sveriges Radio",
       "kind": "nyhet",
       "published": "2026-12-05",
       "author": "Ekot",
       "commentator": "",
-      "summary": "Miljöpartiets språkrör Amanda Lind ger i Ekots lördagsintervju sin bild av de rödgrönas regeringsförhandlingar. ”Det dröjde flera veckor innan vi ens kunde komma till bordet. Det var inte en förtroendeskapande tid”, säger hon. Amanda Lind är kritisk mot Vänsterpartiet för att ha avfärdat det så kallade startpaketet utan motbud. Men störst ansvar för sammanbrottet lägger hon på Centerpartiet: ”De som fattade det här beslutet, det här historiska sveket, var centerpartiet”, säger Amanda Lind.",
+      "summary": "Centerpartiet budgetförhandlar med ”alla oppositionspartier”, uppger C-ledaren Elisabeth Thand Ringqvist för TV4 . Men detta dementeras av Socialdemokraterna och Miljöpartiet. ”Hyckleri från Elisabeth Thand Ringqvist. Hon fortsätter föra sina väljare och medlemmar bakom ljuset”, säger Janine Alm Ericson, ekonomisk-politisk talesperson för MP. Socialdemokraterna skriver i ett SMS till Ekot att de inte har blivit inbjudna till några budgetförhandlingar, och att några sådana förhandlingar inte heller pågår. Ekot söker Elisabeth Thand Ringqvist.",
       "fulltext": "",
       "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356673'",
-      "matched_terms": [
-        "regeringsförhandling",
-        "Centerpartiet",
-        "Miljöpartiet",
-        "Vänsterpartiet"
-      ],
-      "first_seen": "2026-12-05T06:02:11.632443+00:00"
-    },
-    {
-      "url": "https://www.svt.se/nyheter/inrikes/m-l-kd-och-sd-overens-om-overgangsbudgeten",
-      "title": "M, L, KD och SD överens om övergångsbudgeten",
-      "source": "SVT Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-04",
-      "author": "Oscar Schau, Julia Lindvall",
-      "commentator": "",
-      "summary": "Moderaterna, Liberalerna, Kristdemokraterna och Sverigedemokraterna har enats om en budget. Detta efter samtal om övergångsbudgeten som gjort SD tillräckligt nöjda. – Det är en ganska bra produkt ändå, säger Henrik Vinge, partiets ekonomiskpolitiska talesperson.",
-      "fulltext": "Moderaterna, Liberalerna, Kristdemokraterna och Sverigedemokraterna har enats om en budget. Detta efter samtal om övergångsbudgeten som gjort SD tillräckligt nöjda.\n– Det är en ganska bra produkt ändå, säger Henrik Vinge, partiets ekonomiskpolitiska talesperson.\nPå torsdagen meddelade Sverigedemokraterna att de inte skulle rösta på den gemensamma budgetmotion för nästa år som M, KD och L lagt fram.\nDen var för dålig, menade partiet som sa att man skulle rösta på övergångsbudgeten, som enligt regelverket inte innehåller några större reformer, om Sverigedemokraternas egna budgetförslag skulle falla.\nMen nu har alltså partierna kommit överens. Detta bland annat efter att ett elstöd till hushållen och satsningar på billigare jordbruksdiesel lagts till i övergångsbudgeten för en kostnad på tre miljarder kronor.\nHenrik Vinge menar att man inte kom längre på grund av att regeringen haft svårt att samordna sig, men att resultatet är bättre än ingenting.\n– Vi hade så klart velat göra lite mer, ha in lite mer saker, gärna bränslepriser till exempel. Det har inte gått att få enighet där tyvärr, säger han och fortsätter:\n– Sedan tänker vi att regeringen ska komma tillbaka nästa år när de fått lite ordning på torpet, vet vad de vill och kan prata med en röst. Då kan vi ha en större förhandling.\nI det nya förslaget finns även ett ökat anslag till Medelhavsmuseet som hotats av höjd hyra.\n– Det tror jag många kommer att uppskatta och tycka är en bra sak, säger Henrik Vinge.\nRiksdagen ska rösta om budgeten den 9 december.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "Kristdemokraterna",
-        "Liberalerna",
-        "Moderaterna",
-        "Sverigedemokraterna"
-      ],
-      "first_seen": "2026-12-05T06:02:11.632443+00:00"
-    },
-    {
-      "url": "https://www.regeringen.se/pressmeddelanden/2026/12/bekrafta-din-prenumeration-med-anledning-av-regeringsskiftet",
-      "title": "Bekräfta din prenumeration med anledning av regeringsskiftet",
-      "source": "Regeringen.se",
-      "kind": "officiell",
-      "published": "2026-12-04",
-      "author": "Regeringskansliet",
-      "commentator": "",
-      "summary": "För att behålla din prenumeration behöver du uppdatera och bekräfta den.",
-      "fulltext": "För att behålla din prenumeration behöver du uppdatera och bekräfta den.\nSå gör du för att uppdatera/bekräfta din prenumeration:\nSidan är uppmärkt med följande kategorier",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "regeringsskifte"
-      ],
-      "first_seen": "2026-12-05T06:02:11.632443+00:00"
-    },
-    {
-      "url": "https://www.regeringen.se/pressmeddelanden/2026/12/sveriges-nya-regering",
-      "title": "Sveriges nya regering",
-      "source": "Regeringen.se",
-      "kind": "officiell",
-      "published": "2026-12-04",
-      "author": "Regeringskansliet",
-      "commentator": "",
-      "summary": "I dag presenterade tillträdande statsminister Ulf Kristersson regeringsförklaringen i riksdagen och anmälde i samband med det de statsråd som ingår i den kommande regeringen. Regeringsskiftet äger rum vid en konselj på slottet under ledning av H.M. Konungen. Konseljen inleds klockan 11.30. Sveriges nya regering består av statsministern och 24 ytterligare statsråd.",
-      "fulltext": "I dag presenterade tillträdande statsminister Ulf Kristersson regeringsförklaringen i riksdagen och anmälde i samband med det de statsråd som ingår i den kommande regeringen. Regeringsskiftet äger rum vid en konselj på slottet under ledning av H.M. Konungen. Konseljen inleds klockan 11.30. Sveriges nya regering består av statsministern och 24 ytterligare statsråd.\nUlf Kristersson, statsminister Anna Tenje, EU-minister\nElisabeth Svantesson, finansminister Niklas Wykman, finansmarknadsminister\nPål Jonson, försvarsminister Tobias Karlström, minister för civilt försvar\nJordbruks-, landsbygds- och infrastrukturdepartementet\nPeter Kullgren, jord- och skogsbruksminister Parisa Liljestrand, infrastruktur- och bostadsminister Hanna Mattsson Wagenius, landsbygdsminister\nGunnar Strömmer, justitieminister Benjamin Dousa, migrationsminister\nElisabeth Thand Ringqvist, näringsminister och vice statsminister Emma Ytterell, miljö- och klimatminister Carl-Oskar Bohlin, energiminister\nNiels Paarup-Petersen, kultur- och demokratiminister Nike Örbrink, barn- och idrottsminister\nLina Nordquist, socialminister Jakob Forssmed, sjukvårds- och äldreminister Jessica Rosencrantz, socialförsäkringsminister\nSimona Mohamsson, utbildningsminister Lotta Edholm, högskole- och forskningsminister Romina Pourmokhtari, integrations- och jämställdhetsminister\nEbba Busch, utrikesminister Johan Forssell, bistånds- och utrikeshandelsminister\nHanna Mattsson Wagenius efternamn har uppdaterats. I den tidigare versionen stod det Hanna Wagenius.\nSidan är uppmärkt med följande kategorier\nPublicerad 04 december 2026 från Lina Nordquist , Socialdepartementet\nPublicerad 04 december 2026 från Tobias Karlström , Försvarsdepartementet\nPublicerad 04 december 2026 från Pål Jonson , Försvarsdepartementet\nPublicerad 04 december 2026 · Artikel från Regeringskansliet\nPublicerad 04 december 2026 från Benjamin Dousa , Justitiedepartementet",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "regeringsskifte",
-        "statsminister"
-      ],
-      "first_seen": "2026-12-05T06:02:11.632443+00:00"
-    },
-    {
-      "url": "https://www.regeringen.se/tal/2026/12/regeringsforklaringen-den-4-december-2026",
-      "title": "Regeringsförklaringen den 4 december 2026",
-      "source": "Regeringen.se",
-      "kind": "officiell",
-      "published": "2026-12-04",
-      "author": "Regeringskansliet",
-      "commentator": "",
-      "summary": "Statsminister Ulf Kristersson, riksdagen, den 4 december 2026",
-      "fulltext": "Statsminister Ulf Kristersson, riksdagen, den 4 december 2026\nHerr talman, Ärade ledamöter av Sveriges riksdag, mina damer och herrar!\nSveriges historia är berättelsen om ett land som gång på gång har mött svåra prövningar, men kommit ut starkare på andra sidan. Generationer före oss har sett ljust på framtiden och varit beredda att hugga i. Inte för att det har varit enkelt, utan för att det har varit det som krävts. Bara så har vi – deras barn och barnbarn i många generationer – kunnat få det bättre och bättre.\nSamma grundläggande vilja och förmåga förenar också de fyra partier som idag bildar en samarbetsregering: Moderaterna, Centerpartiet, Kristdemokraterna och Liberalerna. En vilja att förvalta allt det som vi alla älskar med Sverige. Men också en vilja att en dag lämna ett ännu bättre land efter oss.\nVi tror på alla människors lika värde. På frihet, trygghet och ansvar – och vi förenas i synen på vad som är ett gott samhälle. Där var och en är fri att forma sitt eget liv, men där det också finns en gemensam vilja att hjälpa dem som behöver hjälp. Både i form av god välfärd och i form av ett starkt civilsamhälle som bygger på människors fria vilja att vara del av något större än sig själva.\nVår gemensamma utgångspunkt är tilltron till den enskilda människans inneboende kraft, makt och egna rådighet över sitt liv. Statens begränsning av denna frihet måste vara nödvändig, ändamålsenlig och proportionerlig. Sverige ska präglas av tillit, öppenhet och ansvar.\nVi ser företagsamhet, framtidstro och tillväxt som konkreta förutsättningar för att hela Sverige ska utvecklas och hålla ihop. Och vi tror på pragmatism och samarbete – att politikens uppgift är att lösa problem och få saker gjorda.\nDen förra mandatperioden var en tid av svåra beslut. Vid dess inledning stod Sverige inför ett antal akuta problem, som hämmade samhällsutvecklingen och begränsade enskildas frihet och handlingsutrymme. Tryggheten hade urholkats, Sveriges ekonomi var i en brant utförsbacke och grunden för välfärden behövde stärkas. Oro och pessimism präglade svenskarnas syn på framtiden.\nÅtgärder vidtogs för att återupprätta ordningen och lägga en mer stabil grund för framtiden. Under den förra mandatperioden fanns det också ett blocköverskridande stöd för många av de reformer som genomfördes. Reform för reform visade att det går att lösa problem.\nHårt arbetande svenskar stöttades med mer pengar i plånboken och mer resurser gick till våra kommuner och regioner. Samtidigt trycktes gängen tillbaka, vårdköerna minskade kraftigt och det mest omfattande reformpaketet i skolan på 30 år genomfördes.\nNu när kurvorna äntligen pekar åt rätt håll igen. Då gäller det att vårda reformer, men också att justera där det behövs. Det har skett ett skifte som går bortom grafer och siffror – tron på oss själva och till varandra har börjat komma tillbaka. Det ska regeringen bygga vidare på, så att än fler känner sig trygga i Sverige.\nFör två veckor sedan deltog det svenska flygvapnet med Gripen i en skarp insats för att skydda polskt luftrum.\nVåra vänner och grannar i Ukraina står inför ännu en bister vinter, som bokstavligt talat handlar om liv och död.\nHär hemma i Sverige står vi inte heller utan utmaningar.\nDen här mandatperioden måste vi som är folkvalda försöka hitta nya sätt att mötas för att finna fler långsiktigt hållbara politiska lösningar. För även om vi lever i ett av världens bästa länder, lever vi verkligen inte alltid i den bästa av världar.\nI Sverige står vi inför en vinter som kan ge rekordhöga elpriser. Klimatförändringarna kräver omedelbara och effektiva åtgärder. Demografin förändras, med en snabbt åldrande befolkning och med förändrade behov inom vård, omsorg och utbildning. Dessutom pågår en teknologisk revolution, där digitalisering och artificiell intelligens skapar både nya möjligheter och nya risker för arbete, företagande och vardagsliv. Kraftfulla insatser krävs för att Sverige inte ska tappa mark i en allt hårdare global konkurrens.\nNorden framstår alltmer som Europas kanske mest inspirerande region. I Sverige har vi en stark tradition av samarbete, innovation och problemlösning. Vårt lands kombination av världsledande industriföretag och snabbt växande techbolag visar att Sverige historiskt har klarat av att växa och frodas när förutsättningarna förändrats, och vi har alla möjligheter att göra det igen. Nu handlar det om att ta vara på de krafterna – att skapa förutsättningar för ett nytt kapitel av välstånd, trygghet och gemenskap i hela landet.\nVi vill att också själva politiken ska präglas av samarbetsanda. Den anda som en gång byggde Sverige starkt. Som statsminister kommer jag att göra allt jag kan för att regeringen ska agera konstruktivt och på många sätt söka breda samarbeten med oppositionen. Och därför kommer jag bjuda in till återkommande samtal här i riksdagen med partiledarna för alla politiska partier.\nVi ska inte vara rädda för att i sak debattera när vi tycker olika. Men när det väl kommer till kritan är det mer som förenar oss, än skiljer oss åt. Att jämka samman olika uppfattningar är inte alltid enkelt. Men när kompromisser kan leda till handling för Sveriges bästa, då måste vi alla försöka.\nJag är övertygad om att svenska folket vill se sina politiska ledare samarbeta för landets bästa, inte gräla för grälets skull. Det är min målsättning att riksdagens alla utskott ska bli viktiga forum för information, diskussion, samarbete och förankring. Och självklart kommer vi i regeringen fortsätta att generöst dela med oss av information och analyser om det svåra säkerhetsläget i bland annat Utrikesnämnden.\nEn av regeringens mest prioriterade uppgifter är att få fart på den långsiktiga tillväxten efter flera år av lågkonjunktur. Det finns ett brett samförstånd om att de omfattande satsningarna på inre och yttre säkerhet som har påbörjats, kommer att behöva fortsätta under den här mandatperioden. Och det förutsätter att fler jobbar i en växande ekonomi, som kan bära nya och högre utgifter. Samtidigt måste vi säkerställa fortsatt ordning och reda i de välskötta svenska statsfinanserna.\nDet var ett styrkebesked för svensk demokrati att vi kunde enas över partigränser, både om den nya svenska säkerhetspolitiken och om att kraftigt förstärka det svenska försvaret. Med ett storskaligt krig i vårt närområde och en systemhotande brottslighet som urholkade förtroendet för statens grundläggande förmåga att skydda sina medborgare, så är ingen uppgift större och viktigare än Sveriges och alla svenskars trygghet.\nMen låt oss också vara tydliga med att utan en stark och växande ekonomi kommer Sverige inte ha råd med stora satsningar på statens kärnuppgifter. En växande svensk ekonomi är därför inte ett val, utan närmast en ödesfråga. Det är en långsiktig förutsättning för att vi ska behålla rådighet över vårt eget land och vår egen framtid.\nOch därför, herr talman, måste hjulen i ekonomin börja snurra snabbare.\nRegeringen kommer att prioritera en offensiv tillväxtagenda, med regelförenklingar, skattesänkningar och bättre villkor för svenska företag – både små och stora – i hela landet. Målet är att Sverige ska bli ett land där fler vill och kan anställa, där villkoren för ledande och högkvalitativa forskningsmiljöer stärks, där innovationer kan växa till nya företag och där kompetensförsörjningen fungerar i hela landet. Genom att ta bort hinder för entreprenörskap vill vi göra det möjligt för fler att förverkliga sina drömmar.\nEtt konkret steg är att lägga fast ett tillväxtmål för Sverige, ett tydligt riktmärke att styra mot. Samtidigt behöver vi förbereda oss för framtiden. En utredning kommer att tillsättas om för- och nackdelar med att införa euron som svensk valuta – och klargöra hur Sverige bäst kan hävda sig i en globaliserad ekonomi.\nBidragsreformen genomförs för att stärka drivkrafterna till arbete och åtgärder vidtas för att stärka hushållens ekonomi – särskilt för barnfamiljer, som ofta brottas med små marginaler och ett komplicerat livspussel.\nVillkoren för kvalificerad arbetskraftsinvandring och forskare ska vara goda och utgå från näringslivets behov. Därför utvärderas systemet för arbetskraftsinvandring.\nAtt göra rätt för sig är en grundläggande gemensam värdering för de partier som nu bildar regering. Det handlar om att ta ansvar. Både här och nu och för vad vi lämnar efter oss.\nDärför är det helt centralt att Sverige fortsätter vara ett föredöme i klimatomställningen, för att på så vis kunna stärka både vår konkurrenskraft och vår resiliens.\nEn ny klimathandlingsplan som återspeglar regeringens ambitiösa och effektiva klimatpolitik tas fram. Regeringens politik syftar till att påtagligt minska utsläppen och ska leda till att Sverige lever upp till EU:s bindande klimatåtaganden. Takten i utsläppsminskningarna ska öka och alla fossilfria kraftslag ska ges bättre förutsättningar.\nDärför ska möjligheterna för energieffektivisering och omställning stärkas. Ett elektrifieringsmål för nyförsäljning av fordon införs liksom en breddad elbilspremie. Användning av fossilfria drivmedel ska öka samtidigt som svenska hushåll skyddas från högre drivmedelspriser. Sverige ska med utsläppshandelssystemen som grund verka för ambitiösa mål och regler i EU och internationellt.\nDen planerade utbyggnaden av ny kärnkraft fortsätter, samtidigt som den havsbaserade vindkraften framöver ses som ett viktigt kraftslag för att nå våra energi- och klimatmål. Den småskaliga vattenkraften ska värnas.\nVattenfrågorna prioriteras genom bland annat ett Östersjöpaket, och arbetet med att fasa ut farliga ämnen som PFAS intensifieras. Den cirkulära ekonomin främjas för att minska slöseri och öka resurseffektiviteten. Ett kommunalt veto mot brytning i alunskiffer införs för att skydda lokala intressen.\nSverige är ett land med stora skillnader – mellan stad och land, mellan olika regioner och mellan människor med olika bakgrund. Men det är också ett land där gemenskapen och sammanhållningen är stark. Regeringen vill stärka den gemenskapen genom att möjliggöra ökad egenmakt och frihet för människor på landsbygden. Lösningen stavas jobb, statlig närvaro och ett levande kultur- och föreningsliv.\nEn särskild tillväxtagenda för svenskt skogs- och lantbruk ska skapa fler möjligheter till företagande och entreprenörskap. En utredning tillsätts för att undersöka hur värdet från investeringar och produktion i större utsträckning kan stanna kvar lokalt.\nInfrastrukturinvesteringar ska möjliggöra levande bygder, och en långsiktig plan för svensk livsmedelsproduktion ska öka självförsörjningsgraden, bidra till den gröna omställningen och leda till fler betande djur.\nSverige ska vara ledande inom djurvälfärd, samtidigt som lantbrukets lönsamhet och konkurrenskraft ska stärkas. Familjeskogsbruket, som har en unik plats i vår historia och identitet som nation, ska ges bättre förutsättningar att bidra till att göra Sverige både rikare och grönare. Samtidigt ska framväxten av en stark svensk biodrivmedelsindustri främjas.\nJakten, som bidrar till svensk viltvård och livsmedelsförsörjning, ska få bättre villkor. Antalet vildsvin, vargar och skarvar ska minska.\nSverige ska vara ett land där människor vill bilda familj, se sina barn växa upp och så småningom själva kunna åldras med värdighet.\nEn förutsättning för det är välfungerande välfärd i hela landet. För såväl skolan som sjukvården fortsätter den statliga styrningen att utvecklas och ett arbete inleds för att analysera, diskutera och förankra olika modeller för ett ökat statligt ansvar, inklusive ett statligt huvudmannaskap, på dessa två områden.\nVård och omsorg måste finnas nära människor, oavsett var de bor, och kunna anpassas till lokala behov.\nRegeringen prioriterar därför ökad tillgänglighet, kortare köer och högre kvalitet i vården. Särskilt fokus läggs på ungas psykiska hälsa, där behoven har ökat kraftigt. Psykiatrin reformeras för både barn och vuxna, och vården för kvinnors hälsa stärks. Det är oacceptabelt att flera sjukdomar och åkommor som specifikt drabbar kvinnor, såsom endometrios och klimakteriebesvär, fortsatt är sämre resurssatta och mindre beforskade.\nÄldreomsorgen utvecklas för att möta en växande grupp äldre med komplexa behov. LSS ska värnas och förbättras. Ett statligt huvudmannaskap för den personliga assistansen ska säkerställa att människor med funktionsnedsättningar får det stöd de har rätt till. För de som längtar efter barn men har svårt att bli föräldrar utökas möjligheterna till IVF, även för syskonförsök.\nSkolan är vår viktigaste framtidsinvestering. Skolan ska prioriteras, stärkas och utvecklas i hela landet. Kunskap, trygghet och likvärdighet ska stå i centrum. Regeringen kommer därför under mandatperioden vidta åtgärder för minskade klasstorlekar och barngrupper samt för att behålla och utveckla små skolor.\nLäraryrket ska stärkas. Tryggheten för elever och lärare växlas upp med stärkt elevhälsa genom bland annat en elevhälsogaranti, ökade befogenheter och bättre kontroll. En utredning tillsätts i syfte att återinföra hjälpklasser för alla elever med beteendeproblem. Och det ska bli obligatoriskt för huvudmän att omplacera elever som återkommande utövar våld mot lärare, annan skolpersonal eller andra elever.\nArbetet för att friskolesystemet ska präglas av hög kvalitet fortsätter. Att få ordning och reda i både klassrummen och i skolsystemet kommer att prioriteras.\nEtt samhälle som på allvar vill inkludera, måste också generöst erbjuda de gemensamma referensramar som har format samhället och som håller det samman. Därför ska bildning och kunskap om svensk kultur komma alla till del.\nFör att Sverige ska stå starkare framöver – med ökad samhällsgemenskap, mer jämställdhet och större egenmakt – behövs åtgärder för att möjliggöra att fler blir en del av det svenska samhället.\nDet är en process som till stor del handlar om egen ansträngning, men också om att samhället både ställer rimliga krav och erbjuder ärliga möjligheter. Regeringens integrationspolitik vilar på tre ben: egenförsörjning genom arbete, det svenska språket och våra gemensamma värderingar – som demokrati, jämställdhet och en kompromisslös respekt för allas lika fri- och rättigheter.\nTonårsutvisningarna stoppas och en utredning tillsätts i syfte att personer och familjer med stark anknytning till Sverige, som arbetar och gör rätt för sig, ska ges bättre förutsättningar att stanna i Sverige.\nDet svenska medborgarskapet ska värderas högre och vara målet för en lyckad integrationsresa.\nSFI reformeras i grunden för att ge nyanlända bättre förutsättningar att lära sig svenska och komma in på arbetsmarknaden. På så sätt kan nyanlända komma in i gemenskapen och stå på egna ben. Insatser i utanförskapsområden, som platssamverkan, ska skapa trygghet, trivsel och förbättrade levnadsvillkor, och uppföljningen av integrationen ska stärkas. Regeringen vet att staten varken kan eller ska göra allt – även civilsamhället spelar en avgörande roll i integrationsarbetet.\nSamtidigt bekämpas parallella samhällsstrukturer, hedersförtryck och politisk extremism med full kraft. Sverige är och ska vara ett tolerant land, men vi kommer aldrig att tolerera intolerans. Ett regelverk gällande utländsk finansiering av trossamfund införs för att motverka inflytande som strider mot svenska värderingar.\nRegeringen kommer aldrig acceptera att svenska judar är otrygga i sitt eget land. När barnbarn till förintelsens överlevande överväger att flytta från Sverige på grund av växande hot och hat har något grundläggande gått fel. Att med full kraft bekämpa antisemitismen och främja rätten till judiskt liv är inte en politisk uppgift bland andra. Det är en moralisk skyldighet för ett anständigt land. Den skyldigheten sträcker sig långt bortom vackra ord – den måste demonstreras i kraftfull handling, varje dag.\nEnsam är inte stark. Det gäller även Sverige som land.\nÖstersjön har aldrig varit så utsatt som nu – men heller inte varit bättre skyddad än just nu. Säkerheten kring Sveriges närområde kommer vara fortsatt prioriterad.\nDärför är det viktigt att Sverige nu är en del av Nato – en historisk förändring som stärker vår säkerhet, men som också ställer nya krav. Sverige kommer alltid vara en aktiv och pålitlig medlem i alliansen, med särskilt fokus på norra Europa och det allt närmare samarbetet med de nordiska och baltiska grannländerna.\nÄven inom EU ska Sverige spela en aktiv roll för att stärka både den inre och yttre säkerheten.\nPå slagfältet utkämpar Ukraina ihärdigt och modigt ett försvarskrig både för sin egen och för vår frihet. Stödet till Ukraina fortsätter så länge det behövs och försvarets utbyggnad fullföljs enligt plan.\nDen civila beredskapen stärks för att Sverige ska kunna hantera kriser och hot, oavsett om de kommer utifrån eller inifrån. Ett fortsatt brett samarbete med alla riksdagens partier kring förstärkningen av den svenska försvarsförmågan är högt prioriterat av regeringen.\nSverige ska vara en stark röst för demokrati, mänskliga rättigheter, jämställdhet och frihandel i världen, och upprätthålla en Europaledande biståndsnivå. Arbetet för att uppnå en frigivning av Dawit Isaak och Gui Minhai fortsätter oförminskat.\nTrygghet är en förutsättning för frihet. Den gångna mandatperioden visade att det är möjligt för polisen att ta tillbaka kontrollen från gäng och kriminella som terroriserat både individer och hela lokalsamhällen. Men den positiva utvecklingen får inte tas för given.\nRegeringen intensifierar därför arbetet mot den grova organiserade brottsligheten. Krafttag vidtas mot den kriminella ekonomin, och brottsoffrens rättigheter och upprättelse står i centrum.\nDen stora straffreformen fullföljs enligt plan. Ett stort fokus läggs också på att förhindra brott och på brottsförebyggande åtgärder för att långsiktigt bryta kriminaliteten och skapa framtidstro. Det gäller inte minst rekryteringen av unga personer.\nKriminalpolitiken utvärderas för att analysera vilka åtgärder som bäst kombinerar effektivitet med bibehållen rättssäkerhet för att förhindra, förebygga och bekämpa brott. De verktyg som används måste vara väl avvägda för att värna både trygghet, integritet och rättssäkerhet. Utvärderingen av den tillfälligt sänkta straffmyndighetsåldern och systemet med säkerhetszoner ska prioriteras.\nPolisens lokala närvaro stärks för att skapa trygghet i hela landet. Samtidigt stärks arbetet mot den vardagsbrottslighet som historiskt har åsidosatts i ansträngningarna att knäcka den grova kriminaliteten. Brott som särskilt drabbar kvinnor och barn ska bekämpas med samma kraft som kännetecknat de senaste årens insatser mot de kriminella gängen, och som har gjort dessa insatser framgångsrika.\nEn stark men begränsad stat är den yttersta garanten för vårt öppna och fria samhälle. Men vi vet också att samhället är större än staten. Politiken är ett medel för att förbättra tillvaron för den enskilde medborgaren, inte tvärtom.\nRegeringen vill modernisera och effektivisera den offentliga förvaltningen, så att beslutsprocesser blir snabbare och enklare.\nÖverbyråkratisering och hämmande regelverk motverkas genom en offensiv förenklingsagenda. EU-regelverk ska implementeras på ett sätt som gagnar Sverige. Äganderätten för skogsägare stärks, strandskyddsreformen genomförs och byggandet förenklas.\nFör att storstäderna ska frodas och utvecklas som dynamiska tillväxtcentrum tillsätts en utredning för att identifiera särskilda tillväxt- och frihetshinder. Dessutom förenklas regler för uteserveringar, evenemang och foodtrucks för att främja liv och rörelse i städerna.\nSystembolaget värnas och får utökade öppettider, utvecklad distanshandel och kylda drycker. Gårdsförsäljningsreformen ska utvecklas.\nCivilsamhället och folkbildningen stärks för att bland annat öka sammanhållningen och minska ensamhet. Stödet till idrott och friluftsliv, särskilt för unga, prioriteras för att främja hälsa, gemenskap och en aktiv livsstil. Samtidigt vidtas åtgärder mot ungas skadliga användande av sociala medier.\nJämställdheten ska främjas, bland annat genom åtgärder som stärker kvinnors ekonomiska frihet och möjligheter att lämna våldsamma relationer. Hbtqi-personers rättigheter ska stärkas.\nVåra fyra partier förenas i synen på att den liberala demokratin måste värnas. Det innebär att stärka funktionen hos – och upprätthålla respektavståndet till – institutioner som kulturlivet, public service, biblioteken, den oberoende forskningen och myndigheter med granskningsuppdrag.\nDet sägs ibland att hoppfullhet inte är en känsla, utan en plikt.\nJag håller med om det. Inte hoppfullhet som en naiv tro att problem löser sig själva, eller som ersättning för hårt arbete. Utan för att framtiden är oskriven. Och för att vi alla har både makten och ansvaret att forma den.\nDet gäller inte minst alla oss i den här salen i Sveriges riksdag, som alla har fått medborgarnas förtroende att företräda dem i en riktigt svår tid.\nVad vi gör idag spelar roll, liksom vad vi underlåter att göra – när vi inte vill, kan eller vågar använda vår fulla kraft. Att inte fatta beslut är också ett ställningstagande.\nDen här mandatperioden kommer inte bli som den förra. I fyra år har huvudfokus varit att lösa riktigt akuta problem. Nu är vi i ett nytt läge, och det finns bättre förutsättningar att bygga långsiktig framtidstro.\nSverige står inför en tid av utmaningar och möjligheter. Men med en värderingsburen pragmatism, med en stark vilja till samarbete och med en tydlig politisk riktning kan vi bygga ett land där frihet, trygghet och gemenskap går hand i hand – ett Sverige som står starkare, tillsammans.\nDär fler har skäl att se ljust på framtiden. För egen del, och för alla dem som kommer efter oss.\nSidan är uppmärkt med följande kategorier:\nPublicerad 04 december 2026 från Lina Nordquist , Socialdepartementet\nPublicerad 04 december 2026 från Tobias Karlström , Försvarsdepartementet\nPublicerad 04 december 2026 från Pål Jonson , Försvarsdepartementet\nPublicerad 04 december 2026 · Artikel från Regeringskansliet\nPublicerad 04 december 2026 från Benjamin Dousa , Justitiedepartementet",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "statsminister"
-      ],
-      "first_seen": "2026-12-05T06:02:11.632443+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9356467",
-      "title": "Centerns prägel på regeringsförklaringen",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-04",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "I regeringsförklaringen från statsminister Ulf Kristersson (M) vad det fokus på flera politikområden för att blidka fyra partier. Det gäller inte minst Centerpartiet som nu ta plats i regeringen med profilfrågor som landsbygd, företagande och arbetsmarknad. Det blir också Centerpartiet som tar hand om posterna som näringsminister, arbetsmarknadsminister och miljö- och klimatminister.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356467'",
-      "matched_terms": [
-        "statsminister",
-        "Centerpartiet"
-      ],
-      "first_seen": "2026-12-05T06:02:11.632443+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9356187",
-      "title": "SD: Tidö-partierna har gjort upp om budgeten",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-04",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "De tidigare Tidö-partierna M, KD, L och SD överens om att stödja övergångsbudgeten med ett antal tillägg meddelar Sverigedemokraternas Henrik Vinge. ”Det viktigaste tillägget för oss där har ju varit elstödet för att kunna hålla nere priserna på el för hushållen”, säger han. Finansminister Elisabeth Svantesson skriver i en kommentar till Ekot att moderaterna fört budgetsamtal med alla partier i riksdagen, att alla partier har fått samma möjlighet att påverka och att samtalen fortsätter. Den övergångsbudget som övergångsregeringen la på riksdagens bord är fortfarande ett alternativ, skriver hon.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356187'",
-      "matched_terms": [
-        "övergångsregering",
-        "Moderaterna",
-        "Sverigedemokraterna"
-      ],
-      "first_seen": "2026-12-05T06:02:11.632443+00:00"
-    },
-    {
-      "url": "https://www.dn.se/sverige/ministrarnas-skelett-i-garderoben-gras-boter-och-fejklegg",
-      "title": "Ministrarnas skelett i garderoben: Gräs, böter och fejkleg",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-04",
-      "author": "Molly Karlsson Inde, Evelyn Jones",
-      "commentator": "",
-      "summary": "– Jag har inget spännande att bjuda på där, säger statsminister Ulf Kristersson. Men hans nytillträdda ministrar har mer att säga om sina gamla synder. Så här svarar de på frågan: ”Vad har du för skelett i garderoben?”",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-05 07:01\nArtikelns ursprungsadress: https://www.dn.se/sverige/ministrarnas-skelett-i-garderoben-gras-boter-och-fejklegg/\n– Jag har inget spännande att bjuda på där, säger statsminister Ulf Kristersson.\nMen hans nytillträdda ministrar har mer att säga om sina gamla synder.\nSå här svarar de på frågan: ”Vad har du för skelett i garderoben?”\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nPå fredagen presenterade statsminister Ulf Kristersson (M) sin nya regering. 25 ministrar – varav Moderaterna får 11, Kristdemokraterna och Centerpartiet får fem var – och Liberalerna får nöja sig med fyra.\nMen förutom frågor om vilken politik de vill föra inom sina ministerportföljer fick flera av dem också svara på den klassiska frågan till nya ministrar:\n– Ja, det är klart jag har. Jag är ju dansk. Jag har rökt på, kört för fort, och det är några fakturor jag missat också, säger Niels Paarup-Petersen (C), som är tillträdande kultur- och demokratiminister.\nElisabeth Thand Ringqvist (C), näringsminister, hänvisar till ett klipp på C-ledaren som spreds efter att Aftonbladets My Rohwedder hittat det i arkiven.\n– Jag var berusad när jag var 20, säger hon.\nSimona Mohamsson (L) fick frågan när hon tillträdde som minister sommaren 2025. Sedan dess har hon inte hunnit med några skelett, säger hon.\n– Inte sedan jag blev minister kan jag säga. Jag har bara jobbat häcken av mig, säger utbildningsministern som tillstår att hon rökt på när hon var yngre.\n– Jag har rökt på när jag var yngre, säger utbildningsminister Simona Mohamsson (L).\n– Nej, det ska man inte göra. Det är olagligt i Sverige, så don't do it.\nLina Nordquist var tidigare Liberalernas gruppledare. Nu tar hon över som socialminister i den nya regeringen. Även hon säger till TV4 Nyheterna att hon testat cannabis ett par gånger ”som vuxen tonåring”.\nNike Örbrink (KD), barn- och idrottsminister, säger till Aftonbladet att hon använt ett fejk-leg när hon var 17 år.\nEmma Ytterell har varit centerpartistisk EU-parlamentariker – men tar nu plats som regeringens miljö- och klimatminister.\n– Jag har jobbat på ett kolkraftverk. Det får vara mitt klimatskelett i garderoben, säger hon till TV4 Nyheterna.\nHanna Wagenius (C) berättar för Aftonbladet att hon åkt fast för fortkörning vid två tillfällen och blivit av med körkortet en av gångerna.\n– Jag har de två fortkörningarna och har blivit tagen av kamera en gång och av polispatrull en gång och blev då av med mitt körkort, säger hon.\nFortkörningsböter har även den nya arbetsmarknadsministern Magnus Demervalls (C) i bagaget.\n– Jag har några fortkörningsböter och parkeringsböter som jag har betalat direkt, säger han till Aftonbladet.\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nTomas Ramberg: Ingen fredspipa om energin\nKällor: C drog sig ur budgetförhandlingarna i sista stund\nStatsvetare om nya regeringen: ”Kommer lida nederlag”",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "statsminister"
-      ],
-      "first_seen": "2026-12-05T06:02:11.632443+00:00"
-    },
-    {
-      "url": "https://www.dn.se/sverige/de-blir-c-nykomlingarna-i-regeringen-hall-gransen",
-      "title": "De blir C-nykomlingarna i regeringen: ”Håll gränsen”",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-04",
-      "author": "Molly Karlsson Inde, Evelyn Jones, Hans Rosén",
-      "commentator": "",
-      "summary": "Ett splittrat Centerpartiet får fem ministerposter i den nya regeringen. Flera tunga namn från valrörelsen hamnar utanför – bara två av C-ministrarna kommer från riksdagsgruppen. En av dem vill hellre söka stöd till vänster än hos SD. – Vi ska se till att vi för en politik som ligger i den här regeringsförklaringen och inte i deras politik, säger nya landsbygdsministern Hanna Wagenius.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-05 07:02\nArtikelns ursprungsadress: https://www.dn.se/sverige/de-blir-c-nykomlingarna-i-regeringen-hall-gransen/\nEtt splittrat Centerpartiet får fem ministerposter i den nya regeringen. Flera tunga namn från valrörelsen hamnar utanför – bara två av C-ministrarna kommer från riksdagsgruppen. En av dem vill hellre söka stöd till vänster än hos SD.\n– Vi ska se till att vi för en politik som ligger i den här regeringsförklaringen och inte i deras politik, säger nya landsbygdsministern Hanna Wagenius.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nFör mindre än en vecka sedan höll Centerpartiet ett infekterat förtroenderådsmöte där de med knapp majoritet röstade för att ta plats i en fyrpartiregering med Ulf Kristersson som statsminister. Nu tar fem centerpartister plats i regeringen – tillsammans med moderater, kristdemokrater och liberaler.\nBara två av Centerpartiets fem nya ministrar kommer från partiets riksdagsgrupp. Flera av valrörelsens mest framträdande namn, däribland Birgitta Ohlsson och Martin Ådahl, gick emot partiledningens linje i statsministeromröstningen. Nu står de utanför regeringen.\nCenterledaren Elisabeth Thand Ringqvist säger att hon tagit in personer i C-laget som har erfarenhet från olika delar av partiet: både från kommunpolitiken och riksdagsgruppen.\n– Geografisk spridning är viktig för oss – nu har vi lite mycket övervikt uppe i Jämtland men det får vara okej, säger hon till DN.\nEmma Ytterell (C) lämnar sin plats i EU-parlamentet för att bli Kristerssons nya klimat- och miljöminister. Hon var en av de centerpartister som tidigt öppnade för att partiet skulle förhandla högerut, eftersom Vänsterpartiets krav på ministerposter låg fast och blockerade en rödgrön regering.\nHon säger att det är ”extra viktigt” för partiet att, i den rådande splittringen, leverera resultat som minskar utsläppen.\nYtterell har tidigare varit kritisk till Tidöregeringens klimatpolitik, men säger att förutsättningarna nu är nya eftersom det inte längre finns något Tidöavtal att förhålla sig till.\n– Till skillnad från tidigare regering kommer jag att behöva söka majoriteter i Sveriges riksdag och samarbeta med alla partier som vill ta ansvar för klimatet för att det ska bli en effektiv och ambitiös klimatpolitik.\nHanna Wagenius, ordförande i kommunfullmäktige i Östersund, kandiderade i årets riksdagsval i Jämtlands län. Hon blev inte invald, men får nu ändå en plats i regeringen som landsbygdsminister.\nWagenius är mån om att hålla gränsen mot Sverigedemokraterna, något hon också tror är viktigt för att läka ett, som hon beskriver det, ”sårigt parti”.\n– Vi ska se till att vi för en politik som ligger i den här regeringsförklaringen och inte i deras politik.\nMen du kan väl inte utesluta att ni behöver göra upp med Sverigedemokraterna, till exempel i dina frågor?\n– Jag har väldigt svårt att se att vi kommer att behöva göra upp på det sättet.\nI stället vill hon söka samarbeten åt vänster.\n– Exempelvis Vänsterpartiet har ju en politik som ligger nära Centerpartiets när det kommer till en av de frågorna som den här regeringen har sagt att vi ska utreda. Nämligen frågan om hur vi ska kunna återföra värden från vatten, vindkraft, skog, turism och sådana saker där de skapas.\nMagnus Demervall har en lång bakgrund inom Centerpartiet, bland annat som kommunalråd, stabschef åt Annie Lööf och policychef. År 2023 lämnade han politiken för en chefstjänst på energibolaget Ørsted.\nSenast var han vd för intresseorganisationen Företagarna, en post han nu lämnar för att tillträda som arbetsmarknadsminister.\nHan har tidigare varit starkt kritisk till de förslag som Centerpartiet gått med på för att få Vänsterpartiet att släppa sitt ministerkrav. På frågan om hur mycket Företagarna har lobbat för att Centerpartiet skulle svänga och säga ja till Kristerssons regeringsalternativ svarar Demervall: ”Inte alls”.\n– Men det har varit viktigt för mig att påtala, i min roll som vd på Företagarna, vad Sveriges företagare behöver för att kunna skapa fler jobb.\nSamtidigt har han riktat kritik även mot Tidöregeringens företagarpolitik, bland annat i DN Debatt.\n– Det som jag riktade kritik mot var att man inte sänkte kostnaderna för företagen och att man inte lyckades få bukt med regelkrånglet. De två sakerna ser vi nu när inriktningsöverenskommelsen för en grönblå regering finns med. Det gör mig väldigt glad.\nHan vill inte kommentera splittringen inom Centerpartiet, eftersom han säger att han ännu inte hunnit sätta sig in i den.\n– Men jag kan konstatera att avtalet är tydligt, att det här är en samarbetsregering som är beroende av hela riksdagen och ska förankra saker i hela riksdagen.\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nSå ser rödgröna budet ut till V: ”Mot vår uttryckliga vilja”\nDN Debatt. ”Den borgerliga regeringen har svikit svenska företagare”\nNya klimatministern: Måste samarbeta med alla partier",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "ministerpost",
-        "Centerpartiet"
-      ],
-      "first_seen": "2026-12-05T06:02:11.632443+00:00"
-    },
-    {
-      "url": "https://www.dn.se/sverige/tidopartierna-overens-om-budget",
-      "title": "Källor: C drog sig ur budgetförhandlingarna i sista stund",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-04",
-      "author": "Annie Reuterskiöld",
-      "commentator": "",
-      "summary": "Enligt DN:s källor drog C tillbaka förhandlingsmandatet man gett till Moderaterna i sista stund – C-ledamöterna är förberedda på extramöte om budgeten i helgen. Samtidigt menar Elisabeth Svantesson (M) att övergångsbudgeten fortfarande är ett alternativ, och att förhandlingarna inte är klara. ”Nu fortsätter samtalen och jag hoppas fler partier vill vara med och ta ansvar för Sverige”, skriver finansministern till DN.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-05 07:02\nArtikelns ursprungsadress: https://www.dn.se/sverige/tidopartierna-overens-om-budget/\nEnligt DN:s källor drog C tillbaka förhandlingsmandatet man gett till Moderaterna i sista stund – C-ledamöterna är förberedda på extramöte om budgeten i helgen.\nSamtidigt menar Elisabeth Svantesson (M) att övergångsbudgeten fortfarande är ett alternativ, och att förhandlingarna inte är klara.\n”Nu fortsätter samtalen och jag hoppas fler partier vill vara med och ta ansvar för Sverige”, skriver finansministern till DN.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.",
-      "paywall": false,
-      "fetch_error": "",
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356800'",
       "matched_terms": [
         "budgetförhandling",
-        "Moderaterna"
+        "Centerpartiet",
+        "Miljöpartiet",
+        "Socialdemokraterna"
       ],
-      "first_seen": "2026-12-05T06:02:11.632443+00:00"
+      "first_seen": "2026-12-05T14:02:09.389533+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9356785",
+      "title": "Thand Ringqvist (C) tappar i förtroende i Novus-mätning",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-05",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Förtroendet går ner för Centerpartiets ledare och numera vice statsminister Elisabeth Thand Ringqvist, enligt en ny mätning från Novus som TV4 Nyheterna och GP beställt. Hon tappar åtta procentenheter på en månad, och ligger nu på tio procents förtroende. ”Jag tror det har helt och hållet att göra med processen som har varit under de senaste veckorna, där det har varit svårt tror jag för många att förstå vad som egentligen händer”, säger partiledaren till TV4.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356785'",
+      "matched_terms": [
+        "statsminister",
+        "partiledar",
+        "Centerpartiet"
+      ],
+      "first_seen": "2026-12-05T14:02:09.389533+00:00"
+    },
+    {
+      "url": "https://www.dn.se/ledare/det-marks-att-kristersson-inte-trodde-att-han-skulle-bli-statsminister-igen",
+      "title": "Ledare: Det märks att Kristersson inte trodde att han skulle bli statsminister igen",
+      "source": "DN Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-05",
+      "author": "DN:s ledarredaktion",
+      "commentator": "",
+      "summary": "Den nya regeringen lider en uppenbar brist på sakpolitiska idéer. Det är bara halva problemet.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-05 15:00\nArtikelns ursprungsadress: https://www.dn.se/ledare/det-marks-att-kristersson-inte-trodde-att-han-skulle-bli-statsminister-igen/\nDen nya regeringen lider en uppenbar brist på sakpolitiska idéer. Det är bara halva problemet.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.",
+      "paywall": true,
+      "fetch_error": "",
+      "matched_terms": [
+        "statsminister"
+      ],
+      "first_seen": "2026-12-05T14:02:09.389533+00:00"
     }
   ]
 }
