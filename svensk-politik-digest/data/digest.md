@@ -1,94 +1,71 @@
-# Svensk politik och regeringsförhandlingarna — 2026-12-04
+# Svensk politik och regeringsförhandlingarna — 2026-12-05
 
-17 nya poster sedan förra utskicket (35 redan utskickade, 124 utanför ämnet).
+12 nya poster sedan förra utskicket (37 redan utskickade, 122 utanför ämnet).
 
 ## Analys och kommentar
 
-### [Kristersson: Folket vill se samarbete i politiken](https://www.svd.se/a/r8gbX8/kristersson-folket-vill-se-samarbete-i-politiken)
-SvD Ledare · 2026-12-04 · Peter Wallberg/TT, Maria Davidsson/TT, Anja Haglund/TT
+### [”Måste släppa röda linjerna omedelbart”](https://www.svd.se/a/g3W3oA/socialdemokraterna-overges-i-vasternorrland)
+SvD Ledare · 2026-12-05 · Markus Lundqvist, Judit Nilsson
 
-Statsminister Ulf Kristersson pekar på utmaningar för sin nya regering.
-
-### [Här är ministrarna i den nya regeringen](https://www.svd.se/a/KLylEy/alla-ministrar-i-den-nya-regeringen-ebba-busch-blir-utrikesminister)
-SvD Ledare · 2026-12-04 · Alexandra Karlsson _(betalvägg — endast ingress)_
-
-Under fredagen presenterade statsminister Ulf Kristersson (M) Sveriges nya regering.
+Magdalena Andersson och Socialdemokraterna gick miste om regeringsmakten.
 
 ## Rapportering
 
-### [Orden som gör Åkesson orolig: ”Förödande”](https://www.svt.se/nyheter/inrikes/orden-som-gor-akesson-orolig-forodande)
-SVT Nyheter · 2026-12-04 · Erik Nilsson, Daniel Ingmo
+### [Nya vågmästarna: Så mycket makt får SD nu](https://www.svt.se/nyheter/inrikes/nya-vagmastarna-sa-mycket-makt-far-sd-nu) **[kommentator]**
+SVT Nyheter · 2026-12-05 · Malvina Britts
 
-SD har släppt fram den nya regeringen – men Jimmie Åkesson anklagar statsministern för att vara vag. – Det är väldigt fluffigt och väldigt mycket ord, säger han. SD-ledaren pekar också ut en sak som gör honom orolig.
+Sverigedemokraterna får inga ministerposter, men de kan ändå få ett avgörande inflytande. Som vågmästare kan partiet pressa både regeringen och oppositionen. – SD kommer kunna skaffa sig ett rejält inflytande, om de spelar sina kort rätt, säger SVT:s inrikespolitiska kommentator, Mats Knutson.
 
-### [Nya regeringen presenterad – här är alla nya ministrar](https://www.svt.se/nyheter/inrikes/nya-regeringen-presenterad-har-ar-alla-nya-ministrar)
-SVT Nyheter · 2026-12-04 · Oscar Schau
+### [Amanda Lind (MP): Historiskt svek från Centern](https://www.sverigesradio.se/artikel/9356673)
+Ekot, Sveriges Radio · 2026-12-05 · Ekot _(brödtext ej hämtad — endast ingress)_
 
-Statsminister Ulf Kristersson (M) har avgett sin regeringsförklaring och presenterat alla ministrar i den nya borgerliga fyrpartiregeringen.
+Miljöpartiets språkrör Amanda Lind ger i Ekots lördagsintervju sin bild av de rödgrönas regeringsförhandlingar. ”Det dröjde flera veckor innan vi ens kunde komma till bordet. Det var inte en förtroendeskapande tid”, säger hon. Amanda Lind är kritisk mot Vänsterpartiet för att ha avfärdat det så kallade startpaketet utan motbud. Men störst ansvar för sammanbrottet lägger hon på Centerpartiet: ”De som fattade det här beslutet, det här historiska sveket, var centerpartiet”, säger Amanda Lind.
 
-### [Ebba Busch (KD) blir ny utrikesminister](https://www.svt.se/nyheter/inrikes/ebba-busch-kd-blir-ny-utrikesminister)
-SVT Nyheter · 2026-12-04 · Astor Fogström, Daniel Ingmo
+### [M, L, KD och SD överens om övergångsbudgeten](https://www.svt.se/nyheter/inrikes/m-l-kd-och-sd-overens-om-overgangsbudgeten)
+SVT Nyheter · 2026-12-04 · Oscar Schau, Julia Lindvall
 
-Ebba Busch blir Sveriges nya utrikesminister. Det meddelar statsminister Ulf Kristersson (M). – Jag är tacksam, hedrad och redo att axla rollen, säger hon på presskonferensen.
+Moderaterna, Liberalerna, Kristdemokraterna och Sverigedemokraterna har enats om en budget. Detta efter samtal om övergångsbudgeten som gjort SD tillräckligt nöjda. – Det är en ganska bra produkt ändå, säger Henrik Vinge, partiets ekonomiskpolitiska talesperson.
 
-### [Gamla Tidöpartierna överens: Röstar på övergångsbudgeten](https://www.sverigesradio.se/artikel/9356225) **[kommentator]**
+### [Centerns prägel på regeringsförklaringen](https://www.sverigesradio.se/artikel/9356467)
 Ekot, Sveriges Radio · 2026-12-04 · Ekot _(brödtext ej hämtad — endast ingress)_
 
-Moderaterna, Kristdemokraterna, Liberalerna och Sverigedemokraterna är överens och kommer rösta på övergångsbudgeten, bekräftar Henrik Vinge (SD) för Ekot. ”Det är egentligen ingen som vill ha den, men det är väldigt ont om tid och Sverigedemokraterna kräver att få påverka”, säger Fredrik Furtenbach, inrikespolitisk kommentator. Den kommer innehålla några tillägg, exempelvis om elstöd. Det är ännu oklart om vilken roll Centerpartiet har haft i uppgörelsen.
+I regeringsförklaringen från statsminister Ulf Kristersson (M) vad det fokus på flera politikområden för att blidka fyra partier. Det gäller inte minst Centerpartiet som nu ta plats i regeringen med profilfrågor som landsbygd, företagande och arbetsmarknad. Det blir också Centerpartiet som tar hand om posterna som näringsminister, arbetsmarknadsminister och miljö- och klimatminister.
 
-### [Oppositionen kritisk till regeringsförklaringen](https://www.sverigesradio.se/artikel/9356226)
+### [SD: Tidö-partierna har gjort upp om budgeten](https://www.sverigesradio.se/artikel/9356187)
 Ekot, Sveriges Radio · 2026-12-04 · Ekot _(brödtext ej hämtad — endast ingress)_
 
-Oppositionspartierna är kritiska till regeringsförklaringen som statsministern och moderatledaren Ulf Kristersson presenterade på fredagen. ”Det här är en ganska fluffig önskelista där ju Ulf Kristersson inte har en aning om hur han ska få igenom det i riksdagen”, säger Socialdemokraternas partiledare Magdalena Andersson. Miljöpartiets språkrör Amanda Lind saknar konkret klimatpolitik.
+De tidigare Tidö-partierna M, KD, L och SD överens om att stödja övergångsbudgeten med ett antal tillägg meddelar Sverigedemokraternas Henrik Vinge. ”Det viktigaste tillägget för oss där har ju varit elstödet för att kunna hålla nere priserna på el för hushållen”, säger han. Finansminister Elisabeth Svantesson skriver i en kommentar till Ekot att moderaterna fört budgetsamtal med alla partier i riksdagen, att alla partier har fått samma möjlighet att påverka och att samtalen fortsätter. Den övergångsbudget som övergångsregeringen la på riksdagens bord är fortfarande ett alternativ, skriver hon.
 
-### [Dadgostar om Busch som utrikesminister: ”Djupt anmärkningsvärt”](https://www.sverigesradio.se/artikel/9356213)
-Ekot, Sveriges Radio · 2026-12-04 · Ekot _(brödtext ej hämtad — endast ingress)_
+### [Ministrarnas skelett i garderoben: Gräs, böter och fejkleg](https://www.dn.se/sverige/ministrarnas-skelett-i-garderoben-gras-boter-och-fejklegg)
+DN Nyheter · 2026-12-04 · Molly Karlsson Inde, Evelyn Jones
 
-Ebba Busch (KD) blir Sveriges nya utrikesminister. Det möts av hård kritik från Vänsterpartiets partiledare Nooshi Dadgostar, som kallar det för "djupt anmärkningsvärt". ”En person som har sagt att Israel gör hela världen en tjänst, och har poserat i IDF-tröjor, samtidigt som det har begåtts ett folkmord på palestiner, ska representera Sverige internationellt”, säger Dadgostar. Busch menade att citatet om Israel klippts ur sitt sammanhang, och att hon idag aldrig skulle bära ett annat lands försvarsmakts märke. Bilden i fråga togs 2009.
+– Jag har inget spännande att bjuda på där, säger statsminister Ulf Kristersson. Men hans nytillträdda ministrar har mer att säga om sina gamla synder. Så här svarar de på frågan: ”Vad har du för skelett i garderoben?”
 
-### [Kristersson (M) avlade regeringsförklaringen](https://www.sverigesradio.se/artikel/9356037)
-Ekot, Sveriges Radio · 2026-12-04 · Ekot _(brödtext ej hämtad — endast ingress)_
+### [De blir C-nykomlingarna i regeringen: ”Håll gränsen”](https://www.dn.se/sverige/de-blir-c-nykomlingarna-i-regeringen-hall-gransen)
+DN Nyheter · 2026-12-04 · Molly Karlsson Inde, Evelyn Jones, Hans Rosén
 
-Statsministern och moderatledaren Ulf Kristersson avlade på fredagen regeringsförklaringen. Bland annat får ekonomin stort utrymme i regeringsförklaringen. Euron ska utredas och satsningar på både hushåll och företag ska göras. Den planerade utbyggnaden av ny kärnkraft fortsätter, samtidigt som den havsbaserade vindkraften får en uttalad viktig ställning.
+Ett splittrat Centerpartiet får fem ministerposter i den nya regeringen. Flera tunga namn från valrörelsen hamnar utanför – bara två av C-ministrarna kommer från riksdagsgruppen. En av dem vill hellre söka stöd till vänster än hos SD. – Vi ska se till att vi för en politik som ligger i den här regeringsförklaringen och inte i deras politik, säger nya landsbygdsministern Hanna Wagenius.
 
-### [Helena Gissén: Ebba Busch är en slugger](https://www.sverigesradio.se/artikel/9356031)
-Ekot, Sveriges Radio · 2026-12-04 · Ekot _(brödtext ej hämtad — endast ingress)_
+### [Källor: C drog sig ur budgetförhandlingarna i sista stund](https://www.dn.se/sverige/tidopartierna-overens-om-budget)
+DN Nyheter · 2026-12-04 · Annie Reuterskiöld
 
-Kristdemokraternas partiledare Ebba Busch blir ny utrikesminister i den nya regeringen, vilket var väntat menar Ekots inrikespolitiska kommentator Helena Gissén. ”Det som i förhandsspekulationerna har talat emot henne är att KD har en väldigt stark profil när det gäller Israel och Palestinafrågan”, säger Gissén. Busch tar över rollen som utrikesminister från moderaten Maria Malmer Stenergard, som sagt att hon kommer att lämna politiken.
+Enligt DN:s källor drog C tillbaka förhandlingsmandatet man gett till Moderaterna i sista stund – C-ledamöterna är förberedda på extramöte om budgeten i helgen. Samtidigt menar Elisabeth Svantesson (M) att övergångsbudgeten fortfarande är ett alternativ, och att förhandlingarna inte är klara. ”Nu fortsätter samtalen och jag hoppas fler partier vill vara med och ta ansvar för Sverige”, skriver finansministern till DN.
 
-### [Gissén: Fokusskifte i regeringsförklaringen](https://www.sverigesradio.se/artikel/9356033)
-Ekot, Sveriges Radio · 2026-12-04 · Ekot _(brödtext ej hämtad — endast ingress)_
+## Officiella besked
 
-Statsminister Ulf Kristersson (M) har nu läst upp sin regeringsförklaring och de nya ministrar i regeringen har presenterats. Regeringsförklaringen som presenterats i dag har ett annat fokus än det som var under Tidöregeringen, säger Ekots inrikespolitiska kommentator Helena Gissén. ”Det som är uppenbart är ju att det har kommit ett nytt parti i den här regeringen då, Centerpartiet nämligen”, säger hon.
+### [Bekräfta din prenumeration med anledning av regeringsskiftet](https://www.regeringen.se/pressmeddelanden/2026/12/bekrafta-din-prenumeration-med-anledning-av-regeringsskiftet)
+Regeringen.se · 2026-12-04 · Regeringskansliet
 
-### [Statsvetare om nya regeringen: ”Kommer lida nederlag”](https://www.dn.se/sverige/statsvetare-om-nya-regeringen-kommer-lida-nederlag)
-DN Nyheter · 2026-12-04 · Ossi Carp
+För att behålla din prenumeration behöver du uppdatera och bekräfta den.
 
-För första gången har Sverige en regering där ett av partierna är splittrat i frågan om att ens sitta med. De interna spänningarna är inte den enda svagheten som skulle kunna leda till regeringskris. – För det första är de rödgröna partierna mandatmässigt större, vilket gör det parlamentariska beroendeförhållandet till SD väldigt tydligt, säger Tommy Möller.
+### [Sveriges nya regering](https://www.regeringen.se/pressmeddelanden/2026/12/sveriges-nya-regering)
+Regeringen.se · 2026-12-04 · Regeringskansliet
 
-### [Här är alla ministrar i Kristerssons nya regering](https://www.dn.se/sverige/har-ar-alla-ministrar-i-kristerssons-nya-regering)
-DN Nyheter · 2026-12-04 · Pia Gripenberg
+I dag presenterade tillträdande statsminister Ulf Kristersson regeringsförklaringen i riksdagen och anmälde i samband med det de statsråd som ingår i den kommande regeringen. Regeringsskiftet äger rum vid en konselj på slottet under ledning av H.M. Konungen. Konseljen inleds klockan 11.30. Sveriges nya regering består av statsministern och 24 ytterligare statsråd.
 
-KD-ledaren Ebba Busch blir utrikesminister efter Maria Malmer Stenergard (M), som lämnar politiken. C-ledaren Elisabeth Thand Ringqvist blir ny näringsminister och vice statsminister. Flera statsråd får fortsätta på sina poster. Men nya ansikten dyker också upp.
+### [Regeringsförklaringen den 4 december 2026](https://www.regeringen.se/tal/2026/12/regeringsforklaringen-den-4-december-2026)
+Regeringen.se · 2026-12-04 · Regeringskansliet
 
-### [Kritik mot Kristerssons regeringsförklaring: ”Tom på satsningar”](https://www.dn.se/sverige/kritik-mot-kristerssons-regeringsforklaring-tom-pa-satsningar)
-DN Nyheter · 2026-12-04 · Molly Hjort, William Svensson
+Statsminister Ulf Kristersson, riksdagen, den 4 december 2026
 
-Statsminister Ulf Kristersson (M) har lagt fram sin regeringsförklaring. Nu möts den av kritik från oppositionen. – Det är anmärkningsvärt att den var så tom på satsningar på de allra mest utsatta grupperna i vårt land, säger Amanda Lind, språkrör för Miljöpartiet.
-
-### [Kristersson: ”Kommer förhandla med alla som vill”](https://www.dn.se/sverige/kristersson-kommer-forhandla-med-alla-som-vill)
-DN Nyheter · 2026-12-04 · Evelyn Jones _(brödtext ej hämtad — endast ingress)_
-
-Klimat, tillväxt och välfärd ska stå i fokus för Ulf Kristerssons nya regering. Men frågan är hur konstellationen ska få igenom sin politik i minoritet. – Vi kommer att förhandla med alla partier som vill förhandla och diskutera, även ekonomisk politik, säger statsministern.
-
-### [De nya C-ministrarnas hårda ord om SD och Kristersson](https://www.dn.se/sverige/de-nya-c-ministrarnas-harda-ord-om-sd-och-kristersson)
-DN Nyheter · 2026-12-04 · Linn Jönsson _(brödtext ej hämtad — endast ingress)_
-
-Ulf Kristerssons nya klimatminister har kritiserat honom för att låta ”notan för omställningen växa för varje dag”. Kulturministern har raljerat om statsministerns och SD:s retorik med grova sexuella anspelningar. Och arbetsmarknadsministern har anklagat Ulf Kristersson för att svika förintelseöverlevaren Hédi Fried. Nu ska de ingå i hans regering.
-
-### [Sverige har fått en ny regering: Nya skrällar och veteraner](https://www.dn.se/sverige/sverige-har-fatt-en-ny-regering)
-DN Nyheter · 2026-12-04 · Molly Karlsson Inde _(brödtext ej hämtad — endast ingress)_
-
-Sverige har fått en ny regering. Åtta nya ministrar, var av två under 40 år, är med och bildar det lag som ska navigera på den svaga is som regeringsunderlaget är. – Stabilitet, kontinuitet och en rejäl dos förnyelse, beskriver statsminister Ulf Kristersson den regering där M har 11 statsråd, och KD och C får 5 var – medan L får 4.
-
-_Genererat 2026-12-04T14:02:26.908413+00:00._
+_Genererat 2026-12-05T06:02:11.632443+00:00._
