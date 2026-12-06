@@ -1,23 +1,23 @@
 {
-  "fetched_at": "2026-12-06T06:02:16.275210+00:00",
-  "new_count": 1,
+  "fetched_at": "2026-12-06T14:02:23.907140+00:00",
+  "new_count": 4,
   "skipped": {
     "seen": 50,
-    "offtopic": 149,
-    "old": 10
+    "offtopic": 143,
+    "old": 13
   },
-  "fetch_errors": 0,
+  "fetch_errors": 2,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 0,
+      "new": 2,
       "ok": true
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -47,7 +47,7 @@
     {
       "name": "Aftonbladet Ledare",
       "feed": "https://rss.aftonbladet.se/rss2/small/pages/sections/ledare/",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
@@ -65,21 +65,73 @@
   ],
   "articles": [
     {
-      "url": "https://www.aftonbladet.se/ledare/a/2vdJav/vem-vann",
-      "title": "Vilgot: Vem vann?",
-      "source": "Aftonbladet Ledare",
+      "url": "https://www.svd.se/a/kMRxGv/ida-gabrielsson-efter-misslyckade-regeirngsbildningen-var-mer-som-rickard",
+      "title": "V-toppens hyllning: Var lite mer som Rickard",
+      "source": "SvD Ledare",
       "kind": "kommentar",
-      "published": "2026-12-05",
-      "author": "Ledarredaktionen",
+      "published": "2026-12-06",
+      "author": "Alexandra Karlsson",
       "commentator": "",
-      "summary": "SERIE Robert Nyberg om en unken koalition",
-      "fulltext": "Aftonbladets ledarsida är oberoende socialdemokratisk.\nFölj Aftonbladets ledarsida och Robert Nyberg på Instagram. Du hittar oss även på Tiktok och Facebook .",
-      "paywall": true,
+      "summary": "Efter den misslyckade rödgröna regeringsbildningen hyllar Ida Gabrielsson nu sina kollegor.",
+      "fulltext": "Efter den misslyckade rödgröna regeringsbildningen hyllar Ida Gabrielsson nu sina kollegor. En som får beröm är Centerns Rickard Nordin. ”Bäst på detta, mycket bättre än jag själv”, skriver V-toppen i sociala medier.\nEfter att de rödgröna regeringsförhandlingarna sprack har tongångarna varit hårda mellan partierna. S och V har anklagat varandra för att förhandlingarna kraschade. Mest kritik har dock Centerpartiet fått, efter att partiet valde Ulf Kristersson. ”Ett historiskt svek”, enligt samtliga övriga rödgröna partier.\nV-toppen Ida Gabrielsson, som blev vänsterns ansikte utåt under förhandlingarna, skriver i ett inlägg i sociala medier att hon fått frågan om de rödgröna bara har dåliga saker att säga om varandra efter de misslyckade förhandlingarna.\nNya klimatministern: Inga illusioner om SD",
+      "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "koalition"
+        "regeringsbildning"
       ],
-      "first_seen": "2026-12-06T06:02:16.275210+00:00"
+      "first_seen": "2026-12-06T14:02:23.907140+00:00"
+    },
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/forvirringen-oklart-vilken-budget-som-ligger-pa-bordet",
+      "title": "Förvirringen: Oklart vilken budget som ligger på bordet",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-06",
+      "author": "Jesper Brännmark",
+      "commentator": "",
+      "summary": "Det råder förvirring kring budgetförhandlingen. Trots att finansminister Elisabeth Svantesson (M) hävdar att regeringen är överens så kvarstår frågetecknen. Vilken budget gäller – och vilka har förhandlat fram den?",
+      "fulltext": "Det råder förvirring kring budgetförhandlingen.\nTrots att finansminister Elisabeth Svantesson (M) hävdar att regeringen är överens så kvarstår frågetecknen.\nVilken budget gäller – och vilka har förhandlat fram den?\nI fredags meddelade SD att man var överens med M, KD och L om en övergångsbudget med tillägg.\nPå lördagen meddelade finansminister Elisabeth Svantesson (M) att M, KD och L var överens med C om en övergångsbudget med tillägg.\nDet är oklart om regeringspartiernas budgetförslag är detsamma som de gamla Tidöpartiernas budgetförslag.\nNär SVT söker finansminister Elisabeth Svantesson och frågar om budgeterna skiljer sig åt svarar hennes pressekreterare:\n”Åtgärderna vi presenterar har varit del av samtalen med oppositionen som skett under veckan. Samtal som inneburit att regeringen ser en väg framåt för att nå ett stöd i riksdagen”.\nSVT har sökt de övriga regeringspartierna som inte återkommit.\nC-ledaren Elisabeth Thand Ringvist hävdade i TV4 i helgen att man förhandlar med alla oppositionspartier om budgeten. Något som dementeras av S, V och MP.\nSD svarar inte på om regeringens budget skiljer sig åt från deras överenskommelse med de tidigare Tidöpartierna. De uppger att man inte har förhandlat vidare under helgen.\n”Det har inte skett några förhandlingar med oss i helgen. Vi kom överens med M, KD och L i fredags”, skriver SD:s presschef Oskar Cavalli-Björkman till SVT.\nDet som däremot står klart är att den nya regeringen behöver stöd av oppositionen, alltså SD eller ett parti från den rödgröna sidan, för att få igenom sin budget.\nFör att få igenom sin budget måste man samla flest röster.\nRegeringspartierna, M, KD, L och C samlar 136 mandat.\nS, V och MP samlar 151 mandat. SD har 62 mandat.\nEftersom S, V och MP har fler mandat än regeringspartierna, måste regeringen få stöd av oppositionen varje gång de rödgröna går samman. Till exempel kan regeringen få igenom sin budget om SD röstar för den.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "budgetförhandling"
+      ],
+      "first_seen": "2026-12-06T14:02:23.907140+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9357007",
+      "title": "Det här händer nu med budgeten",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-06",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Finansminister Elisabeth Svantesson har nu sagt att regeringspartierna är överens om budgeten och att den förväntas få stöd i riksdagen. Det efter gårdagens motstridiga uppgifter om budgetförhandlingar pågått med oppositionen eller inte. Så vad händer nu? Både oppositionens och regeringens budgetförslag ska diskuteras och tas beslut om i finansutskottet, på måndag. Deras huvudförslag går sedan vidare till kammaren.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9357007'",
+      "matched_terms": [
+        "budgetförhandling"
+      ],
+      "first_seen": "2026-12-06T14:02:23.907140+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9356978",
+      "title": "Helena Gissén: Väldigt underlig budgetprocess",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-06",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Det har och är mycket turbulens kring budgetfrågan i svensk politik, det har inte minst de senaste turerna under helgen visat. ”Det är mycket förvirrande, hela den här budgetprocessen har varit väldigt underlig och ord står mot ord om huruvida det pågår förhandlingar eller ej”, säger Ekots inrikespolitiska kommentator Helena Gissén i Godmorgon Världen . De tidigare Tidöpartierna har enats om att ställa sig bakom övergångsbudgeten, med vissa tillägg. Samtidigt har Centerpartiets partiledare Elisabeth Thand Ringqvist sagt i TV4 att det pågår förhandlingar med alla oppositionspartier, vilket har dementerats.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356978'",
+      "matched_terms": [
+        "partiledar",
+        "Centerpartiet"
+      ],
+      "first_seen": "2026-12-06T14:02:23.907140+00:00"
     }
   ]
 }
