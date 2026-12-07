@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-06T14:02:23.907140+00:00",
-  "new_count": 4,
+  "fetched_at": "2026-12-07T06:02:43.242393+00:00",
+  "new_count": 1,
   "skipped": {
     "seen": 50,
-    "offtopic": 143,
-    "old": 13
+    "offtopic": 145,
+    "old": 14
   },
-  "fetch_errors": 2,
+  "fetch_errors": 0,
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -17,7 +17,7 @@
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 2,
+      "new": 0,
       "ok": true
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
@@ -65,73 +65,22 @@
   ],
   "articles": [
     {
-      "url": "https://www.svd.se/a/kMRxGv/ida-gabrielsson-efter-misslyckade-regeirngsbildningen-var-mer-som-rickard",
-      "title": "V-toppens hyllning: Var lite mer som Rickard",
-      "source": "SvD Ledare",
-      "kind": "kommentar",
-      "published": "2026-12-06",
-      "author": "Alexandra Karlsson",
-      "commentator": "",
-      "summary": "Efter den misslyckade rödgröna regeringsbildningen hyllar Ida Gabrielsson nu sina kollegor.",
-      "fulltext": "Efter den misslyckade rödgröna regeringsbildningen hyllar Ida Gabrielsson nu sina kollegor. En som får beröm är Centerns Rickard Nordin. ”Bäst på detta, mycket bättre än jag själv”, skriver V-toppen i sociala medier.\nEfter att de rödgröna regeringsförhandlingarna sprack har tongångarna varit hårda mellan partierna. S och V har anklagat varandra för att förhandlingarna kraschade. Mest kritik har dock Centerpartiet fått, efter att partiet valde Ulf Kristersson. ”Ett historiskt svek”, enligt samtliga övriga rödgröna partier.\nV-toppen Ida Gabrielsson, som blev vänsterns ansikte utåt under förhandlingarna, skriver i ett inlägg i sociala medier att hon fått frågan om de rödgröna bara har dåliga saker att säga om varandra efter de misslyckade förhandlingarna.\nNya klimatministern: Inga illusioner om SD",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "regeringsbildning"
-      ],
-      "first_seen": "2026-12-06T14:02:23.907140+00:00"
-    },
-    {
-      "url": "https://www.svt.se/nyheter/inrikes/forvirringen-oklart-vilken-budget-som-ligger-pa-bordet",
-      "title": "Förvirringen: Oklart vilken budget som ligger på bordet",
+      "url": "https://www.svt.se/nyheter/inrikes/tung-s-forening-vill-att-andersson-avgar",
+      "title": "Tung S-förening vill att Andersson avgår",
       "source": "SVT Nyheter",
       "kind": "nyhet",
       "published": "2026-12-06",
-      "author": "Jesper Brännmark",
+      "author": "Johanna Waldenström, Erik Norman",
       "commentator": "",
-      "summary": "Det råder förvirring kring budgetförhandlingen. Trots att finansminister Elisabeth Svantesson (M) hävdar att regeringen är överens så kvarstår frågetecknen. Vilken budget gäller – och vilka har förhandlat fram den?",
-      "fulltext": "Det råder förvirring kring budgetförhandlingen.\nTrots att finansminister Elisabeth Svantesson (M) hävdar att regeringen är överens så kvarstår frågetecknen.\nVilken budget gäller – och vilka har förhandlat fram den?\nI fredags meddelade SD att man var överens med M, KD och L om en övergångsbudget med tillägg.\nPå lördagen meddelade finansminister Elisabeth Svantesson (M) att M, KD och L var överens med C om en övergångsbudget med tillägg.\nDet är oklart om regeringspartiernas budgetförslag är detsamma som de gamla Tidöpartiernas budgetförslag.\nNär SVT söker finansminister Elisabeth Svantesson och frågar om budgeterna skiljer sig åt svarar hennes pressekreterare:\n”Åtgärderna vi presenterar har varit del av samtalen med oppositionen som skett under veckan. Samtal som inneburit att regeringen ser en väg framåt för att nå ett stöd i riksdagen”.\nSVT har sökt de övriga regeringspartierna som inte återkommit.\nC-ledaren Elisabeth Thand Ringvist hävdade i TV4 i helgen att man förhandlar med alla oppositionspartier om budgeten. Något som dementeras av S, V och MP.\nSD svarar inte på om regeringens budget skiljer sig åt från deras överenskommelse med de tidigare Tidöpartierna. De uppger att man inte har förhandlat vidare under helgen.\n”Det har inte skett några förhandlingar med oss i helgen. Vi kom överens med M, KD och L i fredags”, skriver SD:s presschef Oskar Cavalli-Björkman till SVT.\nDet som däremot står klart är att den nya regeringen behöver stöd av oppositionen, alltså SD eller ett parti från den rödgröna sidan, för att få igenom sin budget.\nFör att få igenom sin budget måste man samla flest röster.\nRegeringspartierna, M, KD, L och C samlar 136 mandat.\nS, V och MP samlar 151 mandat. SD har 62 mandat.\nEftersom S, V och MP har fler mandat än regeringspartierna, måste regeringen få stöd av oppositionen varje gång de rödgröna går samman. Till exempel kan regeringen få igenom sin budget om SD röstar för den.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "summary": "Reformisterna, den största socialdemokratiska föreningen i Sverige, vill att partiledaren Magdalena Andersson och hela partiledningen ska bytas ut. – Vi behöver genomgå en generationsväxling och det behöver vara nya personer som leder oss i valet framåt, säger Annie Ross, ordförande för Reformisterna, i Agenda.",
+      "fulltext": "Reformisterna, den största socialdemokratiska föreningen i Sverige, vill att partiledaren Magdalena Andersson och hela partiledningen ska bytas ut.\n– Vi behöver genomgå en generationsväxling och det behöver vara nya personer som leder oss i valet framåt, säger Annie Ross, ordförande för Reformisterna, i Agenda.\nPå ett medlemsmöte i torsdags fick styrelsen för Reformisterna mandat att kräva att partiledningen ställer sina platser till förfogande.\nI Agenda säger Reformisternas ordförande Annie Ross att Socialdemokraterna behöver förnyelse både när det gäller hur partiet arbetar med politik och opinionsbildning och när det gäller ledarskapet. Partiledningen måste bytas ut, säger Ross i Agenda.\nReformisterna vill att Socialdemokraterna genomför en extra partikongress under nästa år.\n– Vi vill att partiledningen kallar till en extra kongress där partiet under demokratiska former får diskutera den här större förändringen och omprövningen som nu krävs. Men också vilka ledare som ska leda oss genom den och i valet 2030, säger Annie Ross.\nAnnie Ross menar att hela Socialdemokraternas toppskikt måste bytas ut.\n– Det innebär en ny partistyrelse och ett nytt verkställande utskott, säger hon.\nSocialdemokraterna har använt sig av fel valstrategi i flera val i rad, menar Reformisternas ordförande Annie Ross. S har ”anpassat” sig till högerpartierna i flera frågor och ”följt opinionen” istället för att leda den. Dessutom tog partiet inte tillvara det arbetet med att ta fram ny politik som sedan beslutades under Socialdemokraternas partikongress i maj 2025.\n– Under valåret så föll man tillbaka i gamla hjulspår, där man återupprepade många av de misstag som valanalysen 2022 visade att vi inte skulle göra, säger Ross.\nEnligt Socialdemokraternas stadgar blir det extrakongress om minst fem partidistrikt kräver det och dessa distrikt tillsammans representerar minst en tredjedel av partiets medlemmar.\nReformisterna vill att S slutar prata om SD\nAnnie Ross anser också att Socialdemokraterna har varit för upptagna med att prata om Sverigedemokraterna.\n– Varje minut som vi lägger på att varna för SD är ju ett tillfälle där vi inte pratar om vår egen politik, säger Annie Ross.\nMen det handlar inte om att sudda ut de röda linjerna mot SD utan att S ska lägga större fokus på att ta strid för sina politiska förslag.\n– Om SD sen, den här mandatperioden, vågar rösta för att avskaffa karensen och höja pensionerna, så gott så, säger Annie Ross.\nFöreningen Reformisterna bildades 2018 och driver på för att Socialdemokraterna ska ha en mer vänsterinriktad politik. De vill bland höja skatter och satsa mer pengar på välfärden och klimatomställningen.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "budgetförhandling"
-      ],
-      "first_seen": "2026-12-06T14:02:23.907140+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9357007",
-      "title": "Det här händer nu med budgeten",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-06",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Finansminister Elisabeth Svantesson har nu sagt att regeringspartierna är överens om budgeten och att den förväntas få stöd i riksdagen. Det efter gårdagens motstridiga uppgifter om budgetförhandlingar pågått med oppositionen eller inte. Så vad händer nu? Både oppositionens och regeringens budgetförslag ska diskuteras och tas beslut om i finansutskottet, på måndag. Deras huvudförslag går sedan vidare till kammaren.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9357007'",
-      "matched_terms": [
-        "budgetförhandling"
-      ],
-      "first_seen": "2026-12-06T14:02:23.907140+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9356978",
-      "title": "Helena Gissén: Väldigt underlig budgetprocess",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-06",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Det har och är mycket turbulens kring budgetfrågan i svensk politik, det har inte minst de senaste turerna under helgen visat. ”Det är mycket förvirrande, hela den här budgetprocessen har varit väldigt underlig och ord står mot ord om huruvida det pågår förhandlingar eller ej”, säger Ekots inrikespolitiska kommentator Helena Gissén i Godmorgon Världen . De tidigare Tidöpartierna har enats om att ställa sig bakom övergångsbudgeten, med vissa tillägg. Samtidigt har Centerpartiets partiledare Elisabeth Thand Ringqvist sagt i TV4 att det pågår förhandlingar med alla oppositionspartier, vilket har dementerats.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9356978'",
-      "matched_terms": [
         "partiledar",
-        "Centerpartiet"
+        "Socialdemokraterna"
       ],
-      "first_seen": "2026-12-06T14:02:23.907140+00:00"
+      "first_seen": "2026-12-07T06:02:43.242393+00:00"
     }
   ]
 }
