@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-06",
+ "skapad": "2026-12-07",
  "status": "varning",
  "antal": {
   "ok": 207,
@@ -35,32 +35,32 @@
    "id": "lage_skjutningar",
    "beskrivning": "Månadsserie: Skjutningar",
    "status": "ok",
-   "detalj": "senaste 2026-10, 2 månader sedan",
-   "varde": 2.0
+   "detalj": "senaste 2026-11, 1 månader sedan",
+   "varde": 1.0
   },
   {
    "grupp": "aktualitet",
    "id": "lage_skjutningar_doda",
    "beskrivning": "Månadsserie: Döda i skjutningar",
    "status": "ok",
-   "detalj": "senaste 2026-10, 2 månader sedan",
-   "varde": 2.0
+   "detalj": "senaste 2026-11, 1 månader sedan",
+   "varde": 1.0
   },
   {
    "grupp": "aktualitet",
    "id": "lage_sprangningar",
    "beskrivning": "Månadsserie: Sprängningar (detonationer)",
    "status": "ok",
-   "detalj": "senaste 2026-10, 2 månader sedan",
-   "varde": 2.0
+   "detalj": "senaste 2026-11, 1 månader sedan",
+   "varde": 1.0
   },
   {
    "grupp": "aktualitet",
    "id": "lage_styrranta",
    "beskrivning": "Månadsserie: Styrräntan (%)",
    "status": "ok",
-   "detalj": "senaste 2026-11, 1 månader sedan",
-   "varde": 1.0
+   "detalj": "senaste 2026-12, 0 månader sedan",
+   "varde": 0.0
   },
   {
    "grupp": "aktualitet",
@@ -1035,8 +1035,8 @@
    "id": "redaktionsfloden",
    "beskrivning": "Redaktionernas nyhetsflöden",
    "status": "ok",
-   "detalj": "15671 artiklar i 7 flöden",
-   "varde": 15671.0
+   "detalj": "15892 artiklar i 7 flöden",
+   "varde": 15892.0
   },
   {
    "grupp": "aktualitet",
@@ -1051,8 +1051,8 @@
    "id": "riksdag_dokument",
    "beskrivning": "Riksdagens dokument",
    "status": "ok",
-   "detalj": "senaste dokument 2026-11-30, 6 dagar sedan",
-   "varde": 6.0
+   "detalj": "senaste dokument 2026-12-07, 0 dagar sedan",
+   "varde": 0.0
   },
   {
    "grupp": "volym",
@@ -1187,8 +1187,8 @@
    "id": "rader_polisen_manad",
    "beskrivning": "Tabell polisen_manad",
    "status": "ok",
-   "detalj": "5376 rader (förra 5376)",
-   "varde": 5376.0
+   "detalj": "5424 rader (förra 5376)",
+   "varde": 5424.0
   },
   {
    "grupp": "volym",
@@ -1251,8 +1251,8 @@
    "id": "rader_verklighet",
    "beskrivning": "Tabell verklighet",
    "status": "ok",
-   "detalj": "13523 rader (förra 13523)",
-   "varde": 13523.0
+   "detalj": "13524 rader (förra 13523)",
+   "varde": 13524.0
   },
   {
    "grupp": "volym",
@@ -1363,16 +1363,16 @@
    "id": "rader_riksdag_dokument",
    "beskrivning": "Tabell riksdag_dokument",
    "status": "ok",
-   "detalj": "7447 rader (förra 7447)",
-   "varde": 7447.0
+   "detalj": "7451 rader (förra 7447)",
+   "varde": 7451.0
   },
   {
    "grupp": "volym",
    "id": "rader_riksdag_beslut",
    "beskrivning": "Tabell riksdag_beslut",
    "status": "ok",
-   "detalj": "8305 rader (förra 8305)",
-   "varde": 8305.0
+   "detalj": "8307 rader (förra 8305)",
+   "varde": 8307.0
   },
   {
    "grupp": "volym",
@@ -1427,8 +1427,8 @@
    "id": "rader_media_foljare",
    "beskrivning": "Tabell media_foljare",
    "status": "ok",
-   "detalj": "3268 rader (förra 3230)",
-   "varde": 3268.0
+   "detalj": "3312 rader (förra 3268)",
+   "varde": 3312.0
   },
   {
    "grupp": "volym",
@@ -1443,16 +1443,16 @@
    "id": "rader_media_omnamnanden",
    "beskrivning": "Tabell media_omnamnanden",
    "status": "ok",
-   "detalj": "616 rader (förra 616)",
-   "varde": 616.0
+   "detalj": "672 rader (förra 616)",
+   "varde": 672.0
   },
   {
    "grupp": "volym",
    "id": "rader_media_google_nyheter",
    "beskrivning": "Tabell media_google_nyheter",
    "status": "ok",
-   "detalj": "1141 rader (förra 1133)",
-   "varde": 1141.0
+   "detalj": "1148 rader (förra 1141)",
+   "varde": 1148.0
   },
   {
    "grupp": "volym",
@@ -1475,8 +1475,8 @@
    "id": "rader_media_wikipedia",
    "beskrivning": "Tabell media_wikipedia",
    "status": "ok",
-   "detalj": "2091 rader (förra 2091)",
-   "varde": 2091.0
+   "detalj": "2107 rader (förra 2091)",
+   "varde": 2107.0
   },
   {
    "grupp": "volym",
@@ -1563,8 +1563,8 @@
    "id": "rader_lagesbild_serie",
    "beskrivning": "Tabell lagesbild_serie",
    "status": "ok",
-   "detalj": "2759 rader (förra 2759)",
-   "varde": 2759.0
+   "detalj": "2763 rader (förra 2759)",
+   "varde": 2763.0
   },
   {
    "grupp": "volym",
@@ -1643,7 +1643,7 @@
    "id": "voteringar_349",
    "beskrivning": "Varje votering räknar alla 349 ledamöter",
    "status": "ok",
-   "detalj": "100.0 % av 8305 voteringar har 340–349 röster inklusive frånvaro",
+   "detalj": "100.0 % av 8307 voteringar har 340–349 röster inklusive frånvaro",
    "varde": 100.0
   },
   {
