@@ -1,29 +1,29 @@
 {
-  "fetched_at": "2026-12-07T14:03:16.361408+00:00",
-  "new_count": 4,
+  "fetched_at": "2026-12-08T06:02:13.109249+00:00",
+  "new_count": 3,
   "skipped": {
     "seen": 44,
     "offtopic": 152,
-    "old": 10
+    "old": 11
   },
-  "fetch_errors": 3,
+  "fetch_errors": 1,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 3,
+      "new": 1,
       "ok": true
     },
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Regeringen.se",
       "feed": "https://www.regeringen.se/Filter/RssFeed?filterType=Taxonomy&filterByType=FilterablePageBase&rootPageReference=0&displayLocal=true",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -65,75 +65,57 @@
   ],
   "articles": [
     {
-      "url": "https://www.svt.se/nyheter/inrikes/adahl-c-lamnar-uppdrag-kan-inte-samarbeta-med-sd",
-      "title": "Ådahl (C) lämnar uppdrag: ”Kan inte samarbeta med SD”",
-      "source": "SVT Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-07",
-      "author": "Gustav Motte",
-      "commentator": "",
-      "summary": "Martin Ådahl lämnar sin plats i finansutskottet och posten som ekonomisk-politisk talesperson för Centerpartiet. Till SVT Nyheter säger Ådahl att han behöver en ”friare roll” inom C. – Där jag kan säga min mening och driva på för att vi ska kunna vända det här beroendet av Sverigedemokraterna. Ådahl tillbakavisar även att C skulle ha enats om hur de kommer att rösta i onsdagens budgetomröstning.",
-      "fulltext": "Martin Ådahl lämnar sin plats i finansutskottet och posten som ekonomisk-politisk talesperson för Centerpartiet.\nTill SVT Nyheter säger Ådahl att han behöver en ”friare roll” inom C.\n– Där jag kan säga min mening och driva på för att vi ska kunna vända det här beroendet av Sverigedemokraterna.\nÅdahl tillbakavisar även att C skulle ha enats om hur de kommer att rösta i onsdagens budgetomröstning.\nC-toppen Martin Ådahl lämnar sin plats i riksdagens finansutskott.\n– Jag har kommit fram till att jag inte kan samarbeta med SD. Och då kan jag inte sitta i utskottet, säger Ådahl.\n– Det är ett främlingsfientligt parti som ställer människor mot varandra, säger han till SVT Nyheter.\nHan lämnar även uppdraget som Centerpartiets ekonomisk-politiska talesperson, men blir kvar som riksdagsledamot.\nÅdahl var en av sju C-ledamöter som röstade nej när Ulf Kristersson (M) valdes till statsminister. Han utesluter inte heller att han kan komma att gå emot partilinjen igen. Men trots det tänker han inte bli politisk vilde i riksdagen.\n– Det vore mycket, mycket märkligt, säger han.\nGruppledare Daniel Bäckström (C) säger att beslutet är något Martin Ådahl har fattat själv.\n”Det är hans beslut. Vårt fokus nu är att fullfölja det uppdrag vi har tagit på oss som regeringsparti”.\nÅdahl tillbakavisar att C redan har fattat beslut om hur partiet ska rösta i onsdagens budgetomröstning i riksdagen.\n– Det har påståtts att det har bestämts hur vi ska rösta, men det har vi inte och inte heller jag. Det är någonting som återstår att besluta, säger Ådahl i TV4:s Nyhetsmorgon.\nUnder söndagens Agenda uppgav arbetsmarknadsminister Magnus Demervall (C) att samtliga centerpartister i riksdagen kommer att rösta för budgeten.\n– Vi har haft riksdagsgrupp och alla har sagt att de kommer göra det, sa Demervall.\nSverigedemokraternas ekonomisk-politiska talesperson Henrik Vinge har precis nåtts av uppgiften om Ådahls avhopp när SVT Nyheter når honom.\n– Jag tror att en regering som sitter i minoritet kommer att behöva goda relationer med riksdagen, säger Vinge.\nOm onsdagens budgetomröstning säger Vinge:\n– Vi har inte haft några samtal över helgen. Vi har fört samtal med M, KD och L, säger han och tillägger att inga direkta samtal med C har förts.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "url": "https://www.dn.se/ledare/susanne-nystrom-thand-ringqvist-maste-lara-sig-att-skilja-mellan-drom-och-verklighet",
+      "title": "Susanne Nyström: Thand Ringqvist måste lära sig att skilja mellan dröm och verklighet",
+      "source": "DN Nyheter",
+      "kind": "kommentar",
+      "published": "2026-12-08",
+      "author": "Susanne Nyström",
+      "commentator": "Susanne Nyström",
+      "summary": "Det lät bra när Elisabeth Thand Ringqvist (C) sa att det pågick budgetförhandlingar med alla oppositionspartier. Problemet var att det inte stämde. Och det var inte första gången hon slirade på orden.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-08 07:01\nArtikelns ursprungsadress: https://www.dn.se/ledare/susanne-nystrom-thand-ringqvist-maste-lara-sig-att-skilja-mellan-drom-och-verklighet/\nDet lät bra när Elisabeth Thand Ringqvist (C) sa att det pågick budgetförhandlingar med alla oppositionspartier. Problemet var att det inte stämde. Och det var inte första gången hon slirade på orden.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nCenterledaren Elisabeth Thand Ringqvist har otur när hon pratar. Eller så blandar hon ihop dröm och verklighet.\nSenast var i lördags, när hon förklarade att det under helgen pågick budgetförhandlingar med alla oppositionspartier ( TV4 5/12 ).\nDet lät kanske bra . Kruxet var att det inte stämde, vilket Socialdemokraterna, Miljöpartiet, Vänsterpartiet och Sverigedemokraterna lät meddela med besked.\nDe rödgröna kallade påståendet för ”teater” och ”bluff”. SD skrev att de redan på fredagen kommit överens med Moderaterna, Kristdemokraterna och Liberalerna om budgeten (dock inte med C).\nDärmed blev det så uppenbart att oppositionen inte ägnade helgen åt budgetförhandlingar att Thand Ringqvist på söndagskvällen kände sig nödgad att göra ett skriftligt uttalande med budskapet att hon borde ”ha varit tydligare med var i den processen vi befann oss”.\nDet är ett sätt att uttrycka saken. Men hur vore det att i stället börja tala klarspråk?\nSkälet till att vice statsministern gav en felaktig bild av processen var sannolikt inte att hon råkade slira på orden, utan att hon ville ge sken av att budgetförhandlingarna skedde brett med alla partier i riksdagen som C understrukit vikten av. Inte enbart med SD – även om det är dem som regeringen nu har ett budgetsamarbete med.\nSamma försök till skönmålning har för övrigt skett två gånger tidigare, sedan Centerpartiet påbörjade sin högersväng.\nFörst när Thand Ringqvist på en pressträff nekade till att hon skulle ha gjort regeringsvägvalet till en kabinettsfråga , vilket det senare kom ett förtydligande om att hon visst hade gjort. Sedan när hon sa att de riksdagsledamöter som röstade rött till Ulf Kristersson i statsministeromröstningen hade garanterat att de skulle följa partilinjen framöver, trots att en sådan överenskommelse lyser med sin frånvaro.\nDet verkar alltså som att Elisabeth Thand Ringqvist väljer att svara på en del frågor utifrån hur hon vill att verkligheten ska vara. Inte utifrån hur den är.\nDen sortens önsketänkande inger knappast förtroende. En minister måste kunna skilja mellan dröm och verklighet.\nSusanne Nyström: Ministerlistan blottar sprickan i Centern\nSusanne Nyström: Ulf Kristerssons regering klarade inte första testet\nDN:s ledarredaktion: Innerst inne vet regeringen vad den måste göra\n”Jag är aslack att de fumlat bort det här”\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nLedare: Innerst inne vet regeringen vad den måste göra\nSusanne Nyström: Ministerlistan blottar sprickan i Centern\nSusanne Nyström: Ulf Kristerssons regering klarade inte första testet",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "Centerpartiet",
-        "Sverigedemokraterna"
-      ],
-      "first_seen": "2026-12-07T14:03:16.361408+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9357454",
-      "title": "Regeringen har stöd för sitt budgetförslag",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-07",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Regeringspartierna har stöd för sitt budgetförslag. I fredags meddelade Sverigedemokraterna att de kommit överens med M, KD och L om ett tillägg på drygt tre miljarder. Det var dock oklart hur Centerpartiet ställde sig till det.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9357454'",
-      "matched_terms": [
-        "Centerpartiet",
-        "Sverigedemokraterna"
-      ],
-      "first_seen": "2026-12-07T14:03:16.361408+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9357445",
-      "title": "Helena Gissén: Ska regeringen försöka dölja blir det märkligt",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-07",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Ekot inrikespolitiska kommentator Helena Gissén anser att den politiska situationen just nu, med flera motstridiga besked om budgetförhandlingarna, är väldigt märklig. ”Det är bara att konstatera att den här turbulensen fortsätter”, säger Gissén och fortsätter: ”Blir det en mandatperiod som ska gå till på det här sättet, att regeringen måste försöka dölja vad den håller på med för att ett av partierna dras med inre splittring, det blir ju en väldigt märklig politisk situation”.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9357445'",
-      "matched_terms": [
         "budgetförhandling"
       ],
-      "first_seen": "2026-12-07T14:03:16.361408+00:00"
+      "first_seen": "2026-12-08T06:02:13.109249+00:00"
     },
     {
-      "url": "https://www.sverigesradio.se/artikel/9357203",
-      "title": "Martin Ådahl (C) lämnar uppdrag: Kan inte samarbeta med SD",
+      "url": "https://www.regeringen.se/pressmeddelanden/2026/12/statsministern-och-finansministern-besoker-kopenhamn",
+      "title": "Statsministern och finansministern besöker Köpenhamn",
+      "source": "Regeringen.se",
+      "kind": "officiell",
+      "published": "2026-12-07",
+      "author": "Regeringskansliet",
+      "commentator": "",
+      "summary": "Tisdag 8 december reser statsminister Ulf Kristersson och finansminister Elisabeth Svantesson till Köpenhamn för ett möte med Danmarks statsminister Mette Frederiksen och med den danska regeringen. Besöket blir statsministerns och finansministerns första bilaterala utlandsbesök sedan den nya regeringen tillträtt.",
+      "fulltext": "Tisdag 8 december reser statsminister Ulf Kristersson och finansminister Elisabeth Svantesson till Köpenhamn för ett möte med Danmarks statsminister Mette Frederiksen och med den danska regeringen. Besöket blir statsministerns och finansministerns första bilaterala utlandsbesök sedan den nya regeringen tillträtt.\nSyftet med resan är att befästa de goda relationerna mellan Danmark och Sverige samt ta del av danska erfarenheter när det gäller budgetförhandlingar. Även EU:s långtidsbudget (MFF) och stödet till Ukraina står på dagordningen.\n– Danmark är en nära granne och allierad. Vi står upp för Ukraina och vi står tillsammans i förhandlingarna om EU:s långtidsbudget. Vi ser även möjligheter för Sverige att lära av hur Danmark på ett pragmatiskt sätt hanterar förhandlingar mellan partier för att uppnå fungerande samarbeten - inte minst budgetprocessen, säger statsminister Ulf Kristersson.\nI samband med besöket finns tid för media på svenska ambassadörens residens, ca kl. 11:30. För intervjuförfrågningar, kontakta respektive pressekreterare.\nSidan är uppmärkt med följande kategorier",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "statsminister"
+      ],
+      "first_seen": "2026-12-08T06:02:13.109249+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9357842",
+      "title": "M tiger om förhandlingspartner: ”Inga fortsatta tjafs”",
       "source": "Ekot, Sveriges Radio",
       "kind": "nyhet",
       "published": "2026-12-07",
       "author": "Ekot",
       "commentator": "",
-      "summary": "Centerpartiets ekonomiskpolitiska talesperson Martin Ådahl lämnar sin post i finansutskottet där han varit partiets förstanamn. I en intervju i Tv4:s Nyhetsmorgon säger han att han vill visa på en annan väg för Centerpartiet, där man inte är beroende av Sverigedemokraterna. ”Vi kan hitta andra möjligheter att regera Sverige och påverka politiken”, säger han.",
+      "summary": "Regeringens övergångsbudget väntas vinna onsdagens omröstning i riksdagen sedan Sverigedemokraterna meddelat sitt stöd. Moderaterna vill inte uppge vilka partier Moderaterna förhandlat med. ”Jag går inte in på alla detaljer. Det viktiga för svenska folket är inte fortsatt tjafs”, säger Edward Riedl (M). Förhandlingar med SD är känsliga för Centerpartiet. Partiets avgående ekonomisk-politiske talesperson Martin Ådahl stöder budgeten men är osäker inför kommande budgetar.",
       "fulltext": "",
       "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9357203'",
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9357842'",
       "matched_terms": [
         "Centerpartiet",
+        "Moderaterna",
         "Sverigedemokraterna"
       ],
-      "first_seen": "2026-12-07T14:03:16.361408+00:00"
+      "first_seen": "2026-12-08T06:02:13.109249+00:00"
     }
   ]
 }
