@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-08T06:02:13.109249+00:00",
-  "new_count": 3,
+  "fetched_at": "2026-12-08T14:02:03.134733+00:00",
+  "new_count": 1,
   "skipped": {
-    "seen": 44,
-    "offtopic": 152,
-    "old": 11
+    "seen": 42,
+    "offtopic": 158,
+    "old": 9
   },
-  "fetch_errors": 1,
+  "fetch_errors": 0,
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -17,13 +17,13 @@
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Regeringen.se",
       "feed": "https://www.regeringen.se/Filter/RssFeed?filterType=Taxonomy&filterByType=FilterablePageBase&rootPageReference=0&displayLocal=true",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
@@ -65,57 +65,21 @@
   ],
   "articles": [
     {
-      "url": "https://www.dn.se/ledare/susanne-nystrom-thand-ringqvist-maste-lara-sig-att-skilja-mellan-drom-och-verklighet",
-      "title": "Susanne Nyström: Thand Ringqvist måste lära sig att skilja mellan dröm och verklighet",
-      "source": "DN Nyheter",
+      "url": "https://www.svd.se/a/LonOxx/kristersson-om-intranget-valdigt-allvarligt",
+      "title": "Kristersson om intrånget: ”Ska inte ske”",
+      "source": "SvD Ledare",
       "kind": "kommentar",
       "published": "2026-12-08",
-      "author": "Susanne Nyström",
-      "commentator": "Susanne Nyström",
-      "summary": "Det lät bra när Elisabeth Thand Ringqvist (C) sa att det pågick budgetförhandlingar med alla oppositionspartier. Problemet var att det inte stämde. Och det var inte första gången hon slirade på orden.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-08 07:01\nArtikelns ursprungsadress: https://www.dn.se/ledare/susanne-nystrom-thand-ringqvist-maste-lara-sig-att-skilja-mellan-drom-och-verklighet/\nDet lät bra när Elisabeth Thand Ringqvist (C) sa att det pågick budgetförhandlingar med alla oppositionspartier. Problemet var att det inte stämde. Och det var inte första gången hon slirade på orden.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nCenterledaren Elisabeth Thand Ringqvist har otur när hon pratar. Eller så blandar hon ihop dröm och verklighet.\nSenast var i lördags, när hon förklarade att det under helgen pågick budgetförhandlingar med alla oppositionspartier ( TV4 5/12 ).\nDet lät kanske bra . Kruxet var att det inte stämde, vilket Socialdemokraterna, Miljöpartiet, Vänsterpartiet och Sverigedemokraterna lät meddela med besked.\nDe rödgröna kallade påståendet för ”teater” och ”bluff”. SD skrev att de redan på fredagen kommit överens med Moderaterna, Kristdemokraterna och Liberalerna om budgeten (dock inte med C).\nDärmed blev det så uppenbart att oppositionen inte ägnade helgen åt budgetförhandlingar att Thand Ringqvist på söndagskvällen kände sig nödgad att göra ett skriftligt uttalande med budskapet att hon borde ”ha varit tydligare med var i den processen vi befann oss”.\nDet är ett sätt att uttrycka saken. Men hur vore det att i stället börja tala klarspråk?\nSkälet till att vice statsministern gav en felaktig bild av processen var sannolikt inte att hon råkade slira på orden, utan att hon ville ge sken av att budgetförhandlingarna skedde brett med alla partier i riksdagen som C understrukit vikten av. Inte enbart med SD – även om det är dem som regeringen nu har ett budgetsamarbete med.\nSamma försök till skönmålning har för övrigt skett två gånger tidigare, sedan Centerpartiet påbörjade sin högersväng.\nFörst när Thand Ringqvist på en pressträff nekade till att hon skulle ha gjort regeringsvägvalet till en kabinettsfråga , vilket det senare kom ett förtydligande om att hon visst hade gjort. Sedan när hon sa att de riksdagsledamöter som röstade rött till Ulf Kristersson i statsministeromröstningen hade garanterat att de skulle följa partilinjen framöver, trots att en sådan överenskommelse lyser med sin frånvaro.\nDet verkar alltså som att Elisabeth Thand Ringqvist väljer att svara på en del frågor utifrån hur hon vill att verkligheten ska vara. Inte utifrån hur den är.\nDen sortens önsketänkande inger knappast förtroende. En minister måste kunna skilja mellan dröm och verklighet.\nSusanne Nyström: Ministerlistan blottar sprickan i Centern\nSusanne Nyström: Ulf Kristerssons regering klarade inte första testet\nDN:s ledarredaktion: Innerst inne vet regeringen vad den måste göra\n”Jag är aslack att de fumlat bort det här”\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nLedare: Innerst inne vet regeringen vad den måste göra\nSusanne Nyström: Ministerlistan blottar sprickan i Centern\nSusanne Nyström: Ulf Kristerssons regering klarade inte första testet",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "budgetförhandling"
-      ],
-      "first_seen": "2026-12-08T06:02:13.109249+00:00"
-    },
-    {
-      "url": "https://www.regeringen.se/pressmeddelanden/2026/12/statsministern-och-finansministern-besoker-kopenhamn",
-      "title": "Statsministern och finansministern besöker Köpenhamn",
-      "source": "Regeringen.se",
-      "kind": "officiell",
-      "published": "2026-12-07",
-      "author": "Regeringskansliet",
+      "author": "Niklas Svahn/TT, Cecilia Klintö/TT",
       "commentator": "",
-      "summary": "Tisdag 8 december reser statsminister Ulf Kristersson och finansminister Elisabeth Svantesson till Köpenhamn för ett möte med Danmarks statsminister Mette Frederiksen och med den danska regeringen. Besöket blir statsministerns och finansministerns första bilaterala utlandsbesök sedan den nya regeringen tillträtt.",
-      "fulltext": "Tisdag 8 december reser statsminister Ulf Kristersson och finansminister Elisabeth Svantesson till Köpenhamn för ett möte med Danmarks statsminister Mette Frederiksen och med den danska regeringen. Besöket blir statsministerns och finansministerns första bilaterala utlandsbesök sedan den nya regeringen tillträtt.\nSyftet med resan är att befästa de goda relationerna mellan Danmark och Sverige samt ta del av danska erfarenheter när det gäller budgetförhandlingar. Även EU:s långtidsbudget (MFF) och stödet till Ukraina står på dagordningen.\n– Danmark är en nära granne och allierad. Vi står upp för Ukraina och vi står tillsammans i förhandlingarna om EU:s långtidsbudget. Vi ser även möjligheter för Sverige att lära av hur Danmark på ett pragmatiskt sätt hanterar förhandlingar mellan partier för att uppnå fungerande samarbeten - inte minst budgetprocessen, säger statsminister Ulf Kristersson.\nI samband med besöket finns tid för media på svenska ambassadörens residens, ca kl. 11:30. För intervjuförfrågningar, kontakta respektive pressekreterare.\nSidan är uppmärkt med följande kategorier",
+      "summary": "Statsminister Ulf Kristersson (M) uttalar sig om det misstänkta hemfridsbrottet mot utrikesminister…",
+      "fulltext": "Statsminister Ulf Kristersson (M) uttalar sig om det misstänkta hemfridsbrottet mot utrikesminister Ebba Busch (KD).\n– Vi har förfärliga erfarenheter i Sverige sedan tidigare och sådant här ska inte ske helt enkelt. Så det finns garanterat lärdomar att dra från detta, säger han till TT i samband med ett besök i Köpenhamn.\nEnligt uppgifter till Aftonbladet och SVT skedde intrånget i Ebba Buschs bostad när Säpo under tio minuter lämnade hemmet obevakat.\n– Det är uppenbart en allvarlig sak. Det undersöks nu i detalj för att se vad som hände, hur det kunde hända och vilka lärdomar som kan dras, säger Kristersson.\n– Vi kan inte ha en ordning där människor kan ta sig in i statsråds hem på det här sättet.",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
         "statsminister"
       ],
-      "first_seen": "2026-12-08T06:02:13.109249+00:00"
-    },
-    {
-      "url": "https://www.sverigesradio.se/artikel/9357842",
-      "title": "M tiger om förhandlingspartner: ”Inga fortsatta tjafs”",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-07",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Regeringens övergångsbudget väntas vinna onsdagens omröstning i riksdagen sedan Sverigedemokraterna meddelat sitt stöd. Moderaterna vill inte uppge vilka partier Moderaterna förhandlat med. ”Jag går inte in på alla detaljer. Det viktiga för svenska folket är inte fortsatt tjafs”, säger Edward Riedl (M). Förhandlingar med SD är känsliga för Centerpartiet. Partiets avgående ekonomisk-politiske talesperson Martin Ådahl stöder budgeten men är osäker inför kommande budgetar.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9357842'",
-      "matched_terms": [
-        "Centerpartiet",
-        "Moderaterna",
-        "Sverigedemokraterna"
-      ],
-      "first_seen": "2026-12-08T06:02:13.109249+00:00"
+      "first_seen": "2026-12-08T14:02:03.134733+00:00"
     }
   ]
 }
