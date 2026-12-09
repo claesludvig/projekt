@@ -1,6 +1,6 @@
 # Investeringsstödet och hyresbyggande vid 5 %-gränsen: resultat
 
-Kört 2026-12-09 14:36. Urval: 190 kommuner (7 § SFS 2016:881).
+Kört 2026-12-09 14:45. Urval: 190 kommuner (7 § SFS 2016:881).
 
 ## Spec 1: panel per beslutsår (seminariebildernas specifikation, rättat urval)
 - ±2 pp: hopp före +2.71*** (0.74), under +1.19** (0.48), **skillnad -1.51* (0.85)**, n=342 kommun-år
@@ -100,6 +100,43 @@ Minsta upptäckbara effekt (80 % styrka, 5 % nivå) i huvudspecifikationen: 0.78
 
 Spridning i hoppet 2009-2016: min -0.23, max +0.54. Diff-in-disc förutsätter att hoppet före stödet är konstant.
 
+## Dynamik och undanträngning (spec 2, fast tilldelningsvariabel, ±4 pp, linjärt)
+| År | Hyresrätter | Bostadsrätter + äganderätter | Alla färdigställda | Påbörjade, alla |
+|---|---|---|---|---|
+| 2005 | -0.56 (0.39) | +0.05 (0.28) | -0.51 (0.56) |  |
+| 2006 | +0.42 (0.44) | +0.22 (0.42) | +0.63 (0.68) | +0.47 (0.71) |
+| 2007 | +0.20 (0.35) | +0.70 (0.49) | +0.90 (0.62) | +0.01 (0.50) |
+| 2008 | -0.47 (0.27) | +0.44 (0.49) | -0.03 (0.56) | +0.26 (0.46) |
+| 2009 | -0.12 (0.23) | +0.31 (0.28) | +0.19 (0.41) | -0.01 (0.45) |
+| 2010 | -0.04 (0.19) | -0.11 (0.40) | -0.16 (0.45) | +0.46 (0.61) |
+| 2011 | -0.22 (0.18) | +0.50 (0.51) | +0.28 (0.57) | +0.46 (0.57) |
+| 2012 | -0.23 (0.40) | +0.62 (0.38) | +0.38 (0.65) | +0.91 (0.50) |
+| 2013 | +0.54 (0.28) | +0.68 (0.43) | +1.21 (0.50) | -0.16 (0.44) |
+| 2014 | -0.08 (0.30) | -0.07 (0.28) | -0.16 (0.47) | +1.28 (0.67) |
+| 2015 | +0.04 (0.30) | +0.38 (0.32) | +0.42 (0.49) | +0.37 (0.91) |
+| 2016 | +0.31 (0.46) | +0.73 (0.50) | +1.04 (0.76) | +0.22 (0.95) |
+| 2017 | -0.85 (0.48) | +0.60 (0.50) | -0.25 (0.79) | +0.38 (0.73) |
+| 2018 | +0.00 (0.50) | +0.63 (0.49) | +0.63 (0.77) | +0.97 (0.96) |
+| 2019 | +0.94 (0.80) | +0.37 (0.37) | +1.31 (0.94) | +0.57 (0.79) |
+| 2020 | +0.49 (0.91) | -0.23 (0.45) | +0.26 (1.03) | +1.07 (0.88) |
+| 2021 | +1.46 (0.52) | +0.64 (0.35) | +2.10 (0.64) | +1.60 (0.85) |
+| 2022 | +0.56 (0.59) | +0.52 (0.50) | +1.08 (0.90) | +1.41 (1.92) |
+| 2023 | -0.56 (1.02) | -0.01 (0.68) | -0.56 (1.31) | +0.84 (0.65) |
+| 2024 | +0.06 (0.70) | -0.14 (0.30) | -0.08 (0.86) | +0.81 (0.58) |
+| 2025 | +0.50 (0.49) | +0.07 (0.22) | +0.58 (0.56) | +0.59 (0.45) |
+
+Periodsnitt (hopp i snitt per år, ΔY mot 2009-2016):
+- hyresrätter, 2018-22: +0.68** (0.33)
+- hyresrätter, 2023-25: -0.02 (0.45)
+- bostadsrätter och äganderätter, 2018-22: +0.01 (0.20)
+- bostadsrätter och äganderätter, 2023-25: -0.40 (0.27)
+- alla färdigställda, 2018-22: +0.69 (0.45)
+- alla färdigställda, 2023-25: -0.43 (0.49)
+- kumulativt 2018-25 minus 2009-16, hyresrätter: +3.35 (2.24) bostäder per 1 000 inv
+- kumulativt 2018-25 minus 2009-16, bostadsrätter och äganderätter: -1.10 (1.51) bostäder per 1 000 inv
+- kumulativt 2018-25 minus 2009-16, alla färdigställda: +2.25 (2.77) bostäder per 1 000 inv
+
 ![](hopp_ar_for_ar.png)
 ![](rd_fore_under.png)
 ![](tathet.png)
+![](dynamik_upplatelseform.png)

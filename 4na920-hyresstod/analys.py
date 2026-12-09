@@ -227,3 +227,54 @@ fig.tight_layout(); fig.savefig(UT / "tathet.png", dpi=200)
                                 "![](tathet.png)\n", encoding="utf-8")
 C.drop(columns="_y").to_csv(UT / "tvarsnitt_spec2.csv", index_label="kommunkod")
 S1.to_csv(UT / "panel_spec1.csv", index=False)
+
+# ================================================================== DYNAMIK OCH UNDANTRÄNGNING
+skriv("\n## Dynamik och undanträngning (spec 2, fast tilldelningsvariabel, ±4 pp, linjärt)")
+ag = P.assign(t=P.fard_ag_fb + P.fard_ag_sm).pivot(index="kommunkod", columns="ar", values="t")
+ovr = br.add(ag)  # bostadsrätt + äganderätt
+serier = {"hyresrätter": hyr, "bostadsrätter och äganderätter": ovr, "alla färdigställda": tot}
+dyn = {}
+for namn, tab in serier.items():
+    rad = []
+    for a in range(2005, 2026):
+        C["_y"] = tab.loc[urval, a] / pop.loc[urval, a - 1] * 1000
+        b, s, n, _ = rd_ols(C, "_y", x="M", h=4); rad.append((a, b, s))
+    dyn[namn] = rad
+# påbörjade (alla upplåtelseformer) år för år
+rad = []
+for a in range(2006, 2026):
+    C["_y"] = start.loc[urval, a] / pop.loc[urval, a - 1] * 1000
+    b, s, n, _ = rd_ols(C, "_y", x="M", h=4); rad.append((a, b, s))
+dyn["påbörjade, alla"] = rad
+skriv("| År | Hyresrätter | Bostadsrätter + äganderätter | Alla färdigställda | Påbörjade, alla |\n|---|---|---|---|---|")
+pab = {a: (b, s) for a, b, s in dyn["påbörjade, alla"]}
+for i, a in enumerate(range(2005, 2026)):
+    cells = [f"{dyn[k][i][1]:+.2f} ({dyn[k][i][2]:.2f})" for k in serier]
+    p_ = f"{pab[a][0]:+.2f} ({pab[a][1]:.2f})" if a in pab else ""
+    skriv(f"| {a} | " + " | ".join(cells) + f" | {p_} |")
+
+# Perioder: före, under stödet, efter (färdigställanden 2023-25 = sista stödprojekten + tid efter)
+skriv("\nPeriodsnitt (hopp i snitt per år, ΔY mot 2009-2016):")
+for namn, tab in serier.items():
+    for (a0, a1, t) in [(2018, 2022, "2018-22"), (2023, 2025, "2023-25")]:
+        C["_y"] = snitt(tab, a0, a1, a0 - 1) - snitt(tab, 2009, 2016, 2008)
+        b, s, n, _ = rd_ols(C, "_y", x="M", h=4)
+        skriv(f"- {namn}, {t}: {fmt(b, s)}")
+# kumulativt tillskott 2018-2025 per 1 000 inv
+for namn, tab in serier.items():
+    C["_y"] = (tab.loc[urval, 2018:2025].sum(axis=1) / pop.loc[urval, 2017]
+               - tab.loc[urval, 2009:2016].sum(axis=1) / pop.loc[urval, 2008]) * 1000
+    b, s, n, _ = rd_ols(C, "_y", x="M", h=4)
+    skriv(f"- kumulativt 2018-25 minus 2009-16, {namn}: {fmt(b, s)} bostäder per 1 000 inv")
+
+fig, axs = plt.subplots(1, 3, figsize=(14, 4.2), sharey=True)
+for ax, (namn, rad) in zip(axs, list(dyn.items())[:3]):
+    a_, b_, s_ = zip(*rad)
+    ax.axvspan(2017.5, 2022.5, color="#e8e4f0", zorder=0)
+    ax.errorbar(a_, b_, yerr=1.96 * np.array(s_), fmt="o", color="#3b2a6b", capsize=2, ms=4)
+    ax.axhline(0, color="grey", lw=0.8); ax.set_title(namn); ax.set_xticks(range(2005, 2026, 5))
+axs[0].set_ylabel("hopp vid gränsen, bostäder per 1 000 inv (95 % KI)")
+fig.suptitle("Färdigställda bostäder: hopp vid 5 %-gränsen år för år (skuggat: färdigställanden från stödbeslut 2017-21)")
+fig.tight_layout(); fig.savefig(UT / "dynamik_upplatelseform.png", dpi=200)
+(UT / "resultat.md").write_text("\n".join(rapport) + "\n\n![](hopp_ar_for_ar.png)\n![](rd_fore_under.png)\n"
+                                "![](tathet.png)\n![](dynamik_upplatelseform.png)\n", encoding="utf-8")
