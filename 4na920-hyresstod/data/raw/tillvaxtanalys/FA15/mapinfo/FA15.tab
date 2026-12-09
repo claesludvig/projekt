@@ -1,0 +1,12 @@
+!table
+!version 300
+!charset Neutral
+
+Definition Table
+  Type NATIVE Charset "Neutral"
+  Fields 5
+    FA15kod Char (254) ;
+    FA15kod_nu Integer ;
+    FA15namn Char (254) ;
+    UR3 Char (254) ;
+    UR6 Char (254) ;
