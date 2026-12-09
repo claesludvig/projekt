@@ -1,29 +1,29 @@
 {
-  "fetched_at": "2026-12-09T06:02:12.337836+00:00",
+  "fetched_at": "2026-12-09T14:02:33.462388+00:00",
   "new_count": 5,
   "skipped": {
-    "seen": 38,
-    "offtopic": 156,
-    "old": 11
+    "seen": 41,
+    "offtopic": 158,
+    "old": 6
   },
-  "fetch_errors": 2,
+  "fetch_errors": 1,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 2,
+      "new": 1,
       "ok": true
     },
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 2,
+      "new": 1,
       "ok": true
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 0,
+      "new": 2,
       "ok": true
     },
     {
@@ -59,100 +59,97 @@
     {
       "name": "Riksdagen",
       "feed": "https://data.riksdagen.se/dokumentlista/?sok=regeringsbildning&sort=datum&sortorder=desc&utformat=rss",
-      "new": 0,
+      "new": 1,
       "ok": true
     }
   ],
   "articles": [
     {
-      "url": "https://www.svt.se/nyheter/inrikes/liberalerna-utesluter-tidigare-partiledaren-rensar-ut",
-      "title": "Liberalerna utesluter tidigare partiledaren: ”Rensar ut”",
-      "source": "SVT Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-08",
-      "author": "Daniel Ingmo",
+      "url": "https://www.svd.se/a/OyQ56l/ingvar-carlsson-far-sveriges-framsta-utmarkelse",
+      "title": "Ingvar Carlsson får Sveriges främsta utmärkelse",
+      "source": "SvD Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-09",
+      "author": "TT",
       "commentator": "",
-      "summary": "På 1990-talet var Maria Leissner partiledare för Folkpartiet. Nu har hon kastats ut från partiet. – Jag ser det som ett symboliskt beslut att rensa ut alla de gamla folkpartisterna, säger hon.",
-      "fulltext": "På 1990-talet var Maria Leissner partiledare för Folkpartiet.\n– Jag ser det som ett symboliskt beslut att rensa ut alla de gamla folkpartisterna, säger hon.\nDet har gått ett drygt halvsekel sedan Maria Leissner engagerade sig i Liberalerna, som på den tiden hette Folkpartiet.\nSedan dess har hon axlat några av de tyngsta posterna: på 80-talet som ordförande i ungdomsförbundet och på 90-talet som partiledare.\nNär SVT möter henne nu 30 år senare, har det gått ett knappt dygn sedan hon nåtts av beskedet att förbundsstyrelsen i Stockholms län har uteslutit henne ur Liberalerna.\n– Partiet har skilt sig från mig. Jag ser det som ett symboliskt beslut att rensa ut alla de gamla folkpartisterna. Vi som fortfarande tror på det som Folkpartiet alltid har varit. Det här är en politisk markering mer än något annat, säger hon.\nAnledningen till att Maria Leissner utesluts ur partiet är hennes agerande i samband med höstens val. Då stöttade hon öppet den tidigare partikamraten Birgitta Ohlsson som gått över till Centerpartiet.\n– Det fanns ingen annan kandidat som representerade vårt partiprogram än Birgitta Ohlsson, säger Leissner.\n– Jag har inte gjort det lättvindigt att jag har stöttat Birgitta. Men min lojalitet mot mina och mitt partis värderingar har varit större än mot mitt partis ledning.\nBakgrunden till stödet för Birgitta Ohlsson handlar framför allt om Liberalernas svängning i synen på Sverigedemokraterna. Men Leissner är också kritisk mot den toppstyrning hon ser i partiet.\nSVT har tagit del av yttrandet från Liberalernas etikkommitté. Där var slutsatsen att Leissners agerande inneburit en brist på lojalitet som ”allvarligt skadat förtroendet” för Leissner.\nAtt hon tidigare varit partiledare innebär också att hennes agerande får ett större genomslag som har en tyngre symbolisk betydelse som ”väsentligt överstiger vad som normalt gäller för enskilda medlemmar eller lokala företrädare” enligt gruppen.\nKan du förstå att man tycker att du har agerat illojalt med Liberalerna?\n– Jag förstår absolut argumenten. Men problemet är att vår partiledning är illojala mot partiets historiska uppdrag och fortfarande gällande partiprogram.\nPartisekreteraren Joar Forssell skriver i en kommentar till SVT om beslutet:\n”Efter en etikgranskning har Stockholmsförbundet beslutat att utesluta Maria Leissner, eftersom hon har kampanjat för ett annat parti under valrörelsen.”\nLeissner har nu sex veckor på sig att överklaga beslutet om uteslutning till partistyrelsen.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "summary": "Före detta statsministern Ingvar Carlsson tilldelas utmärkelsen Kungliga serafimerorden.",
+      "fulltext": "Före detta statsministern Ingvar Carlsson tilldelas utmärkelsen Kungliga serafimerorden.\nDet är Sveriges främsta utmärkelse och det blir första gången någon som inte är medlem av kungahuset får den.\nIngvar Carlsson tilldelas utmärkelsen för ”en livsgärning inom politik, samhällsliv och som statsminister under en för Sverige svår tid”, skriver kungahuset i ett pressmeddelande.\n2024 var första gången på 50 år som utmärkelsen delades ut till “exceptionella svenskar''. I år är det 23 personer som tar emot en av tre olika typer av riddarordnar.\nSångerskorna Lill Lindfors och Siw Malmkvist kan nu båda titulera sig kommendör av Vasaorden, förra nattklubbsdrottningen Alexandra Charles von Hofsten blir riddare av första klassen av Vasaorden och åklagaren Lisa dos Santos blir riddare av Nordstjärneorden.\nBland övriga mottagare finns författaren Maja Hagerman, som blir riddare av första klassen av Vasaorden, konstnären Marie-Louise Ekman, som blir kommendör av Vasaorden och grundaren av bokmässan i Göteborg, Bertil Falck, som även han blir kommendör av Vasaorden.\nUtdelningen äger rum vid en ordensceremoni på Kungliga slottet den 19 maj.",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "partiledar",
-        "Liberalerna"
+        "statsminister"
       ],
-      "first_seen": "2026-12-09T06:02:12.337836+00:00"
+      "first_seen": "2026-12-09T14:02:33.462388+00:00"
     },
     {
-      "url": "https://www.sverigesradio.se/artikel/9358709",
-      "title": "Maria Leissner: ”Har definitivt stöttat Birgitta Ohlsson”",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-08",
-      "author": "Ekot",
+      "url": "https://www.svd.se/a/JnJeW8/vad-var-mest-sokt-pa-i-sverige-2026",
+      "title": "Det googlade svenskarna under året",
+      "source": "SvD Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-09",
+      "author": "Martin Palmborg",
       "commentator": "",
-      "summary": "Maria Leissner, tidigare ledare för Folkpartiet, utesluts ur Liberalerna efter att under höstens val ha stöttat Birgitta Ohlsson, som gått till Centerpartiet. Liberalernas etikkommitté uppger för SVT att Leissner brustit i lojalitet. ”Jag har definitivt stöttat Birgitta Ohlsson i hennes kandidatur. För mig var Birgitta egentligen den enda kandidaten som jag känner mig trygg med skulle representera de värderingar som står i Liberalernas partiprogram,” säger Maria Leissner i Studio Ett. Ekot har sökt Liberalerna.",
-      "fulltext": "",
+      "summary": "Vad är hantaviruset, hur går det med regeringsbildningen och varför attackerar USA Venezuela?",
+      "fulltext": "Vad är hantaviruset, hur går det med regeringsbildningen och varför attackerar USA Venezuela? Under året har svenskarna sökt svar på en rad frågor, men det är sommarens fotbolls-VM som toppar Googles årslista.\nTrots Sveriges uttåg i sextondelsfinalen mot Frankrike toppar fotbolls-VM listan över årets mest trendande sökningar. Mästerskapet har också fått draghjälp av den norska succén – anfallsstjärnan Erling Haaland återfinns på andra plats på listan över årets trendande personer.\nPå andra plats letar sig vinter-OS i Italien in, där de svenska idrottarna tangerade medaljrekordet med totalt 18 medaljer. En av huvudpersonerna, guldhjälten Frida Karlsson, återfinns också på topplistan över personer.\nJobben som påverkas mest av AI: ”Går snabbt”",
       "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9358709'",
+      "fetch_error": "",
       "matched_terms": [
-        "Centerpartiet",
-        "Liberalerna"
+        "regeringsbildning"
       ],
-      "first_seen": "2026-12-09T06:02:12.337836+00:00"
+      "first_seen": "2026-12-09T14:02:33.462388+00:00"
     },
     {
-      "url": "https://www.sverigesradio.se/artikel/9358571",
-      "title": "Kristersson inspireras av Danmarks budgetmodell",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01juu1",
+      "title": "Utgiftsområde 4 Rättsväsendet",
+      "source": "Riksdagen",
+      "kind": "officiell",
+      "published": "2026-12-09",
+      "author": "riksdagsinformation@riksdagen.se",
+      "commentator": "",
+      "summary": "… Statens budget inom utgiftsområde 4 SD Alexander Christiansson SD , Adam Marttinen SD och Mats Hellhoff SD anför Efter valet gjorde det parlamentariska läget att regeringsbildningen drog ut på tiden. Till slut tillträdde emellertid en borgerlig regering sedan Sverigedemokraterna lagt ned sina röster och gått i full opposition. En konsekvens av den utdragna regeringsbildningen är att även 2026-12-09",
+      "fulltext": "Ett betänkande innehåller utskottens förslag till hur riksdagen ska besluta i olika ärenden. På den här sidan kan du följa ärendets gång och ta del av debatt och beslut.\nEtt betänkande innehåller utskottens förslag till hur riksdagen ska besluta i olika ärenden. På den här sidan kan du följa ärendets gång och ta del av debatt och beslut.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "regeringsbildning",
+        "Sverigedemokraterna"
+      ],
+      "first_seen": "2026-12-09T14:02:33.462388+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9359086",
+      "title": "Budgetdebatt i riksdagen: ”En slags terapeutisk genomgång”",
       "source": "Ekot, Sveriges Radio",
       "kind": "nyhet",
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "author": "Ekot",
       "commentator": "",
-      "summary": "Statsminister Ulf Kristersson vill inspireras av Danmarks budgetmodell för bättre samarbete med riksdagen. Modellen diskuterades när han och finansminister Elisabeth Svantesson besökte Danmark. Där bjuds alla partier in till inledande budgetförhandlingar, medan Sveriges budget ofta är färdigförhandlad när den presenteras. På frågan om Danmarks samarbetskultur går att överföra till Sverige medger Kristersson att förändringen inte sker över en natt.",
+      "summary": "Helgens förvirrade turer märktes av när budgeten för nästa år debatterades i riksdagen under onsdagen. Men debatten blev även slags terapeutisk genomgång av den långa regeringsbildningen, det enligt Helena Gissén, Ekots inrikespolitiska kommentator. ”Elisabeth Svantesson och Henrik Vinge skällde på de rödgröna och sa att de har lurat väljarna medan Mikael Damberg hävdade att Sverige har fått en regering som ingen röstat på, med en politik ingen förstår och ett regeringsunderlag ingen vill kännas vid”, säger Helena Gissén.",
       "fulltext": "",
       "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9358571'",
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9359086'",
       "matched_terms": [
-        "statsminister",
+        "regeringsbildning",
+        "regeringsunderlag"
+      ],
+      "first_seen": "2026-12-09T14:02:33.462388+00:00"
+    },
+    {
+      "url": "https://www.dn.se/sverige/tomas-ramberg-det-mesta-talar-trots-allt-for-en-stabil-regering",
+      "title": "Tomas Ramberg: Det mesta talar trots allt för en stabil regering",
+      "source": "DN Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-09",
+      "author": "Tomas Ramberg",
+      "commentator": "Tomas Ramberg",
+      "summary": "Ulf Kristerssons andra regering börjar sitt styre med en förvirrad budgetförhandling. Varningarna om en skakig färd verkade infrias redan från start. Men när röken lagt sig talar mycket för att den nya regeringen kan bli stabil och få brett stöd i riksdagen.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-09 15:01\nArtikelns ursprungsadress: https://www.dn.se/sverige/tomas-ramberg-det-mesta-talar-trots-allt-for-en-stabil-regering/\nUlf Kristerssons andra regering börjar sitt styre med en förvirrad budgetförhandling. Varningarna om en skakig färd verkade infrias redan från start.\nMen när röken lagt sig talar mycket för att den nya regeringen kan bli stabil och få brett stöd i riksdagen.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.\nUnika reportage och fördjupningar. 3 månader 9 kr, sedan 249 kr/mån. Ingen bindningstid.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
         "budgetförhandling"
       ],
-      "first_seen": "2026-12-09T06:02:12.337836+00:00"
-    },
-    {
-      "url": "https://www.dn.se/kultur/per-molander-centerpartiet-och-liberalerna-har-reducerats-till-zombiepartier",
-      "title": "Kulturdebatt. Per Molander: Centerpartiet och Liberalerna har reducerats till zombiepartier",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-08",
-      "author": "",
-      "commentator": "",
-      "summary": "De rödgröna kan inte hålla sams och borgerligheten paraderar högerut. Per Molander skriver en svensk vintersaga om marschen mot det politiska landskapets slukhål.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-09 07:01\nArtikelns ursprungsadress: https://www.dn.se/kultur/per-molander-centerpartiet-och-liberalerna-har-reducerats-till-zombiepartier/\nDe rödgröna kan inte hålla sams och borgerligheten paraderar högerut. Per Molander skriver en svensk vintersaga om marschen mot det politiska landskapets slukhål.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nHvarför är den goda dum, Hvarföre den kloka ond, Hvarföre är allt en trasa, frågade Almqvist för snart tvåhundra år sedan i ”Ormus och Ariman”, ungefär samtidigt som Heinrich Heine publicerade sin satiriska tyska vintersaga. Frågorna är relevanta för den majoritet av svenskar som hade velat se en annan riktning för Sverige under de kommande åren. Hur hamnade vi här? Och kan den goda göras klokare?\nDet vilar ett tragikomiskt drag över den svenska borgerlighetens ordnade parad högerut. Ebba Busch tog täten genom att luncha med SD våren 2019 och inspireras av den amerikanska högern. En del av partiets sympatisörer klev av.\nI Almedalen 2018 deklarerade Ulf Kristersson med emfas att det parti han ledde inte skulle regera med eller ens förhandla med SD. Några år senare hyllade han samma parti. En del av väljarna, främst kvinnor, lämnade partiet.\nLiberalerna förklarade 2022 att partiet aldrig skulle släppa fram en regering med SD, vilket inte desto mindre skedde i år. En stor del av partiets väljare har lämnat det.\nNyligen har så Elisabeth Thand Ringqvist fullbordat borgerlighetens marsch ner i det politiska landskapets slukhål. Hur många som lämnar partiet vet vi ännu inte.\nI det rödgröna blocket var utgångsläget trots valvinsten svårt. V angav tonläget genom att stödja en moderat talman, en kostsam signal. En talman kan genom uppläggning och tidtabell påverka regeringsbildningen. Efter utdragna förhandlingar presenterade Magdalena Andersson ett bud till V från S, MP och C med både organisatoriska och sakpolitiska förslag ( Expressen 22/11 ).\nEtt inre kabinett skulle skapas, där samtliga partiledare skulle ingå, och V skulle få två statssekreterarposter. Sakpolitiskt innehöll förslaget bland annat nej till marknadshyror, en tandvårdsreform, arbetstidsförkortning inom välfärdssektorn, stärkt sjuk- och aktivitetsersättning, arbetsförmedling i hela landet, höjd straffbarhetsålder och stopp för orimliga utvisningar.\nBudet avvisades av V med vändande post utan motförslag. Detta beslut torde av eftervärlden ses som ett av de mer absurda i Sveriges moderna politiska historia, eftersom det med SD:s redan avgivna erbjudande att avstå från ministerposter gjorde det lätt för C:s partiledning att vända sig åt höger.\nSocialdemokraternas misstag går längre tillbaka i tiden. Strategin inför valet 2022 var att utnyttja partiledarens höga förtroende och att skrämma med SD:s inflytande. Det misslyckades. Under mandatperioden har förtroendet för partiledaren stadigt sjunkit. S har också valt att i huvudsak stödja den av SD dikterade migrations- och kriminalpolitiken. Att då i 2026 års valrörelse än en gång bygga på partiledarens förtroende och att skrämma med SD:s inflytande är inte omdömesgillt. S har svarat att valprogrammet innehåller många sakpolitiska förslag, vilket är korrekt, men få människor läser valprogram.\nMP är det enda parti som kan få med beröm godkänt. Lugnt och sakligt har man drivit sina centrala frågor – miljö, omställning och jämlikhet. Omställningen, som inte bara handlar om klimatfrågan, kan bli en drivkraft för både industri och offentlig sektor, samtidigt som villkoret att den ska ske med bibehållen eller ökad jämlikhet är fullt möjligt att uppfylla.\nSå hur kan den goda bli klokare? Framför allt genom att ta egna initiativ och markera avstånd till den höger man konkurrerar med om makten. Strategin att lägga sig nära regeringspartierna har sannolikt varit ett försök att vinna tillbaka de tidigare S-sympatisörer som gått till SD eller något annat parti. Det är ett misstag, på flera sätt.\nFör det första har de som tagit steget högerut inte S som näst bästa parti (se Institutet för framtidsstudiers forskningsrapport ”Sverigedemokraternas väljare” från 2018). För det andra måste man fråga sig hur de väljare reagerar som har lämnat högern för S av det skälet att de inte tolererar SD:s politik. Strategin bidrar bara till att förflytta hela det politiska fältet högerut.\nEn central uppgift är att punktera några av de myter som har dominerat politiken i snart ett halvsekel. En sådan myt är att privat alltid är bättre än offentligt – effektivare, mer innovativt osv. Detta är fel i sak.\nPrivata skolor har i genomsnitt 2 procents bättre resultat än kommunala efter rensning för föräldrarnas utbildning och inkomst, men de har samtidigt omkring 10 procent mer resurser per elev, vilket ger en produktivitet som är 8 procent lägre. Statliga 7AP-fonden har sedan premiepensionssystemets start utvecklats dubbelt så bra som den genomsnittliga privata fonden. Offentligt finansierade och administrerade sjukvårdssystem inom OECD är effektivare är sina privata motsvarigheter (Molander, Eur J Health Econ 26, 1163-1173). Stora innovationer som elektriciteten, internet och exploateringen av rymden har i allt väsentligt varit statligt styrda projekt.\nFöreställningen att företagand e alltid är samhällsnyttigt är också den felaktig. Många företag är nyttiga, andra gör varken till eller från, och andra åter är skadliga eller direkt kriminella. Politiken att gynna företagandet – genom bred etableringsfrihet, sänkta kapitalkrav, gynnsam beskattning och avskaffat revisionskrav – har bidragit till att stärka den organiserade brottsligheten.\nEn annan livskraftig myt är att ojämlikhet är nödvändig och nyttig för den ekonomiska tillväxten. I själva verket är det motsatsen som gäller. Ju högre andel av den totala inkomsten som de tre-fyra lägsta inkomstskikten har av den totala inkomsten, desto högre är tillväxttakten i ekonomin (SOU 2020:46, § 5.4).\nDe båda myterna om privatiseringens fördelar och nyttan av ojämlikhet har snedvridit politiken under decennier, och här har en rödgrön opposition en viktig rensningsuppgift. Man kan börja med några av de områden som i regeringsformens 1:a kapitel pekas ut som så viktiga att det offentliga har ett ansvar – arbete, bostad, utbildning, omsorg och miljö.\nArbetsförmedlingen har privatiserats, trots att internationell forskning visar att den offentliga förmedlingen om något är mer effektiv. Erfarenheterna från privatiseringsförsöken här i Sverige är negativa.\nBostadspolitiken är i stort sett avvecklad och marknadshyror har införts bakvägen, samtidigt som alla de länder vi normalt jämför oss med har någon form av subventioner – produktionsstöd, socialt boende och liknande. En majoritet av Sveriges befolkning lever i dag i kommuner med bostadsbrist, och ”marknaden” kommer inte att eliminera den.\nPrivata skolor subventioneras , trots att de selekterar sina elever, driver betygsinflation och, som nämnts, har lägre produktivitet än de offentliga. Till bilden hör att skolor också bedriver myndighetsutövning, som tilldelning av studieplats och betygssättning, något som inte bör överlåtas åt vinstdrivande företag i konkurrens (Johansen & Molander, FT 2026/2).\nOmsorgen är ett av flera områden där brist på arbetskraft snarare än brist på pengar framstår som det stora problemet. Den av SD styrda migrationspolitiken förvärrar den bristen, till den grad att Svenskt Näringsliv har opponerat sig. Personer med utländsk bakgrund är en resurs, och utbildningsinsatserna för dem har varit otillräckliga.\nMiljökomplexet handlar om mycket mer än klimatet. I arbetslivet dödas omkring 50 personer per år, och flera tusen dör i förtid till följd av arbetsmiljön – långt fler än de utomstående som råkar skadas eller dödas i gatuvåldet. Klimatomställningen har sinkats av den föregående regeringens fixering vid kärnkraft och motstånd mot vindkraft. Annat miljöarbete har satts på undantag.\nPå infrastrukturområdet har statens roll förminskats. Järnvägsunderhållet är eftersatt. Postutdelningen bygger på en kostsam dubblering av system. Privatiseringen av elförsörjningen har gjort företag och hushåll utsatta för privata monopol och häftiga prisvariationer. Listan kan göras lång.\nDe här problemen har ett gemensamt ursprung: ett felaktigt gränssnitt mellan den privata och den offentliga sfären. Problemen kommer inte att lösas av en högerregering, som har som primära mål att krympa och urholka den offentliga sektorn och att sänka skatten. Ett återkommande mönster är att högerregeringar i sin iver att pressa ner skattekvoten ökar statsskulden, eftersom de inte lyckas sänka utgifterna i samma takt som de sänker skatteuttaget. Att låna till varaktigt ökade försvarsutgifter är felaktigt.\nDen andra myten – att ojämlikhet är nyttig – har lett högerregeringar att omfördela skatterna och försvaga den sociala försäkringen, i både fallen till nackdel för de lägre inkomstskikten. Som Finanspolitiska rådet har konstaterat (rapport 2024) är problemen på arbetsmarknaden inte en fråga om incitament utan om matchning, och botemedlet är utbildning.\nAtt en hög inkomstandel för de lägre inkomstskikten hänger ihop med en högre ekonomisk tillväxttakt har sin förklaring i utbildningssystemet. Det är gynnsamt för både ekonomin och samhället i stort att alla kan läsa, skriva och räkna bra. Men det förutsätter att skolan används för att garantera en hög lägstanivå på kunnandet och inte som i dag som ett instrument för medveten segregation.\nSammanfattningsvis saknas det inte problem som en rödgrön opposition kan ta sig an som ett gemensamt projekt att hantera.\nDen svenska demokratin lider av att partierna har allt sämre kontakt med sina väljare. De drivs som företag, som med intäkter från partistöd och andra källor söker rekrytera kunder på den politiska marknaden. Gapet mellan partierna och deras väljare är ibland iögonfallande. SOM-institutet har belagt att en stark majoritet av väljarna, inklusive högerpartiernas, sedan decennier är emot vinstdrivande företag inom välfärdssektorn. Det har inte hindrat dessa partier från att öka det privata inslaget. Ledande politiker belönas med poster i de koncerner de berett marken för.\nI den nu aktuella processen har C:s ledning lockat till sig mittenväljare som avvisat samarbete med SD för att sedan i praktiken inleda ett sådant samarbete. En bred majoritet av C:s väljare föredrog en regering med V framför en högerregering med stöd av SD ( SVT Indikator Opinion 14/10 ). V-ledningens oeftergivliga krav på ministerposter hade inte heller stöd hos deras egna väljare; en bred majoritet föredrog en S-ledd regering utan V framför en högerregering ( dito 12/11 ). Partiledningarnas lättsinniga attityd till sina egna väljare har nu lett till en regering som ligger mycket långt ifrån vad väljarkåren krävde.\nHeinrich Heine avslutar sin vintersaga med ett hot mot sin tyska överhet. För att ett sådant hot gentemot dagens svenska makthavare ska vara trovärdigt krävs flera år av tålmodigt arbete. Möjligen kan det uppstå ett genuint mittenparti ur spillrorna av de båda partier, C och L, som för några decennier sedan utgjorde en äkta mitt. Resten av de båda kommer säkert att hållas vid liv som de zombiepartier de nu har reducerat sig själva till. Men för att en ny rödgrön koalition ska nå framgång krävs också en grundlig bearbetning av förhållningssättet till både väljare och verkligheten i stort. Läs mer: Per Molander: Vänsterpartiet borde ta efter Sverigedemokraterna\nPer Molander: SD prickar in besvärande många av fascismens kännetecken\nTidigare generaldirektör, författare, senast till 'Politik för ett mänskligt samhälle' (Bokförlaget Atlas).\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nPer Molander: Vänsterpartiet borde ta efter Sverigedemokraterna\nPer Molander: SD prickar in besvärande många av fascismens kännetecken\nSusanne Nyström: Ebba Buschs nya linje spricker inifrån",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "Centerpartiet",
-        "Liberalerna"
-      ],
-      "first_seen": "2026-12-09T06:02:12.337836+00:00"
-    },
-    {
-      "url": "https://www.dn.se/sverige/liberalernas-tidigare-partiledare-maria-leissner-utesluts",
-      "title": "Liberalernas tidigare partiledare Maria Leissner utesluts",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-08",
-      "author": "Ida Palm Ekspong",
-      "commentator": "",
-      "summary": "Liberalerna utesluter den tidigare partiledaren Maria Leissner efter att hon agerat illojalt, rapporterar SVT Nyheter. Hon stöttade öppet C-politiker under valrörelsen efter att L öppnat upp för att sitta i regering med SD. – Jag ser det som ett symboliskt beslut att rensa ut alla de gamla folkpartisterna, säger hon till tv-kanalen.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-09 07:02\nArtikelns ursprungsadress: https://www.dn.se/sverige/liberalernas-tidigare-partiledare-maria-leissner-utesluts/\nLiberalerna utesluter den tidigare partiledaren Maria Leissner efter att hon agerat illojalt, rapporterar SVT Nyheter . Hon stöttade öppet C-politiker under valrörelsen efter att L öppnat upp för att sitta i regering med SD.\n– Jag ser det som ett symboliskt beslut att rensa ut alla de gamla folkpartisterna, säger hon till tv-kanalen.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nMaria Leissner var partiledare för Liberalerna mellan 1995 och 1997, då hette partiet Folkpartiet.\nNu utesluts hon ur det parti hon en gång ledde, efter 52 år som medlem. SVT har tagit del av yttrandet från L:s etikkommitté där det står att Leissner brustit i sin lojalitet vilket ”allvarligt skadat förtroendet” för den tidigare partiledaren.\nLiberalerna vill inte kommentera uteslutandet och hänvisar till partisekreteraren Joar Forssell kommentar till SVT Nyheter:\n”Efter en etikgranskning har Stockholmsförbundet beslutat att utesluta Maria Leissner, eftersom hon har kampanjat för ett annat parti under valrörelsen.”\nLeissner har sex veckor på sig att överklaga beslutet. Enligt en källa som är insatt i ärendet var inte förbundsstyrelsen i Stockholm enig i beslutet.\nUnder årets valrörelse stöttade Leissner öppet Birgitta Ohlsson som är företrädare för Centerpartiet. Birgitta Ohlsson är en tidigare L-politiker som engagerade sig i C efter att hennes tidigare parti öppnat upp för att sitta i regering med Sverigedemokraterna.\nMaria Leissner säger till SVT att hon ser uteslutandet som ett försök att rensa ut gamla folkpartister. Samtidigt säger hon sig förstå Liberalernas argument om att hon agerat illojalt och fortsätter:\n– Problemet är att vår partiledning är illojal mot partiets historiska uppdrag och fortfarande gällande partiprogram, säger hon.\nLeissner gjorde comeback inom politiken 2021 och kandiderade då till regionfullmäktige i Stockholm. Även då hade hon kritiserat ett eventuellt SD-samarbete på riksnivå. I mars i år drog Leissner tillbaka sin kandidatur till regionfullmäktige i Stockholm, ett resultat av partiets beslut om att kunna sitta i regering med SD. Hon uppmanade då alla med liberala värderingar att inte rösta på L, KD eller M för att ”aktivt motarbeta att ett parti med rötter i nazism ingår i regeringen”.\nDN har sökt Liberalernas nuvarande partiledare Simona Mohamsson.\n80-talet: Ordförande för Liberala ungdomsförbundet.\n90-talet: Riksdagsledamot för Folkpartiet och sedermera partiordförande under två år.\n2000-talet: Ambassadör i Guatemala, arbete med demokrati och mänskliga rättigheter i Irak och Indonesien, demokrati-ambassadör vid UD, ordförande för delegationen för romska frågor, generalsekreterare för Community of Democracies i Warszawa, Stockholmsbaserad ambassadör för Västafrika.\nLiberalernas ödesår inifrån: ”Vill ge långfingret till alla som inte trodde på oss”\nSå stor blir SD:s makt med en borgerlig regering\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nSå stor blir SD:s makt med en borgerlig regering\nLiberalernas ödesår inifrån: ”Vill ge långfingret till alla som inte trodde på oss”\nTidigare folkpartiledare redo för comeback i Stockholm",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "partiledar",
-        "Liberalerna"
-      ],
-      "first_seen": "2026-12-09T06:02:12.337836+00:00"
+      "first_seen": "2026-12-09T14:02:33.462388+00:00"
     }
   ]
 }
