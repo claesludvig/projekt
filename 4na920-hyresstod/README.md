@@ -37,3 +37,13 @@ Folkmängd 2025 finns inte i panelen: SCB har den i en annan tabell (BefolkningC
 - **Rättade fel i källorna:** Ljungby har kod 0751 i Tillväxtanalys PM men ska ha 0781. Stavfel i Boverkets lista:
   Stafanstorp, Säfe, Bengtfors och Robertfors.
 - Boverkets detaljrapport anger **1 466** beviljade ansökningar för hyresbostäder (3 046 inkomna).
+
+## Kontroller
+
+`python3 kontroll.py` kör två delar. Del A kontrollerar dataintegriteten, bland annat att kommunsummorna stämmer
+mot rikstotalen från SCB. Del B kontrollerar genomförbarheten: återskapar regeln, räknar urvalet nära gränsen,
+gör en enkel täthetsräkning och beräknar minsta upptäckbara effekt. Del B skattar inga effekter.
+
+Urvalet där tillväxtregeln avgör följer 7 § SFS 2016:881. Hela Stockholms, Göteborgs och Malmös FA-regioner
+uteslutna, liksom kommuner med fler än 75 000 invånare. Det ger 190 kommuner. Gränskommunerna i Stockholms
+FA-region (t.ex. Heby, Tierp, Flen) ligger i region 2 enligt 7 § 2 och hör inte till urvalet.
