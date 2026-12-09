@@ -47,3 +47,9 @@ gör en enkel täthetsräkning och beräknar minsta upptäckbara effekt. Del B s
 Urvalet där tillväxtregeln avgör följer 7 § SFS 2016:881. Hela Stockholms, Göteborgs och Malmös FA-regioner
 uteslutna, liksom kommuner med fler än 75 000 invånare. Det ger 190 kommuner. Gränskommunerna i Stockholms
 FA-region (t.ex. Heby, Tierp, Flen) ligger i region 2 enligt 7 § 2 och hör inte till urvalet.
+
+## Analys
+
+`python3 analys.py` kräver statsmodels, rdrobust, rddensity och matplotlib. Resultaten hamnar i `output/resultat.md`,
+figurerna i `output/*.png`, och analysdatan i `output/panel_spec1.csv` och `output/tvarsnitt_spec2.csv`.
+Analysen är gjord med AI-stöd (Claude) för bokprojektet.
