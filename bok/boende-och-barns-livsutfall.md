@@ -84,7 +84,7 @@ Myndigheterna placerade nyanlända flyktingar i kommuner i praktiken utan hänsy
   *Edin, P.-A., Fredriksson, P. & Åslund, O. (2003). "Ethnic Enclaves and the Economic Success of Immigrants – Evidence from a Natural Experiment." QJE 118(1): 329–357.* ([IFAU WP 2000:9](https://www.ifau.se/globalassets/pdf/se/to2000/wp00-9.pdf))
 - **Skolresultat:** En standardavvikelse fler högutbildade i det tilldelade området höjde grundskolebetyget med **0,9 percentilrang**. Det motsvarar ungefär en tiondel av betygsgapet mellan flyktingbarn och barn till inrikes födda. En hög andel utrikes födda i området verkar sänka betygen, medan fler landsmän höjer dem. Författarna kallar den delen av resultaten preliminär.
   *Åslund, O., Edin, P.-A., Fredriksson, P. & Grönqvist, H. (2011). "Peers, Neighborhoods, and Immigrant Student Achievement: Evidence from a Placement Policy." AEJ: Applied 3(2): 67–95.* Svensk version: *IFAU Rapport 2009:18.* ([IFAU WP 2009:20](https://www.ifau.se/globalassets/pdf/se/2009/wp09-20.pdf), [IFAU Rapport 2009:18](https://www.ifau.se/globalassets/pdf/se/2009/r09-18.pdf))
-- **Segregation och brott:** Grönqvist, Niknami & Robling studerar med samma design hur exponering för boendesegregation i barndomen påverkar pojkars brottslighet senare i livet. Studien är **inte publicerad ännu**. Den senaste versionen heter "Immigrant Concentration and Crime Trajectories" och har fått "reject and resubmit" i *J. Public Econ.* Jag har inte kunnat kontrollera effektstorlekarna. ([SOFI WP 2015:1](https://ideas.repec.org/p/hhs/sofiwp/2015_001.html))
+- **Segregation och brott:** Grönqvist, Niknami & Robling studerar med samma design hur exponering för boendesegregation i barndomen påverkar pojkars brottslighet senare i livet. Enligt SNS-rapporten (2023, s. 51) ökar placering i ett område med hög andel utrikes födda risken för kriminalitet. Studien är **inte publicerad ännu**. Den senaste versionen heter "Immigrant Concentration and Crime Trajectories" och har fått "reject and resubmit" i *J. Public Econ.* Jag har inte kunnat kontrollera effektstorlekarna. ([SOFI WP 2015:1](https://ideas.repec.org/p/hhs/sofiwp/2015_001.html))
 
 ### 3.2 Danmark: brottslighet i grannskapet
 - **Design:** Flyktingar placerades i bostadsområden 1986–98.
@@ -102,9 +102,62 @@ Myndigheterna placerade nyanlända flyktingar i kommuner i praktiken utan hänsy
   *Hedman, L., Manley, D., van Ham, M. & Östh, J. (2015). "Cumulative Exposure to Disadvantage and the Intergenerational Transmission of Neighbourhood Effects." Journal of Economic Geography 15(1): 195–215.*
 - **IFAU-rapporter på svenska:** *Bostadsområdets dynamik och effekter* (IFAU Rapport 2017:13), *Etnisk segregation i storstäderna* (Nordström Skans & Åslund, IFAU Rapport 2010:4) och *Skolsegregation och skolval* (IFAU Rapport 2015:05). ([2017:13](https://www.ifau.se/globalassets/pdf/se/2017/r-2017-13-bostadsomradets-dynamik-och-effekter.pdf))
 
-### 3.4 Svensk forskningsöversikt – SNS 2023
-- *Santavirta, T., Grönqvist, H. & Niknami, S. (2023). Bostadsområdets betydelse för brottslighet och barns möjligheter. SNS Forskningsrapport, Stockholm: SNS förlag.* Engelsk sammanfattning: "The Importance of Neighborhoods for Crime and Children's Life Outcomes". Rapporten kombinerar en forskningsöversikt med egna analyser av cirka 60 områden som polisen klassar som utsatta. Enligt sammanfattningen försämrar exponering för brott och skjutningar barns livschanser, och det finns stora socioekonomiska skillnader mellan utsatta och övriga områden.
-  **Detta är förmodligen den viktigaste svenska källan för boken.** SNS webbplats var inte nåbar härifrån, så jag har inte kunnat läsa rapporten. Läs den i original. ([PDF](https://snsse.cdn.triggerfish.cloud/uploads/2023/06/bostadsomradets-betydelse-for-brottslighet-och-barns-mojligheter.pdf), [Helsingfors universitet](https://researchportal.helsinki.fi/en/publications/bostadsomr%C3%A5dets-betydelse-f%C3%B6r-brottslighet-och-barns-m%C3%B6jligheter/))
+### 3.4 Svensk forskningsöversikt – SNS 2023 (genomläst)
+*Grönqvist, H., Niknami, S. & Santavirta, T. (2023). Bostadsområdets betydelse för brottslighet och barns möjligheter. SNS Forskningsrapport. Stockholm: SNS Förlag. ISBN 978-91-89754-14-0.* Rapporten ingår i SNS projekt "Brottslighet och samhälle". Manne Gerell granskade ett utkast. Sidnumren nedan avser den tryckta rapporten.
+
+**Rapportens egna beskrivande analyser (kap. 3).** Analysen görs på SAMS-nivå. Polisens lista över utsatta områden jämförs med övriga urbana områden och övriga landet.
+- **Antal områden på polisens lista (tabell 1, s. 22–23):**
+
+  | År | Utsatta | Riskområden | Särskilt utsatta |
+  |---|---|---|---|
+  | 2015 | 32 | 7 | 15 |
+  | 2021 | 28 | 14 | 19 |
+
+- **Ihållande utsatthet:** Skillnaderna i sysselsättning och inkomst mellan utsatta och andra områden är stora men har i stort sett **varit oförändrade 2010–2018**. Utsatta områden lider av "en mer eller mindre »permanent« utsatthet" (s. 9). Det går delvis emot mediebilden, där det ser ut som att utsattheten ökar.
+- **Sysselsättning:** Andelen i arbetsför ålder som inte förvärvsarbetar är 10–20 procentenheter högre i utsatta områden än i övriga urbana områden (s. 25).
+- **Inkomst:** Medianinkomsten från arbete är **mer än dubbelt så hög** i övriga urbana områden som i utsatta områden. Gapet har varit konstant 2010–18 (s. 25–26).
+- **Utrikes födda:** Andelen är drygt 60 procent i utsatta områden, drygt 20 procent i övriga urbana områden och knappt 20 procent i resten av landet (s. 26).
+- **Unga vuxna:** Andelen 16–30-åringar är drygt 6 procentenheter högre än i övriga urbana områden 2018 (s. 27).
+- **Anmälda brott, en överraskning:** Utsatta områden har **färre** anmälda brott per invånare än övriga urbana områden. Det beror bland annat på stadskärnornas stölder och snatterier och sannolikt på att färre anmäler brott där tilliten till polisen är låg (s. 29–30, 35).
+- **Utsatthet för brott:** Enligt Brås trygghetsundersökning NTU 2006–16 utsattes cirka **19 procent** av de boende i socialt utsatta områden för brott mot person, jämfört med cirka 12 procent i övriga urbana områden och i hela landet (s. 30).
+- **Otrygghet sen kväll:** Andelen som känner sig otrygg är **dubbelt så hög** i socialt utsatta områden (s. 31).
+- **Medier och stigma:** Data från GDELT visar att artiklarna om områdena på polisens lista ökar kraftigt varje gång listan publiceras, och att de "nästan uteslutande" har negativ ton. Google-sökningar på "utsatta områden" ligger i nivå med sökningar på "bästa restauranger" (s. 32–35). Författarna ser stigma som en potentiellt viktig mekanism.
+
+**Ett pedagogiskt exempel på selektion (tabell 2, s. 39).** Analysen gäller pojkar och flickor som vid 15 års ålder bor i de 10 procent av områdena som har högst andel med försörjningsstöd. Det svenska exemplet är användbart i boken:
+
+| Kontroller | Ökning i risken att begå brott 16–21 år |
+|---|---|
+| Inga | +53 % |
+| Föräldrars utbildning och inkomst | +28 % |
+| Dessutom andelen kriminella i området | +8 % (svagt signifikant) |
+
+Mer än halva sambandet försvinner alltså när man tar hänsyn till familjen.
+
+**Svenska resultat i översikten som inte fanns i mitt underlag:**
+- **Syskonkorrelationer:** Familjen betyder klart mer än området. I norska data är syskonkorrelationen tre gånger större än områdeskorrelationen (Raaum, Salvanes & Sørensen 2006, *Economic Journal* 116(508)). I Stockholm är områdeskorrelationen ännu lägre (Lindahl 2011, *J. Economic Inequality* 9(2)). För lagföring för brott förklarar området **upp till 13 procent** av syskonkorrelationen (Hederos Eriksson, Hjalmarsson, Lindquist & Sandberg 2016, *J. Population Economics* 29: 219–262).
+- **Segregation och brott (Grönqvist, Niknami & Robling 2015, SOFI WP 2015/1):** Barn som placerades i ett område med hög andel utrikes födda löpte **ökad risk för kriminalitet**. Rapporten anger inga effektstorlekar.
+- **Segregation och skola:** Böhlmark & Willén (2017, "Tipping and the Effect of Segregation", IFAU WP 2017:4) använder de nivåer där inrikes födda börjar flytta ut ("tipping points"). De finner negativa effekter på vissa skolutfall för både utrikes och inrikes födda elever, men inga signifikanta effekter på arbetsmarknaden längre fram. Tillsammans med Åslund m.fl. (2011) stärker det författarnas slutsats att "boendesegregation har negativa effekter på elevers studieresultat" (s. 51).
+- **Svenska syskonstudier med svagare resultat:** Sariaslan m.fl. (2013, *Int. J. Epidemiology* 42(4): 1057–1066) studerar hela befolkningen. Sambandet mellan områdets utsatthet och ungas våldsbrott och missbruk försvinner när man jämför syskon, men osäkerheten är stor. Brännström & Rojas (2012, *Housing Studies* 27(6): 729–747) finner att områdeseffekterna krymper med fler kontrollvariabler.
+- **Segregation och upplopp:** Malmberg, Andersson & Östh (2013, *Urban Geography* 34(7)) finner ett samband mellan segregation och bilbränder 2002–09.
+- **Skolor i utsatta områden** har högre lärartäthet men betydligt färre behöriga lärare och högre omsättning på lärare (Holmlund, Sjögren & Öckert 2019, bilaga 7 till LU 2019).
+- **Skjutningar** är tydligt koncentrerade till utsatta områden (Gerell 2022, "Var och när skjuts det?", *Ekonomisk Debatt* 50(4)). **Trafikbuller och luftföroreningar** är vanligare i utsatta områden (Eriksson m.fl. 2020, Region Stockholm).
+
+**Internationella studier i översikten som kompletterar mitt underlag:**
+- **Skjutningar i skolan (Texas 1992–2018):** Eleverna fick högre frånvaro, gick oftare om en årskurs, tog mer sällan gymnasieexamen och hade lägre sysselsättning och inkomster vid 24–26 års ålder (Cabral, Kim, Rossin-Slater, Schnell & Schwandt 2021, NBER WP 28311).
+- **Våld i grannskapet (Los Angeles):** Syskonjämförelser visar mer umgänge med kriminella jämnåriga och sämre kognitiva resultat (Aizer 2009). Effekten krymper när man jämför syskon.
+- **Gäng:** Polisens insatser mot gäng i Barcelona minskade brottsligheten i hela nätverken, och utbildning och hälsa i områdena förbättrades (Dominguez 2021, IEB WP 2021/03). När USA deporterade gängmedlemmar till El Salvador ökade gängbrottsligheten, morden och rekryteringen av barn i de områden som tog emot dem (Sviatschi 2022, *AER* 112(6)).
+- **Desegregering av skolor:** När skolbussningen upphörde i Charlotte-Mecklenburg fick elever i skolor med fler minoritetselever sämre provresultat, tog mer sällan examen och begick fler brott (Billings, Deming & Rockoff 2014, *QJE* 129(1)). När domstolarna avvecklade desegregeringen i USA ökade avhoppen bland afroamerikanska elever (Lutz 2011, *AEJ: Policy* 3(2)).
+- **Tvångsflytt:** Efter vulkanutbrottet på Västmannaöarna 1973 fick de som var under 25 år vid utbrottet högre inkomst och utbildning (Nakamura, Sigurdsson & Steinsson 2021/22, *REStud* 89(3)). Rivningar inom HOPE VI i hela USA gav däremot inga signifikanta arbetsmarknadseffekter för barnen (Haltiwanger m.fl. 2020, NBER WP 28157). Det är en viktig motbild till Chyn (2018).
+
+**Författarnas fyra förslag (s. 10–12, 55–57):**
+1. **Gör det lättare för familjer att byta bostadsområde.** Ett sätt är förtur i den kommunala bostadskön till mindre utsatta områden, kombinerad med rådgivning och flyttbidrag eller hyressubvention. Insatsen bör börja som ett **randomiserat försök** som forskare är med och planerar, och den kan riktas med hjälp av maskininlärning till de familjer där barnen har störst risk.
+2. **Gör breda satsningar på arbetsmarknad och skola** i utsatta områden, till exempel genom att flytta offentlig verksamhet dit. Det kan också motverka stigmatiseringen av områdena.
+3. **Öka närvaron av områdespoliser**, särskilt efter kontorstid.
+4. **Utvärdera mer och samla in mer data**, och låt forskare vara med från planeringsstadiet.
+
+**Huvudslutsats (s. 9–10):** "Att växa upp i områden som kännetecknas av att vara »utsatta« – i termer av svåra socioekonomiska förhållanden, hög segregation och hög brottslighet – ökar risken att barns livschanser påverkas negativt. Mycket tyder också på att det är möjligt att tolka detta samband som ett orsakssamband."
+
+**Att tänka på vid citering:** Rapportens beskrivning av Chyn (2018) på s. 46–47 är motsägelsefull. Den säger först "inga statistiskt signifikanta effekter" och sedan "stora förbättringar". Använd originalartikeln (avsnitt 2.3 ovan).
 
 ---
 
@@ -143,7 +196,7 @@ Myndigheterna placerade nyanlända flyktingar i kommuner i praktiken utan hänsy
   *Sharkey, P. (2010). "The Acute Effect of Local Homicides on Children's Cognitive Performance." PNAS 107(26): 11733–11738.* ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2900647))
 - **Kollektiv förmåga (*collective efficacy*):** Studien bygger på 8 782 boende i 343 områden i Chicago. Grannarnas tillit till varandra och vilja att ingripa var den starkaste enskilda prediktorn för våldsbrott, starkare än etnicitet och fattigdom. Områden med hög kollektiv förmåga hade cirka 40 procent lägre brottslighet. Koncentrerad fattigdom och hög omflyttning minskar den kollektiva förmågan.
   *Sampson, R. J., Raudenbush, S. W. & Earls, F. (1997). "Neighborhoods and Violent Crime: A Multilevel Study of Collective Efficacy." Science 277(5328): 918–924.*
-- **Sverige:** SVT har kartlagt att 16 procent av grundskoleleverna går i en skola där det skett minst en skjutning inom 500 meter de senaste tre åren ([SVT](https://www.svt.se/datajournalistik/skjutningar-nara-skolor/)). Svensk forskning om skjutningars effekter på skolresultat finns hittills främst som examensarbeten. Ett exempel är Stensson (2023, Göteborgs universitet), som studerar 1 811 skjutningar och nationella prov i matematik i årskurs 6 och finner negativa, relativt kortvariga effekter. Använd sådana studier försiktigt. SNS-rapporten (avsnitt 3.4) är den viktigaste svenska källan här.
+- **Sverige:** SVT har kartlagt att 16 procent av grundskoleleverna går i en skola där det skett minst en skjutning inom 500 meter de senaste tre åren ([SVT](https://www.svt.se/datajournalistik/skjutningar-nara-skolor/)). Svensk forskning om skjutningars effekter på skolresultat finns hittills främst som examensarbeten. Ett exempel är Stensson (2023, Göteborgs universitet), som studerar 1 811 skjutningar och nationella prov i matematik i årskurs 6 och finner negativa, relativt kortvariga effekter. Använd sådana studier försiktigt. Den bästa kausala evidensen om skjutningar kommer från Texas (Cabral m.fl. 2021, se avsnitt 3.4). Enligt SNS-rapporten är både utsattheten för brott mot person (19 mot 12 procent) och otryggheten (dubbelt så hög) klart större i socialt utsatta områden.
 
 ---
 
@@ -187,8 +240,9 @@ Effekterna är ofta **mycket lokala**, på kvarters- och trappuppgångsnivå och
 
 ## 9. Ej verifierat och förslag på fortsatt arbete
 
-- **SNS-rapporten 2023:** Jag har inte kunnat läsa den, eftersom webbplatsen inte var nåbar från den här miljön. Läs den i original. Den innehåller troligen svenska siffror om utsatta områden och skjutningar.
-- **Grönqvist, Niknami & Robling (segregation och brott):** Effektstorlekarna är okontrollerade och studien är opublicerad.
+- **SNS-rapporten 2023:** Genomläst (avsnitt 3.4). Siffrorna i rapportens diagram är avlästa från texten, inte från underliggande data.
+- **Grönqvist, Niknami & Robling (segregation och brott):** Effektens riktning är bekräftad via SNS-rapporten, men effektstorlekarna är okontrollerade och studien är opublicerad.
+- **Böhlmark & Willén (2017):** Den citeras här via SNS-rapporten. Kontrollera om studien har publicerats i en tidskrift sedan dess.
 - **Damm & Dustmann 2014:** Exakta effektstorlekar är inte kontrollerade. Läs tabellerna.
 - **Svenska studier av trångboddhet och skolresultat:** Jag har inte hittat någon med kausal design. Det kan vara en lucka värd att påpeka i boken.
 - **Möjliga tillägg:** luftföroreningar och buller kring bostaden, grönområden, Delegationen mot segregation (Delmos) och Boverkets underlag om barns boende.
