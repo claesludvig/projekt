@@ -1,17 +1,29 @@
-# Svensk politik och regeringsförhandlingarna — 2026-12-11
+# Svensk politik och regeringsförhandlingarna — 2026-12-12
 
-2 nya poster sedan förra utskicket (33 redan utskickade, 164 utanför ämnet).
+4 nya poster sedan förra utskicket (27 redan utskickade, 167 utanför ämnet).
 
 ## Rapportering
 
-### [Andersson ställer krav på Kristersson: ”En vecka på sig”](https://www.svt.se/nyheter/inrikes/andersson-staller-krav-pa-kristersson-en-vecka-pa-sig)
-SVT Nyheter · 2026-12-11 · Mathilda Ståhl
+### [DN Debatt. ”Thand Ringqvist ville aldrig få till ett rödgrönt samarbete”](https://www.dn.se/debatt/thand-ringqvist-ville-aldrig-fa-till-ett-rodgront-samarbete)
+DN Nyheter · 2026-12-11
 
-De skenande elpriserna har fått Socialdemokraternas partiledare Magdalena Andersson att sätta press på regeringen. Hon ställer nu flera krav på Ulf Kristerssons regering i ett inlägg på Instagram. ”Senast nästa fredag, före jul, ska regeringen ge besked om ett krispaket med åtgärderna”, står bland annat att läsa i inlägget.
+DN DEBATT. Centerpartiets förhandlare visade ingen vilja att nå en kompromiss­lösning för att kunna bilda en rödgrön regering. Det bekräftar bilden av att C-ledningen redan före valet bestämt sig för att byta sida och att allt bara var ett spel för att uppnå det, skriver bland andra vice V-ledaren Ida Gabrielsson i Vänsterpartiets förhandlingsgrupp.
 
-### [Busch om Israels nya regering: ”En omstart”](https://www.sverigesradio.se/artikel/9360900)
-Ekot, Sveriges Radio · 2026-12-11 · Ekot _(brödtext ej hämtad — endast ingress)_
+## Officiella besked
 
-Sveriges utrikesminister Ebba Busch välkomnar den nya regeringen i Israel som leds att Gadi Eisenkot. Hon ser regeringsskiftet som en omstart för relationen mellan Israel och Sverige, men framför allt mellan Israel och den europeiska unionen. ”Där en del av Eisencots tidigare uttalanden såklart ger hopp om en möjlig annan väg. Både för humanitärt bistånd och hjälp på Gaza, inte minst inför den här vintern. Men också de markeringar som han har gjort tidigare runt bosättarvåldet på bland annat Västbanken”, säger hon.
+### [Protokoll 2026/27:32 Fredagen den 11 december](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/protokoll/_he0932)
+Riksdagen · 2026-12-11 · riksdagsinformation@riksdagen.se
 
-_Genererat 2026-12-11T14:02:13.288259+00:00._
+… Avslutningsvis tänkte jag säga några ord om det budgetförslag som vi slutligen valt att stödja och den process som föregått detta. Sverigedemokraterna är de första att beklaga att vi haft en så utdragen och närmast farsartad regeringsbildning. Det har varit dåligt för Sverigebilden och dåligt för den svenska statens handlingskraft i en orolig tid. Från vår sida har vi försökt agera så konstruktivt som möjligt för att lösa upp de knutar som fanns. Den utdragna regeringsbildningen har också fått 2026-12-11
+
+### [Utgiftsområde 8 Migration](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01sfu4)
+Riksdagen · 2026-12-10 · riksdagsinformation@riksdagen.se
+
+… Självklart innehåller en sådan här budget både för lite och för mycket, sådant som inte borde vara där och sådant som borde vara där. Men med tanke på hur höstens regeringsbildning har sett ut har det inte varit möjligt och rimligt att förhandla fram någon totalbudget i nuläget. Det ser jag fram emot att vi kommer att kunna göra när det gäller framtida budgetar. Jag är ändå ganska förväntansfull i och med 2026-12-10
+
+### [Utgiftsområde 17 Kultur, medier, trossamfund och fritid](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01kru1)
+Riksdagen · 2026-12-10 · riksdagsinformation@riksdagen.se
+
+… Avslutningsvis tänkte jag säga några ord om det budgetförslag som vi slutligen valt att stödja och den process som föregått detta. Sverigedemokraterna är de första att beklaga att vi haft en så utdragen och närmast farsartad regeringsbildning. Det har varit dåligt för Sverigebilden och dåligt för den svenska statens handlingskraft i en orolig tid. Från vår sida har vi försökt agera så konstruktivt som möjligt för att lösa upp de knutar som fanns. Den utdragna regeringsbildningen har också fått 2026-12-10
+
+_Genererat 2026-12-12T06:02:12.541209+00:00._
