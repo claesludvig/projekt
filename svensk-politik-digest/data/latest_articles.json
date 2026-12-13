@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-13T06:02:22.646546+00:00",
-  "new_count": 2,
+  "fetched_at": "2026-12-13T14:02:13.168318+00:00",
+  "new_count": 0,
   "skipped": {
-    "seen": 30,
-    "offtopic": 166,
+    "seen": 31,
+    "offtopic": 167,
     "old": 12
   },
-  "fetch_errors": 1,
+  "fetch_errors": 0,
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -17,13 +17,13 @@
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
@@ -63,41 +63,5 @@
       "ok": true
     }
   ],
-  "articles": [
-    {
-      "url": "https://www.sverigesradio.se/artikel/9361551",
-      "title": "Belgiens premiärminister avgår efter regeringskris",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-12",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Belgiens premiärminister Bart de Wever avgår efter att ha misslyckats med att få ihop en budget, och det trots månader av förhandlingar. Premiärministern lämnade in regeringens avskedsansökan till kungen som godkände den men samtidigt bad regeringen sitta kvar som ett övergångsstyre. Det tog Bart de Wever sju månader att få till sin koalition som nu har fallit. Vad som ska hända nu är oklart, också frågan om det kan bli nyval hänger i luften.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9361551'",
-      "matched_terms": [
-        "regeringskris",
-        "koalition"
-      ],
-      "first_seen": "2026-12-13T06:02:22.646546+00:00"
-    },
-    {
-      "url": "https://www.dn.se/sverige/regeringsbildningen-anvands-i-rysk-propaganda",
-      "title": "Regeringsbildningen används i rysk propaganda",
-      "source": "DN Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-12",
-      "author": "Amanda Dahl",
-      "commentator": "",
-      "summary": "Den svenska utdragna regeringsbildningen har plockats upp i rysk propaganda riktad till den egna befolkningen. Där framställs Sverige som ett avskräckande exempel och ett bevis på att demokratin är ett skådespel. – Egentligen bryr de sig inte om Sverige, säger Per Enerud på Myndigheten för psykologiskt försvar.",
-      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-13 07:01\nArtikelns ursprungsadress: https://www.dn.se/sverige/regeringsbildningen-anvands-i-rysk-propaganda/\nDen svenska utdragna regeringsbildningen har plockats upp i rysk propaganda riktad till den egna befolkningen. Där framställs Sverige som ett avskräckande exempel och ett bevis på att demokratin är ett skådespel.\n– Egentligen bryr de sig inte om Sverige, säger Per Enerud på Myndigheten för psykologiskt försvar.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nI Rysslands förvrängda beskrivningar av regeringsbildningen framställs politiker som makthungriga, omoraliska och besatta av Ryssland. Demokratin målas upp som ett skämt.\nEtt möjligt regeringsskifte har kallats för ”ett skyltbyte”, ”en ny signatur på pappret” och ”ett nytt ansikte” på en identisk politik.\n”Det enda som lär förändras är vem som kommer att stå och med säkerhet hävda att just denna politik är väljarnas önskan, står det i ett av inläggen.\n– Det ligger helt i linje med hur det sett ut väldigt länge, det vill säga Ryssland vill identifiera demokratin i väst som ett skådespel som inte är värt att ta på allvar, säger Per Enerud på Myndigheten för psykologiskt försvar.\nDen ryskspråkiga propagandan riktar sig främst mot den egna befolkningen och sprids i ett stort nätverk av kanaler på plattformen Telegram. Där finns välkända profiler och kanaler med innehåll som efterliknar redaktionella nyheter. En kanal som skrivit mycket om Sverige är inriktad särskilt på de nordiska länderna. Den har ungefär 6 600 följare, men inlägg där delas vidare av andra med betydligt större följarbas.\n– I den ryska propagandan återkommer alltid tre budskap. Det handlar om eliten mot folket, idén om en nära förestående kollaps och vad vi kallat haha-ganda, där man förlöjligar och gör sig lustig över politiker, säger Per Enerud.\nNär Magdalena Andersson såg ut att bli statsminister beskrevs hon ironiskt som ”något av ett geni” i en stor rysk propagandakanal som påstod att hon bara fokuserar på att Ukraina ska bli EU-medlem, medan Sverige förfaller.\nNär Centerpartiet sedan svängde lyftes det beslutet, och den nya Kristerssonregeringens parlamentariska underläge, fram som ett bevis för att ingen och inget går att lita på.\nAtt bemöta kritik genom att peka på andra som man påstår är lika illa – så kallad whataboutism – har använts i Ryssland i åratal, säger Per Enerud.\n– Valfusk, korruption och mygel, sådant som finns exempel på i alla samhällen, lyfts fram som bevis på att alla är ljugande idioter. Läsaren ska känna sig lite smartare än alla andra, som inte går på charaden. Samtidigt blir man väldigt ensam och maktlös, vilket är hela syftet.\nUtredningen om misstänkt valfusk i Borlänge fick särskilt stort genomslag. Inlägg spreds av engelskspråkiga proryska kanaler och delades på språk som spanska, italienska, tjeckiska och serbiska, visar en genomgång som organisationen Alliance 4 Europe gjort för DN.\nMycket är identiskt med vad som spreds av den europeiska ytterhögern under samma tid. Men det finns ingen politisk samhörighet däremellan, säger Per Enerud.\n– Att Ryssland nu gärna låter som ytterhögern handlar bara om att man använder det som passar ens syfte. Under pandemin var det vaccinmotstånd man utnyttjade. I andra lägen är det vänsterretorik, säger han.\nHan understryker att Sverige är ointressant för ryska propagandister.\n– De skriver likadant om de flesta länder. Det handlar inte om Sverige, det handlar om det demokratiska systemet och det fria samhället – det är det som man är inriktad på.\nI Sverige är genomslaget för propagandan ganska litet, säger Per Enerud. Samtidigt, tillägger han, kan även en liten påverkan ha effekt.\n– Det är väl bara någon enstaka som går på sådant här, i Sverige. Men det finns de som gör det och i ett besvärligt parlamentariskt läge till exempel, så kanske det räcker att påverka några tusen för att påverka ett val.\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nMartin Ådahl (C): Jag tänker inte lämna partiet frivilligt\nBusch hoppas på vändning med Israels nya regering\nDN Debatt. ”Thand Ringqvist ville aldrig få till ett rödgrönt samarbete”",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "regeringsbildning"
-      ],
-      "first_seen": "2026-12-13T06:02:22.646546+00:00"
-    }
-  ]
+  "articles": []
 }
