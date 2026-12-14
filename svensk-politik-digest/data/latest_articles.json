@@ -1,29 +1,29 @@
 {
-  "fetched_at": "2026-12-14T06:02:13.732751+00:00",
-  "new_count": 0,
+  "fetched_at": "2026-12-14T14:02:20.215689+00:00",
+  "new_count": 5,
   "skipped": {
-    "seen": 29,
-    "offtopic": 169,
-    "old": 12
+    "seen": 31,
+    "offtopic": 165,
+    "old": 9
   },
-  "fetch_errors": 0,
+  "fetch_errors": 1,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Regeringen.se",
       "feed": "https://www.regeringen.se/Filter/RssFeed?filterType=Taxonomy&filterByType=FilterablePageBase&rootPageReference=0&displayLocal=true",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -63,5 +63,92 @@
       "ok": true
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "url": "https://www.svd.se/a/nLwg3J/talmannens-hustru-dod-hastigt-och-ovantat",
+      "title": "Talmannens hustru död: ”Hastigt och oväntat”",
+      "source": "SvD Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-14",
+      "author": "Jenny Nyman",
+      "commentator": "",
+      "summary": "Talmannens hustru Helena Norlén har dött efter en tids sjukdom, skriver riksdagen i ett…",
+      "fulltext": "Talmannens hustru Helena Norlén har dött efter en tids sjukdom, skriver riksdagen i ett pressmeddelande. Talmannen har sjukskrivits.\nHelena Norlén har ”hastigt och oväntat” gått bort, står det i pressmeddelandet på måndagen.\nHon blev 51 år. Paret gifte sig 2013 och har en son tillsammans.",
+      "paywall": true,
+      "fetch_error": "",
+      "matched_terms": [
+        "talman"
+      ],
+      "first_seen": "2026-12-14T14:02:20.215689+00:00"
+    },
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/talmannens-fru-ar-dod",
+      "title": "Talmannens fru Helena Norlén är död",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-14",
+      "author": "Hilda Taubert",
+      "commentator": "",
+      "summary": "Talmannen Andreas Norléns fru Helena Norlén har dött, skriver riksdagen på sin hemsida.",
+      "fulltext": "Talmannen Andreas Norléns fru Helena Norlén har dött, skriver riksdagen på sin hemsida.\nRiksdagen skriver att hon hastigt och oväntat gått bort efter en tids sjukdom. Talmannens presstjänst säger till SVT att Andreas Norlén är sjukskriven och inte kommer att företräda riksdagen och leda riksdagens arbete den närmaste tiden. Förste vice talman Johanna Haraldsson (S) kommer att utföra de uppgifter som talmannen annars skulle utfört, särskilt under perioden fram till jul. Helena Norlén arbetade som översättare, simultantolk och skribent.\nI sitt sommarprat 2025 berättade Andreas Norlén vilket stöd Helena var när han utsågs till talman och om deras gemensamma intresse för tomatodling. Han berättade även hur de förenades i sitt intresse för poesi under den första dejten i Nässjö 2010.\nStatsministern och kungen beklagar sorgen\n”Det är med stor sorg vi tagit emot den tragiska nyheten att Helena Norlén avlidit. Regeringens tankar är med talman Andreas Norlén och hans familj i denna svåra tid.”, skriver Ulf Kristersson på X . – Kungafamiljen har fått den mycket sorgliga och tragiska informationen och alla tankar går nu till Andreas Norlén med familj. Kungaparet har också skickat en privat kondoleans, de har ju träffat Helena vid många tillfällen under åren, säger hovets informationschef Margareta Thorgren. – Jag vill uttrycka mitt varma deltagande med anledning av talmannens hustrus bortgång. Jag har satt stort värde på alla de intressanta samtal jag haft förmånen att ha med Helena. Mina tankar går till talmannen och hans familj i denna svåra stund, säger Magdalena Andersson till SVT. Jimmie Åkesson skriver i ett inlägg på X : ”Mina tankar går till Andreas, deras familj och alla som stod Helena nära. Att förlora en älskad livskamrat är en oerhörd sorg.” – Jag blev bestört, och tänker förstås på talmannen, på hennes familj och vänner och är djupt berörd av det som har hänt, säger Nooshi Dadgostar till SVT.\n– Jag har träffat henne vid flera tillfällen, en fin person, en social person. Smart och intelligent, fortsätter hon. Helena Norlén blev 51 år.\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "talman"
+      ],
+      "first_seen": "2026-12-14T14:02:20.215689+00:00"
+    },
+    {
+      "url": "https://www.regeringen.se/artiklar/2026/12/ulf-kristersson-simona-mohamsson-niels-paarup-petersen-och-nike-orbrink-deltog-i-chanukkafirande",
+      "title": "Ulf Kristersson, Simona Mohamsson, Niels Paarup-Petersen och Nike Örbrink deltog i Chanukkafirande",
+      "source": "Regeringen.se",
+      "kind": "officiell",
+      "published": "2026-12-14",
+      "author": "Regeringskansliet",
+      "commentator": "",
+      "summary": "Tisdagen den 8 december deltog statsminister Ulf Kristersson, utbildningsminister Simona Mohamsson, kultur- och demokratiminister Niels Paarup-Petersen och barn- och idrottsminister Nike Örbrink vid ett Chanukkafirande på Norrmalmstorg i Stockholm.",
+      "fulltext": "Tisdagen den 8 december deltog statsminister Ulf Kristersson, utbildningsminister Simona Mohamsson, kultur- och demokratiminister Niels Paarup-Petersen och barn- och idrottsminister Nike Örbrink vid ett Chanukkafirande på Norrmalmstorg i Stockholm.\nI ett anförande vid Chanukkafirandet underströk statsministern att regeringen aldrig kommer att acceptera att svenska judar är, eller känner sig, otrygga i sitt eget land.\nDen judiska högtiden Chanukka är en åtta dagar lång ljusfest som firas i november eller december varje år till minne av återinvigningen av Jerusalems tempel år 164 före vår tideräkning. I år inleddes Chanukka på kvällen den 4 december.\nFirandet på Norrmalmstorg arrangerades av den judiska organisationen Chabad.\nDe nationella minoriteterna i Sverige är judar, romer, samer (som också är ett urfolk), sverigefinnar och tornedalingar. Riksdagen har också erkänt finska, jiddisch, meänkieli, romani chib och samiska som nationella minoritetsspråk i Sverige.\nSidan är uppmärkt med följande kategorier:\nPublicerad 03 februari 2026 · Regeringsuppdrag från Kulturdepartementet , Regeringen\nPublicerad 06 november 2025 · Kommittédirektiv , Rättsliga dokument från Kulturdepartementet , Regeringen\nPublicerad 15 juni 2025 · Regeringsuppdrag från Justitiedepartementet , Regeringen\nPublicerad 15 maj 2025 · Departementsserien och promemorior , Rättsliga dokument från Kulturdepartementet",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "statsminister"
+      ],
+      "first_seen": "2026-12-14T14:02:20.215689+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9362192",
+      "title": "EU hoppas tina upp relationen med Israel",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-14",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Efter regeringsskiftet i Israel hoppas EU på en nystart i den frostiga relationen. Flera medlemsländer som riktat hård kritik mot Israel andas nu försiktig optimism och EU:s utrikeschef Kaja Kallas ska resa dit för ett första möte efter att hon bojkottats av landets tidigare utrikesminister. ”Det kan leda till förändring i regionen, vi ser positiva tecken”, säger Kallas.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9362192'",
+      "matched_terms": [
+        "regeringsskifte"
+      ],
+      "first_seen": "2026-12-14T14:02:20.215689+00:00"
+    },
+    {
+      "url": "https://www.dn.se/sverige/talmannens-hustru-dod",
+      "title": "Talmannens hustru död",
+      "source": "DN Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-14",
+      "author": "Molly Hjort",
+      "commentator": "",
+      "summary": "Helena Norlén, hustru till riksdagens talman Andreas Norlén, har gått bort hastigt efter en tids sjukdom, skriver riksdagen i ett pressmeddelande. På sociala medier uttrycker partiledarna sina kondoleanser.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-14 15:01\nArtikelns ursprungsadress: https://www.dn.se/sverige/talmannens-hustru-dod/\nHelena Norlén, hustru till riksdagens talman Andreas Norlén, har gått bort hastigt efter en tids sjukdom, skriver riksdagen i ett pressmeddelande.\nPå sociala medier uttrycker partiledarna sina kondoleanser.\nDu vet väl att du kan skapa ett gratiskonto på DN? Som inloggad kan du ta del av flera smarta funktioner.\nAndreas Norlén kommer inte att företräda riksdagen utan sjukskrivs under den närmaste tiden. Johanna Haraldsson (S), första vice talman, ersätter talmannen till jul.\nAndreas Norlén och Helena Norlén gifte sig 2013 och fick tillsammans en son 2016. Till Expressen har Andreas Norlén berättat att han och hustrun träffades på nätet. Han beskrev henne som en lätt person att älska.\n– Hon är en väldigt smart, intelligent person som det är roligt att diskutera med. Vi pratar mycket och har mycket utbyte av varandras sällskap, synpunkter och åsikter. Jag tror att det är en ganska bra mix för att ett förhållande ska fungera, sade Norlén till Expressen .\nTillsammans har de gett ut boken ”Tomatdagboken” med fokus på deras gemensamma intresse och resa inom odling. De har över 100 olika tomatsorter hemma i trädgården i Norrköping.\nAv ”privata skäl” var talmannen frånvarande vid Nobelceremonin i torsdags.\n”Det är med stor sorg vi tagit emot den tragiska nyheten att Helena Norlén avlidit. Regeringens tankar är med talman Andreas Norlén och hans familj i denna svåra tid”, skriver statsminister Ulf Kristersson (M).\nKungaparet har nåtts av beskedet och uttrycker sina kondoleanser.\n– Det är ett mycket sorgligt besked. Alla tankar går nu till talmannen Andreas Norlén och hans familj. Kungaparet har skickat en privat kondoleans till Andreas Norlén, säger hovets informationschef Margareta Thorgren till Expressen .\n”Det är med sorg och bestörtning jag i dag har tagit emot beskedet om Helena Norléns bortgång. Mina tankar går till Andreas, deras familj och alla som stod Helena nära. Att förlora en älskad livskamrat är en oerhörd sorg. Jag vill på mina egna och Sverigedemokraternas vägnar framföra vårt djupaste deltagande i denna svåra stund.”\nMagdalena Andersson (S) visar sitt stöd på Instagram:\n”Jag vill uttrycka mitt varma deltagande med anledning av talmannens hustrus bortgång. Jag har satt stort värde på alla de intressanta samtal jag haft förmånen att ha med Helena. Mina tankar går till talmannen och hans familj i denna svåra stund.”\nⒸ Detta material är skyddat enligt lagen om upphovsrätt\nLedare: Regeringens nya rapport pressar Ulf Kristersson\nRegeringsbildningen används i rysk propaganda",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "talman",
+        "partiledar"
+      ],
+      "first_seen": "2026-12-14T14:02:20.215689+00:00"
+    }
+  ]
 }
