@@ -1,36 +1,37 @@
-# Svensk politik och regeringsförhandlingarna — 2026-12-14
+# Svensk politik och regeringsförhandlingarna — 2026-12-15
 
-5 nya poster sedan förra utskicket (31 redan utskickade, 165 utanför ämnet).
-
-## Analys och kommentar
-
-### [Talmannens hustru död: ”Hastigt och oväntat”](https://www.svd.se/a/nLwg3J/talmannens-hustru-dod-hastigt-och-ovantat)
-SvD Ledare · 2026-12-14 · Jenny Nyman _(betalvägg — endast ingress)_
-
-Talmannens hustru Helena Norlén har dött efter en tids sjukdom, skriver riksdagen i ett…
-
-## Rapportering
-
-### [Talmannens fru Helena Norlén är död](https://www.svt.se/nyheter/inrikes/talmannens-fru-ar-dod)
-SVT Nyheter · 2026-12-14 · Hilda Taubert
-
-Talmannen Andreas Norléns fru Helena Norlén har dött, skriver riksdagen på sin hemsida.
-
-### [EU hoppas tina upp relationen med Israel](https://www.sverigesradio.se/artikel/9362192)
-Ekot, Sveriges Radio · 2026-12-14 · Ekot _(brödtext ej hämtad — endast ingress)_
-
-Efter regeringsskiftet i Israel hoppas EU på en nystart i den frostiga relationen. Flera medlemsländer som riktat hård kritik mot Israel andas nu försiktig optimism och EU:s utrikeschef Kaja Kallas ska resa dit för ett första möte efter att hon bojkottats av landets tidigare utrikesminister. ”Det kan leda till förändring i regionen, vi ser positiva tecken”, säger Kallas.
-
-### [Talmannens hustru död](https://www.dn.se/sverige/talmannens-hustru-dod)
-DN Nyheter · 2026-12-14 · Molly Hjort
-
-Helena Norlén, hustru till riksdagens talman Andreas Norlén, har gått bort hastigt efter en tids sjukdom, skriver riksdagen i ett pressmeddelande. På sociala medier uttrycker partiledarna sina kondoleanser.
+6 nya poster sedan förra utskicket (24 redan utskickade, 173 utanför ämnet).
 
 ## Officiella besked
 
-### [Ulf Kristersson, Simona Mohamsson, Niels Paarup-Petersen och Nike Örbrink deltog i Chanukkafirande](https://www.regeringen.se/artiklar/2026/12/ulf-kristersson-simona-mohamsson-niels-paarup-petersen-och-nike-orbrink-deltog-i-chanukkafirande)
-Regeringen.se · 2026-12-14 · Regeringskansliet
+### [Protokoll 2026/27:33 Måndagen den 14 december](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/protokoll/_he0933)
+Riksdagen · 2026-12-14 · riksdagsinformation@riksdagen.se
 
-Tisdagen den 8 december deltog statsminister Ulf Kristersson, utbildningsminister Simona Mohamsson, kultur- och demokratiminister Niels Paarup-Petersen och barn- och idrottsminister Nike Örbrink vid ett Chanukkafirande på Norrmalmstorg i Stockholm.
+… Men vi har tagit ansvar när andra partier inte har klarat av att ta ansvar. Vi har haft en enormt lång regeringsbildning, där inga partier egentligen har tagit ansvar förutom Sverigedemokraterna, om jag ska vara helt ärlig. Ni hade gott om tid på er, men ni har inte tagit ansvar. Ni sa Ni kan lita på oss vi har en statsminister, och vi har ett samarbete. … 2026-12-14
 
-_Genererat 2026-12-14T14:02:20.215689+00:00._
+### [Utgiftsområde 5 Internationell samverkan](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01uu1)
+Riksdagen · 2026-12-10 · riksdagsinformation@riksdagen.se
+
+… Jag skulle inte beskriva den som en bosättarorganisation, och framför allt inte säga som ledamoten Johansson att det är en beväpnad bosättarorganisation. KKL Sverige har ingenting med något sådant att göra. Jag har följt regeringsbildningen – inte bara i Sverige utan också i Israel – väldigt noga. Det vi ser just nu är inte bara uttalanden från det nya israeliska styret utan även agerande. De har börjat riva utposterna som extrema bosättare har satt upp. … 2026-12-10
+
+### [Utgiftsområde 9 Hälsovård, sjukvård och social omsorg](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01sou1)
+Riksdagen · 2026-12-10 · riksdagsinformation@riksdagen.se
+
+… Men vi har tagit ansvar när andra partier inte har klarat av att ta ansvar. Vi har haft en enormt lång regeringsbildning, där inga partier egentligen har tagit ansvar förutom Sverigedemokraterna, om jag ska vara helt ärlig. Ni hade gott om tid på er, men ni har inte tagit ansvar. Ni sa: Ni kan lita på oss – vi har en statsminister, och vi har ett samarbete. … 2026-12-10
+
+### [Utgiftsområde 6 Försvar och samhällets krisberedskap](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01f%C3%B6u1)
+Riksdagen · 2026-12-10 · riksdagsinformation@riksdagen.se
+
+… Sedan blev det till slut så som vi hade varnat för och sett komma redan i valrörelsen, nämligen en socialdemokratisk implosion i regeringsbildningen. När vi lägger hösten till handlingarna är det viktigt att vi när vi diskuterar försvarsutskottets betänkande 1 i dag konstaterar vad vi är eniga om i det här landet. Det finns många som har en bild av tjafs, mygel och spel, och just därför är försvarspolitiken något att fästa stor uppmärksamhet vid. … 2026-12-10
+
+### [Utgiftsområde 18 Samhällsplanering, bostadsförsörjning och byggande samt konsumentpolitik](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01cu1)
+Riksdagen · 2026-12-10 · riksdagsinformation@riksdagen.se
+
+… Budgetuppgörelsen består av övergångsbudgeten med nödvändiga tillägg på cirka 3 miljarder kronor. Vårt bidrag i regeringsbildnings- och budgetprocessen har vi valt att kalla för vårt startpaket till regeringen. Vår ambition har varit att göra det som krävs för att skapa stabilitet och ta oss ur den minst sagt röriga och osäkra tid som varit ett faktum sedan valdagen. … 2026-12-10
+
+### [Utgiftsområde 23 Areella näringar, landsbygd och livsmedel](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01mju2)
+Riksdagen · 2026-12-10 · riksdagsinformation@riksdagen.se
+
+… Det går inte heller att vänta med att handla mat om gränserna tillfälligt skulle stängas. Fru talman! Jag vill åter tala om regeringsbildningen och budgeten för de areella näringarna. För oss i Centerpartiet är det oerhört centralt att man ska kunna skapa ett meningsfullt och bra liv, oavsett var i Sverige man bor. Vi vill se åtgärder för ökad makt och frihet på landsbygden. … 2026-12-10
+
+_Genererat 2026-12-15T06:02:16.970447+00:00._
