@@ -1027,16 +1027,16 @@
    "id": "nyhetsfloden",
    "beskrivning": "Nyhetsflödena (Google Nyheter)",
    "status": "ok",
-   "detalj": "senaste artikel för 1 dagar sedan",
-   "varde": 1.0
+   "detalj": "senaste artikel för 0 dagar sedan",
+   "varde": 0.0
   },
   {
    "grupp": "aktualitet",
    "id": "redaktionsfloden",
    "beskrivning": "Redaktionernas nyhetsflöden",
    "status": "ok",
-   "detalj": "17376 artiklar i 7 flöden",
-   "varde": 17376.0
+   "detalj": "17388 artiklar i 7 flöden",
+   "varde": 17388.0
   },
   {
    "grupp": "aktualitet",
@@ -1363,7 +1363,7 @@
    "id": "rader_riksdag_dokument",
    "beskrivning": "Tabell riksdag_dokument",
    "status": "ok",
-   "detalj": "7477 rader (förra 7451)",
+   "detalj": "7477 rader (förra 7477)",
    "varde": 7477.0
   },
   {
@@ -1371,7 +1371,7 @@
    "id": "rader_riksdag_beslut",
    "beskrivning": "Tabell riksdag_beslut",
    "status": "ok",
-   "detalj": "8309 rader (förra 8307)",
+   "detalj": "8309 rader (förra 8309)",
    "varde": 8309.0
   },
   {
@@ -1403,7 +1403,7 @@
    "id": "rader_riksdag_ledamot",
    "beskrivning": "Tabell riksdag_ledamot",
    "status": "ok",
-   "detalj": "4959 rader (förra 4950)",
+   "detalj": "4959 rader (förra 4959)",
    "varde": 4959.0
   },
   {
@@ -1427,8 +1427,8 @@
    "id": "rader_media_foljare",
    "beskrivning": "Tabell media_foljare",
    "status": "ok",
-   "detalj": "3586 rader (förra 3549)",
-   "varde": 3586.0
+   "detalj": "3621 rader (förra 3586)",
+   "varde": 3621.0
   },
   {
    "grupp": "volym",
@@ -1443,7 +1443,7 @@
    "id": "rader_media_omnamnanden",
    "beskrivning": "Tabell media_omnamnanden",
    "status": "ok",
-   "detalj": "728 rader (förra 672)",
+   "detalj": "728 rader (förra 728)",
    "varde": 728.0
   },
   {
@@ -1451,8 +1451,8 @@
    "id": "rader_media_google_nyheter",
    "beskrivning": "Tabell media_google_nyheter",
    "status": "ok",
-   "detalj": "1207 rader (förra 1199)",
-   "varde": 1207.0
+   "detalj": "1209 rader (förra 1207)",
+   "varde": 1209.0
   },
   {
    "grupp": "volym",
@@ -1539,7 +1539,7 @@
    "id": "rader_partier_politik",
    "beskrivning": "Tabell partier_politik",
    "status": "ok",
-   "detalj": "1042 rader (förra 1043)",
+   "detalj": "1042 rader (förra 1042)",
    "varde": 1042.0
   },
   {
@@ -1563,7 +1563,7 @@
    "id": "rader_lagesbild_serie",
    "beskrivning": "Tabell lagesbild_serie",
    "status": "ok",
-   "detalj": "2767 rader (förra 2763)",
+   "detalj": "2767 rader (förra 2767)",
    "varde": 2767.0
   },
   {
