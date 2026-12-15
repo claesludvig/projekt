@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-13",
+ "skapad": "2026-12-15",
  "status": "varning",
  "antal": {
   "ok": 207,
@@ -8,19 +8,11 @@
  "kontroller": [
   {
    "grupp": "aktualitet",
-   "id": "lage_pris_diesel",
-   "beskrivning": "Månadsserie: Diesel, prisförändring 12 mån (%)",
+   "id": "lage_pris_el",
+   "beskrivning": "Månadsserie: El, prisförändring 12 mån (%)",
    "status": "ok",
-   "detalj": "senaste 2026-10, 2 månader sedan",
-   "varde": 2.0
-  },
-  {
-   "grupp": "aktualitet",
-   "id": "lage_pris_bensin",
-   "beskrivning": "Månadsserie: Bensin, prisförändring 12 mån (%)",
-   "status": "ok",
-   "detalj": "senaste 2026-10, 2 månader sedan",
-   "varde": 2.0
+   "detalj": "senaste 2026-11, 1 månader sedan",
+   "varde": 1.0
   },
   {
    "grupp": "aktualitet",
@@ -56,6 +48,22 @@
   },
   {
    "grupp": "aktualitet",
+   "id": "lage_pris_bensin",
+   "beskrivning": "Månadsserie: Bensin, prisförändring 12 mån (%)",
+   "status": "ok",
+   "detalj": "senaste 2026-11, 1 månader sedan",
+   "varde": 1.0
+  },
+  {
+   "grupp": "aktualitet",
+   "id": "lage_pris_diesel",
+   "beskrivning": "Månadsserie: Diesel, prisförändring 12 mån (%)",
+   "status": "ok",
+   "detalj": "senaste 2026-11, 1 månader sedan",
+   "varde": 1.0
+  },
+  {
+   "grupp": "aktualitet",
    "id": "lage_styrranta",
    "beskrivning": "Månadsserie: Styrräntan (%)",
    "status": "ok",
@@ -67,16 +75,8 @@
    "id": "lage_kpif",
    "beskrivning": "Månadsserie: KPIF, 12-månadersförändring (%)",
    "status": "ok",
-   "detalj": "senaste 2026-10, 2 månader sedan",
-   "varde": 2.0
-  },
-  {
-   "grupp": "aktualitet",
-   "id": "lage_pris_el",
-   "beskrivning": "Månadsserie: El, prisförändring 12 mån (%)",
-   "status": "ok",
-   "detalj": "senaste 2026-10, 2 månader sedan",
-   "varde": 2.0
+   "detalj": "senaste 2026-11, 1 månader sedan",
+   "varde": 1.0
   },
   {
    "grupp": "aktualitet",
@@ -1027,16 +1027,16 @@
    "id": "nyhetsfloden",
    "beskrivning": "Nyhetsflödena (Google Nyheter)",
    "status": "ok",
-   "detalj": "senaste artikel för 0 dagar sedan",
-   "varde": 0.0
+   "detalj": "senaste artikel för 1 dagar sedan",
+   "varde": 1.0
   },
   {
    "grupp": "aktualitet",
    "id": "redaktionsfloden",
    "beskrivning": "Redaktionernas nyhetsflöden",
    "status": "ok",
-   "detalj": "17166 artiklar i 7 flöden",
-   "varde": 17166.0
+   "detalj": "17376 artiklar i 7 flöden",
+   "varde": 17376.0
   },
   {
    "grupp": "aktualitet",
@@ -1051,8 +1051,8 @@
    "id": "riksdag_dokument",
    "beskrivning": "Riksdagens dokument",
    "status": "ok",
-   "detalj": "senaste dokument 2026-12-07, 6 dagar sedan",
-   "varde": 6.0
+   "detalj": "senaste dokument 2026-12-10, 5 dagar sedan",
+   "varde": 5.0
   },
   {
    "grupp": "volym",
@@ -1363,16 +1363,16 @@
    "id": "rader_riksdag_dokument",
    "beskrivning": "Tabell riksdag_dokument",
    "status": "ok",
-   "detalj": "7451 rader (förra 7451)",
-   "varde": 7451.0
+   "detalj": "7477 rader (förra 7451)",
+   "varde": 7477.0
   },
   {
    "grupp": "volym",
    "id": "rader_riksdag_beslut",
    "beskrivning": "Tabell riksdag_beslut",
    "status": "ok",
-   "detalj": "8307 rader (förra 8307)",
-   "varde": 8307.0
+   "detalj": "8309 rader (förra 8307)",
+   "varde": 8309.0
   },
   {
    "grupp": "volym",
@@ -1403,8 +1403,8 @@
    "id": "rader_riksdag_ledamot",
    "beskrivning": "Tabell riksdag_ledamot",
    "status": "ok",
-   "detalj": "4950 rader (förra 4950)",
-   "varde": 4950.0
+   "detalj": "4959 rader (förra 4950)",
+   "varde": 4959.0
   },
   {
    "grupp": "volym",
@@ -1427,8 +1427,8 @@
    "id": "rader_media_foljare",
    "beskrivning": "Tabell media_foljare",
    "status": "ok",
-   "detalj": "3549 rader (förra 3509)",
-   "varde": 3549.0
+   "detalj": "3586 rader (förra 3549)",
+   "varde": 3586.0
   },
   {
    "grupp": "volym",
@@ -1443,16 +1443,16 @@
    "id": "rader_media_omnamnanden",
    "beskrivning": "Tabell media_omnamnanden",
    "status": "ok",
-   "detalj": "672 rader (förra 672)",
-   "varde": 672.0
+   "detalj": "728 rader (förra 672)",
+   "varde": 728.0
   },
   {
    "grupp": "volym",
    "id": "rader_media_google_nyheter",
    "beskrivning": "Tabell media_google_nyheter",
    "status": "ok",
-   "detalj": "1199 rader (förra 1191)",
-   "varde": 1199.0
+   "detalj": "1207 rader (förra 1199)",
+   "varde": 1207.0
   },
   {
    "grupp": "volym",
@@ -1539,8 +1539,8 @@
    "id": "rader_partier_politik",
    "beskrivning": "Tabell partier_politik",
    "status": "ok",
-   "detalj": "1043 rader (förra 1043)",
-   "varde": 1043.0
+   "detalj": "1042 rader (förra 1043)",
+   "varde": 1042.0
   },
   {
    "grupp": "volym",
@@ -1563,8 +1563,8 @@
    "id": "rader_lagesbild_serie",
    "beskrivning": "Tabell lagesbild_serie",
    "status": "ok",
-   "detalj": "2763 rader (förra 2763)",
-   "varde": 2763.0
+   "detalj": "2767 rader (förra 2763)",
+   "varde": 2767.0
   },
   {
    "grupp": "volym",
@@ -1643,7 +1643,7 @@
    "id": "voteringar_349",
    "beskrivning": "Varje votering räknar alla 349 ledamöter",
    "status": "ok",
-   "detalj": "100.0 % av 8307 voteringar har 340–349 röster inklusive frånvaro",
+   "detalj": "100.0 % av 8309 voteringar har 340–349 röster inklusive frånvaro",
    "varde": 100.0
   },
   {
