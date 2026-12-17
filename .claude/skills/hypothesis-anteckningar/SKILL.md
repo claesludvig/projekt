@@ -17,7 +17,7 @@ Skriptet `scripts/hypo.py` (endast standardbiblioteket) gör alla anrop.
 - Token läses från `HYPOTHESIS_TOKEN` om den finns, annars förväntas miljöns nätverksproxy
   lägga in den (nätverkshemlighet för `api.hypothes.is`, Authorization: Bearer).
 - Testa först: `python3 .claude/skills/hypothesis-anteckningar/scripts/hypo.py profil`.
-  Ger det 401/403: be om nyckeln med `request_credential` (host `api.hypothes.is`) –
+  Obs: utan giltig token ger `profil` inget fel, bara `"userid": null`. Ger det `null` eller 401/403: be om nyckeln med `request_credential` (host `api.hypothes.is`) –
   be aldrig Ludvig klistra in den i chatten. Har han laddat upp en fil med nyckeln:
   `export HYPOTHESIS_TOKEN=$(tr -d '\n ' < <fil>)` i samma kommando.
 - Skriv **aldrig** token i repot, i commit-meddelanden eller i svaret.
