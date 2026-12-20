@@ -1,23 +1,23 @@
 {
-  "fetched_at": "2026-12-19T14:07:39.248293+00:00",
-  "new_count": 0,
+  "fetched_at": "2026-12-20T06:07:14.038964+00:00",
+  "new_count": 4,
   "skipped": {
-    "seen": 39,
-    "offtopic": 164,
+    "seen": 34,
+    "offtopic": 165,
     "old": 7
   },
-  "fetch_errors": 0,
+  "fetch_errors": 1,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 0,
+      "new": 2,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -63,5 +63,76 @@
       "ok": true
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/sd-och-v-banade-vag-for-centerpartiets-aterkomst-till-borgerligheten",
+      "title": "”SD och V banade väg för Centerpartiets återkomst till borgerligheten”",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-20",
+      "author": "Elisabeth Marmorstein",
+      "commentator": "Elisabeth Marmorstein",
+      "summary": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad. Men ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten. Två partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.",
+      "fulltext": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad.\nMen ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten.\nTvå partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.\nI ”Jakten på Makten” skildras den långa vägen mot kollaps på den rödgröna sidan. Låsningen mellan C och V, journalisternas jakt på nya besked och Socialdemokraternas växande panik när de insåg att regeringsmakten var på väg att glida dem ur händerna.\nParallellt men i skymundan arbetade M, KD och L för att få till en regering ur riksdagens ”icke-socialistiska majoritet”. Här var det inget drama, inga ultimativa krav i offentligheten, inga utspel i affekt mot tilltänkta partners och framför allt – inga läckor.\nDe sakpolitiska fyrparti-samtalen började när Elisabeth Thand Ringqvist (C) hade sonderingsuppdraget. Och då hade M och KD redan haft flera bilaterala möten med C där det enda som läckte ut var bastumötet mellan Thand Ringqvist och Ebba Busch (KD).\nSamtidigt var de på det klara med att de avgörande pusselbitarna ägdes av andra.\nDen ena var Vänsterpartiets orubbliga krav på ministerposter. Utan det hade C inte kunnat byta sida. Den andra och minst lika centrala var Jimmie Åkessons (SD) erbjudande om att släppa fram en borgerlig fyrpartiregering utan avtal eller sakpolitiska krav. Det ritade om spelplanen och gjorde det möjligt för Thand Ringqvist att glänta på högerdörren – trots SD.\nOch med den efterföljande tävlingen om bästa ”totalpaket” kunde ett sidbyte fullbordas som få såg framför sig före valet. Men det kom med ett pris. Partiet är djupt splittrat och väljarstödet har halverats sedan valet.\nV och SD däremot, de kan beskåda det hela med viss belåtenhet. Självklart hade de hellre haft ministerposter i en rödgrön respektive blågul regering. Men när det inte var möjligt, ja då lagade de efter läge och höll siktet inställt på sina långsiktiga mål.\nFör V handlar det om att slippa C och bygga ett tätare och mer slagkraftigt rödgrönt samarbete i opposition.\nFör SD om att slippa sorteras in i ett borgerligt block, behålla sin särart och försöka göra mesta möjliga av sin vågmästarposition.\nBåda har ambitionen att växa på Socialdemokraternas bekostnad. Hur de ska lyckas med det står skrivet i stjärnorna men en lärdom från den långa regeringsbildningshösten är att den politiska makten inte alltid avgörs av vilken sida som får flest röster. Utan av de som lyckas definiera alternativen.\nÅkesson inför valet av Kristersson: ”Det var lite tanken”\nElisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”\nSlutsatserna är journalistens egna. SVT:s medarbetare agerar inte i något politiskt parti-, företags- eller intresseorganisations intresse. Det är förenligt med SVT:s sändningstillstånd §4 att ”kommentera och belysa händelser och skeenden”.\nÖppnar direkt för regerings-exit: ”Måste utvärdera”\nSkämtar om att fälla Kristersson – minuter före voteringen\nSSU:s valanalys klar: S ”fegade ur” i valrörelsen",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "Centerpartiet",
+        "Socialdemokraterna"
+      ],
+      "first_seen": "2026-12-20T06:07:14.038964+00:00"
+    },
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/akesson-infor-valet-av-kristersson-det-var-lite-tanken",
+      "title": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-20",
+      "author": "Mari Forssblad, Filip Brusman",
+      "commentator": "",
+      "summary": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt. När SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör. – Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ”Jakten på makten”.",
+      "fulltext": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt.\nNär SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör.\n– Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ” Jakten på makten ”.\nRegeringsfrågan såg länge ut att vara omöjlig att lösa efter höstens val – men till slut gick det.\nNär Sverigedemokraterna i början av november meddelade att partiet var redo att släppa kravet på ministerposter började det röra på sig.\nBeskedet utgjorde starten på en kedja av händelser som till slut ledde fram till att Centerpartiet ställde sig bakom Ulf Kristersson som statsminister.\nEtt av Jimmie Åkessons krav för att tolerera Kristersson som statsminister var att det skulle bli en borgerlig fyrpartiregering.\nÅkesson förklarade det som den ”mest framkomliga vägen” som samtidigt skulle göra SD till en ”stark vågmästare” i riksdagen.\nOch när brickorna senare föll på plats verkade Jimmie Åkesson mycket nöjd med utfallet.\n– Det var väl lite tanken med att öppna upp för det här, att det då skulle bli så här. Det får jag väl säga, säger Jimmie Åkesson i ” Jakten på makten ”.\nFackliga debattören: Börja samarbeta med SD i sakfrågor\nAndersson ställer krav på Kristersson: ”En vecka på sig”\nVäljarna: Centerpartiet sviker sina löften\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.\nSD och V banade väg för Centerpartiets återkomst till borgerligheten\nÖppnar direkt för regerings-exit: ”Måste utvärdera”\nSSU:s valanalys klar: S ”fegade ur” i valrörelsen",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "statsminister",
+        "Sverigedemokraterna"
+      ],
+      "first_seen": "2026-12-20T06:07:14.038964+00:00"
+    },
+    {
+      "url": "https://www.svd.se/a/JnELdJ/centerkvinnorna-okar-stor-andel-man-som-anslutit",
+      "title": "Han lämnade partiet – blev en centerkvinna",
+      "source": "SvD Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-19",
+      "author": "Isaac Turner",
+      "commentator": "",
+      "summary": "Centerkvinnorna fick över 50 nya medlemmar bara några dygn efter regeringsbildningen.",
+      "fulltext": "Centerkvinnorna fick över 50 nya medlemmar bara några dygn efter regeringsbildningen. De allra flesta är män med topproller lokalt – som har lämnat Centerpartiet. ”En tydlig markering mot fel beslut”, säger Henrik Juhlin.\nNästan hälften av Centerpartiets väljare tycker det var fel beslut av partiet att alliera sig med Ulf Kristersson och högersidan. Samtidigt har opinionsstödet halverats sen valet.\nMen även en stor del politiker är missnöjda och har varit tydliga med att beslutet är fel, bland annat Martin Ådahl som uteslöts som förhandlare när han sa nej.\nCentern ned mot riksdagsspärren i ny mätning\nThand Ringqvist om väljarflykten: Det var väntat",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "regeringsbildning"
+      ],
+      "first_seen": "2026-12-20T06:07:14.038964+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9366475",
+      "title": "Oppositionen i Estland vill riva upp fängelseavtalet med Sverige",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-19",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Avtalet mellan Estland och Sverige om att låta den svenska kriminalvården hyra hundratals fängelseplatser i den estniska staden Tartu får skarp kritik från landets opposition. Riskerna överväger fördelarna, sa den tidigare justitieministern Andres Anvelt när frågan togs upp i en het debatt i estnisk public service. Även den konservativa oppositionspolitikern Loone Ots var kritisk. Hennes parti har lovat att helt riva upp avtalet om deras koalition vinner valet i mars 2027. Något som i nuläget ser högst troligt ut enligt opinionssiffrorna. Men den sittande estniska justitieministern Liisa Pakosta försvarar avtalet. Enligt henne är riskerna små och de ekonomiska vinsterna stora.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9366475'",
+      "matched_terms": [
+        "koalition"
+      ],
+      "first_seen": "2026-12-20T06:07:14.038964+00:00"
+    }
+  ]
 }
