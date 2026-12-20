@@ -1,23 +1,23 @@
 {
-  "fetched_at": "2026-12-20T06:07:14.038964+00:00",
-  "new_count": 4,
+  "fetched_at": "2026-12-20T14:07:19.249379+00:00",
+  "new_count": 2,
   "skipped": {
-    "seen": 34,
+    "seen": 36,
     "offtopic": 165,
     "old": 7
   },
-  "fetch_errors": 1,
+  "fetch_errors": 0,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 2,
+      "new": 0,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Regeringen.se",
       "feed": "https://www.regeringen.se/Filter/RssFeed?filterType=Taxonomy&filterByType=FilterablePageBase&rootPageReference=0&displayLocal=true",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -65,74 +65,38 @@
   ],
   "articles": [
     {
-      "url": "https://www.svt.se/nyheter/inrikes/sd-och-v-banade-vag-for-centerpartiets-aterkomst-till-borgerligheten",
-      "title": "”SD och V banade väg för Centerpartiets återkomst till borgerligheten”",
-      "source": "SVT Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-20",
-      "author": "Elisabeth Marmorstein",
-      "commentator": "Elisabeth Marmorstein",
-      "summary": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad. Men ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten. Två partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.",
-      "fulltext": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad.\nMen ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten.\nTvå partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.\nI ”Jakten på Makten” skildras den långa vägen mot kollaps på den rödgröna sidan. Låsningen mellan C och V, journalisternas jakt på nya besked och Socialdemokraternas växande panik när de insåg att regeringsmakten var på väg att glida dem ur händerna.\nParallellt men i skymundan arbetade M, KD och L för att få till en regering ur riksdagens ”icke-socialistiska majoritet”. Här var det inget drama, inga ultimativa krav i offentligheten, inga utspel i affekt mot tilltänkta partners och framför allt – inga läckor.\nDe sakpolitiska fyrparti-samtalen började när Elisabeth Thand Ringqvist (C) hade sonderingsuppdraget. Och då hade M och KD redan haft flera bilaterala möten med C där det enda som läckte ut var bastumötet mellan Thand Ringqvist och Ebba Busch (KD).\nSamtidigt var de på det klara med att de avgörande pusselbitarna ägdes av andra.\nDen ena var Vänsterpartiets orubbliga krav på ministerposter. Utan det hade C inte kunnat byta sida. Den andra och minst lika centrala var Jimmie Åkessons (SD) erbjudande om att släppa fram en borgerlig fyrpartiregering utan avtal eller sakpolitiska krav. Det ritade om spelplanen och gjorde det möjligt för Thand Ringqvist att glänta på högerdörren – trots SD.\nOch med den efterföljande tävlingen om bästa ”totalpaket” kunde ett sidbyte fullbordas som få såg framför sig före valet. Men det kom med ett pris. Partiet är djupt splittrat och väljarstödet har halverats sedan valet.\nV och SD däremot, de kan beskåda det hela med viss belåtenhet. Självklart hade de hellre haft ministerposter i en rödgrön respektive blågul regering. Men när det inte var möjligt, ja då lagade de efter läge och höll siktet inställt på sina långsiktiga mål.\nFör V handlar det om att slippa C och bygga ett tätare och mer slagkraftigt rödgrönt samarbete i opposition.\nFör SD om att slippa sorteras in i ett borgerligt block, behålla sin särart och försöka göra mesta möjliga av sin vågmästarposition.\nBåda har ambitionen att växa på Socialdemokraternas bekostnad. Hur de ska lyckas med det står skrivet i stjärnorna men en lärdom från den långa regeringsbildningshösten är att den politiska makten inte alltid avgörs av vilken sida som får flest röster. Utan av de som lyckas definiera alternativen.\nÅkesson inför valet av Kristersson: ”Det var lite tanken”\nElisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”\nSlutsatserna är journalistens egna. SVT:s medarbetare agerar inte i något politiskt parti-, företags- eller intresseorganisations intresse. Det är förenligt med SVT:s sändningstillstånd §4 att ”kommentera och belysa händelser och skeenden”.\nÖppnar direkt för regerings-exit: ”Måste utvärdera”\nSkämtar om att fälla Kristersson – minuter före voteringen\nSSU:s valanalys klar: S ”fegade ur” i valrörelsen",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "Centerpartiet",
-        "Socialdemokraterna"
-      ],
-      "first_seen": "2026-12-20T06:07:14.038964+00:00"
-    },
-    {
-      "url": "https://www.svt.se/nyheter/inrikes/akesson-infor-valet-av-kristersson-det-var-lite-tanken",
-      "title": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
-      "source": "SVT Nyheter",
-      "kind": "nyhet",
-      "published": "2026-12-20",
-      "author": "Mari Forssblad, Filip Brusman",
-      "commentator": "",
-      "summary": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt. När SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör. – Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ”Jakten på makten”.",
-      "fulltext": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt.\nNär SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör.\n– Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ” Jakten på makten ”.\nRegeringsfrågan såg länge ut att vara omöjlig att lösa efter höstens val – men till slut gick det.\nNär Sverigedemokraterna i början av november meddelade att partiet var redo att släppa kravet på ministerposter började det röra på sig.\nBeskedet utgjorde starten på en kedja av händelser som till slut ledde fram till att Centerpartiet ställde sig bakom Ulf Kristersson som statsminister.\nEtt av Jimmie Åkessons krav för att tolerera Kristersson som statsminister var att det skulle bli en borgerlig fyrpartiregering.\nÅkesson förklarade det som den ”mest framkomliga vägen” som samtidigt skulle göra SD till en ”stark vågmästare” i riksdagen.\nOch när brickorna senare föll på plats verkade Jimmie Åkesson mycket nöjd med utfallet.\n– Det var väl lite tanken med att öppna upp för det här, att det då skulle bli så här. Det får jag väl säga, säger Jimmie Åkesson i ” Jakten på makten ”.\nFackliga debattören: Börja samarbeta med SD i sakfrågor\nAndersson ställer krav på Kristersson: ”En vecka på sig”\nVäljarna: Centerpartiet sviker sina löften\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.\nSD och V banade väg för Centerpartiets återkomst till borgerligheten\nÖppnar direkt för regerings-exit: ”Måste utvärdera”\nSSU:s valanalys klar: S ”fegade ur” i valrörelsen",
-      "paywall": false,
-      "fetch_error": "",
-      "matched_terms": [
-        "statsminister",
-        "Sverigedemokraterna"
-      ],
-      "first_seen": "2026-12-20T06:07:14.038964+00:00"
-    },
-    {
-      "url": "https://www.svd.se/a/JnELdJ/centerkvinnorna-okar-stor-andel-man-som-anslutit",
-      "title": "Han lämnade partiet – blev en centerkvinna",
+      "url": "https://www.svd.se/a/0v4b6E/aldreomsorgen-fokus-i-ulf-kristerssons-jultal",
+      "title": "Äldreomsorgen fokus i Kristerssons jultal",
       "source": "SvD Ledare",
       "kind": "kommentar",
-      "published": "2026-12-19",
-      "author": "Isaac Turner",
+      "published": "2026-12-20",
+      "author": "Manne Berggren Wiklund",
       "commentator": "",
-      "summary": "Centerkvinnorna fick över 50 nya medlemmar bara några dygn efter regeringsbildningen.",
-      "fulltext": "Centerkvinnorna fick över 50 nya medlemmar bara några dygn efter regeringsbildningen. De allra flesta är män med topproller lokalt – som har lämnat Centerpartiet. ”En tydlig markering mot fel beslut”, säger Henrik Juhlin.\nNästan hälften av Centerpartiets väljare tycker det var fel beslut av partiet att alliera sig med Ulf Kristersson och högersidan. Samtidigt har opinionsstödet halverats sen valet.\nMen även en stor del politiker är missnöjda och har varit tydliga med att beslutet är fel, bland annat Martin Ådahl som uteslöts som förhandlare när han sa nej.\nCentern ned mot riksdagsspärren i ny mätning\nThand Ringqvist om väljarflykten: Det var väntat",
+      "summary": "Statsminister Ulf Kristersson höll i dag sitt jultal. Han pratade om ett nytt kapitel för Sverige…",
+      "fulltext": "Statsminister Ulf Kristersson höll i dag sitt jultal. Han pratade om ett nytt kapitel för Sverige – och lade tyngden på välfärden.\nUlf Kristerssons jultal tog avstamp i Ukraina. Bomber faller varje natt, hybridattacker riktas mot länder i Europa. Internationellt är det en svår tid, säger statsministern. Samtidigt som Sverige har blivit tryggare.\n– Vårt samhälle är verkligen inte perfekt. Men mycket går åt rätt håll.\nHan nämner gängkriminaliteten och inflationen som exempel. Att Sverige fått en ny regering och att den fortsatt kommer att sätta säkerheten i centrum.\nSverige är nu med i Nato, rustar försvaret och fortsätter stödja Ukraina.\n– Tack vare mycket av det som har gjorts de senaste fyra åren kan vi nu lyfta blicken från det allra mest akuta. Och fokusera även på tillväxt och välfärd, säger Ulf Kristersson.\nHan beskriver det som ”ett nytt kapitel i berättelsen om Sverige”.\nUtöver säkerheten är det den nya regeringens två övergripande prioriteringar, menar statsministern.\nHan säger att det finns en stark uppslutning bakom vår nordiska välfärdsmodell och att den ska värnas och utvecklas.\nKristersson pekar på de utmaningar som följer med att svenskarna lever längre samtidigt som allt färre barn föds.\nDe äldre och äldreomsorgen är frågan som han särskilt lägger vikten vid i jultalet.\n– Därför vill jag redan idag säga, att under de kommande åren så tänker den nya regeringen göra väldigt mycket för att se till att vi får en äldreomsorg i världsklass för Sveriges allt fler äldre. Det är en av våra viktigaste välfärdsfrågor, säger Kristersson.\n– Och ska vi lyckas med det – en trygg välfärd i livets alla skeden – så måste den svenska ekonomin bli starkare. Så att vi har råd med det samhälle som vi alla vill ha.\nKristersson säger att han kommer att söka breda samarbeten för detta i riksdagen. Och att han tror att Sverige tjänar på att ”samlas när vi kan enas”.\nStatsministern avslutar sitt jultal med en uppmaning om att skänka en ”tacksamhetens tanke” till alla ”vardagshjältar” som ska jobba över julen. Han nämner undersköterskor, busschaufförer, poliser och det svenska luftvärnsförband som över jul är posterade i Polen.\n– Jag tänker inte minst på alla er i just äldreomsorgen. Ert arbete betyder otroligt mycket, både för dem som ni hjälper och för alla deras anhöriga. Tack för era insatser, säger Kristersson.\n– Och allra sist. Visa lite extra omtanke om den som inte har familj eller vänner att fira jul med. Om vi alla sprider värme i kylan, så gör vi alla också en insats för Sverige.\nHan lämnade partiet – blev en centerkvinna\nKristersson vald: Kommer inte bli som Tidö",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "regeringsbildning"
+        "statsminister"
       ],
-      "first_seen": "2026-12-20T06:07:14.038964+00:00"
+      "first_seen": "2026-12-20T14:07:19.249379+00:00"
     },
     {
-      "url": "https://www.sverigesradio.se/artikel/9366475",
-      "title": "Oppositionen i Estland vill riva upp fängelseavtalet med Sverige",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-19",
-      "author": "Ekot",
+      "url": "https://www.regeringen.se/tal/2026/12/tal-statsministerns-jultal",
+      "title": "Statsministerns jultal",
+      "source": "Regeringen.se",
+      "kind": "officiell",
+      "published": "2026-12-20",
+      "author": "Regeringskansliet",
       "commentator": "",
-      "summary": "Avtalet mellan Estland och Sverige om att låta den svenska kriminalvården hyra hundratals fängelseplatser i den estniska staden Tartu får skarp kritik från landets opposition. Riskerna överväger fördelarna, sa den tidigare justitieministern Andres Anvelt när frågan togs upp i en het debatt i estnisk public service. Även den konservativa oppositionspolitikern Loone Ots var kritisk. Hennes parti har lovat att helt riva upp avtalet om deras koalition vinner valet i mars 2027. Något som i nuläget ser högst troligt ut enligt opinionssiffrorna. Men den sittande estniska justitieministern Liisa Pakosta försvarar avtalet. Enligt henne är riskerna små och de ekonomiska vinsterna stora.",
-      "fulltext": "",
+      "summary": "Statsminister Ulf Kristerssons jultal på Harpsund den 20 december 2026. Det talade ordet gäller.",
+      "fulltext": "Statsminister Ulf Kristerssons jultal på Harpsund den 20 december 2026. Det talade ordet gäller.\nVi går mot jul och nyår – medan 2026 går mot sitt slut.\nDet har varit ett händelserikt år. Och vi lever i en orolig omvärld.\nDe ryska bomberna fortsätter falla över Ukraina nästan varje natt. Ständigt nya hybridattacker mot länder i Europa. Internationellt är det en svår tid.\nSamtidigt har Sverige blivit ett tryggare land.\nGängbrottslighetens dödliga våld har minskat med över 70 procent. De öppna drogscenerna blir allt färre. Tryggheten börjar återvända till svenska gator och torg.\nVårt samhälle är verkligen inte perfekt. Men mycket går åt rätt håll.\nSverige har den lägsta inflationen i hela EU. Och bättre tillväxt än de flesta andra europeiska länder.\nFler får nu vård i tid, när vårdköerna har kapats med 40 procent.\nOch när kriget i Mellanöstern än en gång driver upp svenska el- och bränslepriser, så är det extra viktigt att fortsätta förbättra marginalerna för vanliga familjer.\nEfter en intensiv valrörelse sa svenska folket sitt i september.\nMånga tycker nog att hösten sen blev lång och konstig – med alla sonderingar, förhandlingar, och statsministeromröstningar.\nMen efter 82 dagar fick Sverige till slut en ny regering.\nOch jag är stolt över att leda den. En regering för stabilitet och förnyelse.\nEn regering som vill samarbeta i riksdagen för att göra det bästa för Sverige.\nEn samarbetsregering som vet vad den vill men som också har ett öppet sinne och en vilja att lyssna på andra. En regering som vill få saker gjorda.\nNu inleds alltså en ny mandatperiod och ett nytt kapitel i berättelsen om Sverige.\nSamarbetsregeringen har tre övergripande prioriteringar: Säkerhet. Tillväxt. Och välfärd.\nVi fortsätter ha svensk säkerhet i centrum för allting vi gör. Det gäller säkerhetspolitiken med Nato-medlemskapet, det gäller upprustningen av det svenska försvaret och det gäller vårt stöd till Ukraina. För det är frågor på liv och död, även för Sverige.\nMen tack vare mycket av det som har gjorts de senaste fyra åren, kan vi nu också lyfta blicken från det allra mest akuta, och fokusera även på tillväxt och välfärd.\nDet finns en stark uppslutning bakom vår nordiska välfärdsmodell.\nAtt värna och utveckla den är en förutsättning för att Sverige ska kunna vara ett land där unga människor vill sätta bo och bilda familj, se sina barn växa upp och så småningom själva kunna åldras med värdighet.\nVi är bättre på det här än många andra länder, men nu påverkas välfärden av de stora demografiska förändringarna:\nSverige har de lägsta födelsetalen någonsin – samtidigt som vi glädjande nog lever allt längre.\nMånga fler får dessutom vara friska och aktiva långt upp i åren.\nNyligen firade vi årets Nobelpristagare. Deras medelålder var 77 år - och i princip alla är fortfarande verksamma på sina viktiga områden. Det är erfarenhet.\nAtt kunna se fram emot en aktiv och värdig ålderdom – där man fortsätter ha makten över sitt eget liv – är precis lika viktigt som att Sverige ska vara ett riktigt bra land för barn att växa upp i.\nDärför vill jag redan idag säga, att under de kommande åren så tänker den nya regeringen göra väldigt mycket för att se till att vi får en äldreomsorg i världsklass för Sveriges allt fler äldre. Det är en av våra viktigaste välfärdsfrågor.\nOch ska vi lyckas med det – en trygg välfärd i livets alla skeden – så måste den svenska ekonomin bli starkare. Så vi har råd med det samhälle som vi alla vill ha. Det är därför den nya regeringen kommer fokusera på både tillväxt och välfärd. De hör ihop.\nFör allt det här kommer vi söka breda samarbeten i riksdagen.\nJag tror att Sverige vinner på att vi samlas när vi kan enas.\nJulen är för många av oss en efterlängtad paus, som följer på en lång höst med hårt arbete.\nFör andra fortsätter jobbet tvärtom som vanligt.\nJag tänker inte minst på alla er i just äldreomsorgen. Ert arbete betyder otroligt mycket, både för dem som ni hjälper och för alla deras anhöriga. Tack för era insatser!\nJulen är ju en högtid för familjen – men också en tid att tänka på andra och ta hand om varandra.\nSkänk därför en tacksamhetens tanke till alla de undersköterskor, busschaufförer, poliser och andra vardagshjältar som får Sverige att fungera – även över helgerna.\nOch tänk på vårt luftvärnsförband från Halmstad som kommer fira sin jul i Polen, för att skydda Europa från angrepp. Jag hade själv förmånen att besöka dem häromdagen.\nAllra sist: visa lite extra omtanke om den som inte har familj eller vänner att fira jul med. Om vi alla sprider värme i kylan, så gör vi alla också en insats för Sverige.\nMed de orden vill jag önska alla en riktigt god jul och ett gott nytt år!\nStatsministerns Jultal 2026: Bild och video\nHär kan du ladda ner talet i sin helhet, eller hämta bilder eller klipp från talet för redaktionell användning.\nJultalet sändes live on tape. Du kan se sändningen i efterhand på regeringen.se eller på Regeringskansliets Youtubekanal.\nSidan är uppmärkt med följande kategorier:\nPublicerad 18 december 2026 · Pressmeddelande från Anna Tenje , Statsrådsberedningen\nPublicerad 18 december 2026 · Artikel från Niels Paarup-Petersen , Kulturdepartementet\nPublicerad 18 december 2026 · Pressmeddelande , Webb-tv från Ulf Kristersson , Statsrådsberedningen\nPublicerad 18 december 2026 · Rapport från Klimat- och näringslivsdepartementet , Landsbygds- och infrastrukturdepartementet",
       "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9366475'",
+      "fetch_error": "",
       "matched_terms": [
-        "koalition"
+        "statsminister"
       ],
-      "first_seen": "2026-12-20T06:07:14.038964+00:00"
+      "first_seen": "2026-12-20T14:07:19.249379+00:00"
     }
   ]
 }
