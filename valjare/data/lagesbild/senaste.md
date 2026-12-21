@@ -1,6 +1,6 @@
-# Lägesbild vecka 51 2026
+# Lägesbild vecka 52 2026
 
-Skapad 2026-12-20 ur Polisens, SCB:s och Riksbankens senaste siffror. Statusen jämför den senaste förändringen med seriens egen historik; den säger inte varför något har hänt och inte om det är bra eller dåligt.
+Skapad 2026-12-21 ur Polisens, SCB:s och Riksbankens senaste siffror. Statusen jämför den senaste förändringen med seriens egen historik; den säger inte varför något har hänt och inte om det är bra eller dåligt.
 
 ## Ovanlig utveckling
 
@@ -23,4 +23,4 @@ Skapad 2026-12-20 ur Polisens, SCB:s och Riksbankens senaste siffror. Statusen j
 - **Beviljade uppehållstillstånd, anknytning**: Augusti 2026: 1 780. Senaste tolv månaderna: 25 442 (året innan 24 953). De tre senaste månaderna: −10 % mot samma månader i fjol. _Källa: Migrationsverket._
 - **Beviljade uppehållstillstånd, arbete**: Augusti 2026: 1 981. Senaste tolv månaderna: 23 847 (året innan 23 894). De tre senaste månaderna: +11 % mot samma månader i fjol. _Källa: Migrationsverket._
 - **Beviljade uppehållstillstånd, studier**: Augusti 2026: 1 555. Senaste tolv månaderna: 16 002 (året innan 15 972). De tre senaste månaderna: −7 % mot samma månader i fjol. _Källa: Migrationsverket._
-- **Arbetslöshet 15–74 år, säsongrensad (AKU, %)**: Oktober 2026: 8,2 %. −1,2 procentenheter mot ett år tidigare. _Källa: SCB TAB6387._
+- **Arbetslöshet 15–74 år, säsongrensad (AKU, %)**: November 2026: 8,6 %. −0,4 procentenheter mot ett år tidigare. _Källa: SCB TAB6387._
