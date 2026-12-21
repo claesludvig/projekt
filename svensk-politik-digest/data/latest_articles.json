@@ -1,29 +1,29 @@
 {
-  "fetched_at": "2026-12-20T14:07:19.249379+00:00",
-  "new_count": 2,
+  "fetched_at": "2026-12-21T14:07:40.621894+00:00",
+  "new_count": 7,
   "skipped": {
-    "seen": 36,
+    "seen": 32,
     "offtopic": 165,
-    "old": 7
+    "old": 6
   },
-  "fetch_errors": 0,
+  "fetch_errors": 1,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 0,
+      "new": 4,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
       "name": "DN Nyheter",
       "feed": "https://www.dn.se/nyheter/politik/rss/",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
@@ -53,50 +53,143 @@
     {
       "name": "Regeringen.se",
       "feed": "https://www.regeringen.se/Filter/RssFeed?filterType=Taxonomy&filterByType=FilterablePageBase&rootPageReference=0&displayLocal=true",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
       "name": "Riksdagen",
       "feed": "https://data.riksdagen.se/dokumentlista/?sok=regeringsbildning&sort=datum&sortorder=desc&utformat=rss",
-      "new": 0,
+      "new": 1,
       "ok": true
     }
   ],
   "articles": [
     {
-      "url": "https://www.svd.se/a/0v4b6E/aldreomsorgen-fokus-i-ulf-kristerssons-jultal",
-      "title": "Äldreomsorgen fokus i Kristerssons jultal",
-      "source": "SvD Ledare",
-      "kind": "kommentar",
-      "published": "2026-12-20",
-      "author": "Manne Berggren Wiklund",
+      "url": "https://www.svt.se/nyheter/inrikes/akesson-darfor-svangde-sd-om-kravet-pa-ministerposter",
+      "title": "Åkesson: Därför svängde SD om kravet på ministerposter",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-21",
+      "author": "Mari Forssblad, Filip Brusman",
       "commentator": "",
-      "summary": "Statsminister Ulf Kristersson höll i dag sitt jultal. Han pratade om ett nytt kapitel för Sverige…",
-      "fulltext": "Statsminister Ulf Kristersson höll i dag sitt jultal. Han pratade om ett nytt kapitel för Sverige – och lade tyngden på välfärden.\nUlf Kristerssons jultal tog avstamp i Ukraina. Bomber faller varje natt, hybridattacker riktas mot länder i Europa. Internationellt är det en svår tid, säger statsministern. Samtidigt som Sverige har blivit tryggare.\n– Vårt samhälle är verkligen inte perfekt. Men mycket går åt rätt håll.\nHan nämner gängkriminaliteten och inflationen som exempel. Att Sverige fått en ny regering och att den fortsatt kommer att sätta säkerheten i centrum.\nSverige är nu med i Nato, rustar försvaret och fortsätter stödja Ukraina.\n– Tack vare mycket av det som har gjorts de senaste fyra åren kan vi nu lyfta blicken från det allra mest akuta. Och fokusera även på tillväxt och välfärd, säger Ulf Kristersson.\nHan beskriver det som ”ett nytt kapitel i berättelsen om Sverige”.\nUtöver säkerheten är det den nya regeringens två övergripande prioriteringar, menar statsministern.\nHan säger att det finns en stark uppslutning bakom vår nordiska välfärdsmodell och att den ska värnas och utvecklas.\nKristersson pekar på de utmaningar som följer med att svenskarna lever längre samtidigt som allt färre barn föds.\nDe äldre och äldreomsorgen är frågan som han särskilt lägger vikten vid i jultalet.\n– Därför vill jag redan idag säga, att under de kommande åren så tänker den nya regeringen göra väldigt mycket för att se till att vi får en äldreomsorg i världsklass för Sveriges allt fler äldre. Det är en av våra viktigaste välfärdsfrågor, säger Kristersson.\n– Och ska vi lyckas med det – en trygg välfärd i livets alla skeden – så måste den svenska ekonomin bli starkare. Så att vi har råd med det samhälle som vi alla vill ha.\nKristersson säger att han kommer att söka breda samarbeten för detta i riksdagen. Och att han tror att Sverige tjänar på att ”samlas när vi kan enas”.\nStatsministern avslutar sitt jultal med en uppmaning om att skänka en ”tacksamhetens tanke” till alla ”vardagshjältar” som ska jobba över julen. Han nämner undersköterskor, busschaufförer, poliser och det svenska luftvärnsförband som över jul är posterade i Polen.\n– Jag tänker inte minst på alla er i just äldreomsorgen. Ert arbete betyder otroligt mycket, både för dem som ni hjälper och för alla deras anhöriga. Tack för era insatser, säger Kristersson.\n– Och allra sist. Visa lite extra omtanke om den som inte har familj eller vänner att fira jul med. Om vi alla sprider värme i kylan, så gör vi alla också en insats för Sverige.\nHan lämnade partiet – blev en centerkvinna\nKristersson vald: Kommer inte bli som Tidö",
+      "summary": "Att Sverigedemokraterna släppte sitt krav på ministerposter var avgörande för regeringsbildningen. I SVT-dokumentären ”Jakten på makten” förklarar Jimmie Åkesson beslutet. – Jag upplevde i valet att man inte var Sverigedemokrat längre, man var Tidö eller blågul eller vad man nu valde att kalla sig, säger Åkesson.",
+      "fulltext": "Att Sverigedemokraterna släppte sitt krav på ministerposter var avgörande för regeringsbildningen.\nI SVT-dokumentären ” Jakten på makten ” förklarar Jimmie Åkesson beslutet.\n– Jag upplevde i valet att man inte var Sverigedemokrat längre, man var Tidö eller blågul eller vad man nu valde att kalla sig, säger Åkesson.\nBeskedet om Sverigedemokraternas nya hållning i regeringsfrågan kom på en pressträff i Jimmie Åkessons hemstad Sölvesborg den 6 november.\nVid tidpunkten hade Centerpartiet hittills avfärdat tanken på att stötta Ulf Kristersson som statsminister – men SD-ledarens ord om att gå i opposition mot en borgerlig fyrpartiregering fick partiet att tänka om.\n”Spelade ingen roll vilket parti man röstade på”\nSVT följde Jimmie Åkesson innan och efter den uppmärksammade pressträffen. För SVT förklarade han vägvalet innan han begav sig hem för att begrava sin katt.\nEnligt Åkesson släppte man på ministerkravet på grund av att förutsättningarna för att påverka i opposition är bättre nu än tidigare. Han pekar också på att partiet backade i valet – och menar att SD behöver hitta tillbaka till sin identitet.\n– Jag upplevde i valet att man inte var Sverigedemokrat längre, man var Tidö eller blågul eller vad man nu valde att kalla sig. Det spelade ingen roll vilket parti inom den har konstellationen som man röstade på. Hade vi vunnit valet hade jag inte brytt mig ett dugg om det, men nu gjorde vi inte det, säger Jimmie Åkesson i ” Jakten på makten” .\nÅkesson inför valet av Kristersson: ”Det var lite tanken”\nMP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”\nElisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.\nFölj med in på hemliga AW:n mellan S, C, V och MP\nMP-toppens stora besvikelse: ”C sålde sig så billigt”\nSD och V banade väg för Centerpartiets återkomst till borgerligheten",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
-        "statsminister"
+        "regeringsbildning",
+        "ministerpost",
+        "Sverigedemokraterna"
       ],
-      "first_seen": "2026-12-20T14:07:19.249379+00:00"
+      "first_seen": "2026-12-21T14:07:40.621894+00:00"
     },
     {
-      "url": "https://www.regeringen.se/tal/2026/12/tal-statsministerns-jultal",
-      "title": "Statsministerns jultal",
-      "source": "Regeringen.se",
-      "kind": "officiell",
-      "published": "2026-12-20",
-      "author": "Regeringskansliet",
+      "url": "https://www.svt.se/nyheter/inrikes/chatta-med-reportern-bakom-jakten-pa-makten",
+      "title": "Chatta med reportern bakom ”Jakten på makten”",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-21",
+      "author": "SVT Nyheter",
       "commentator": "",
-      "summary": "Statsminister Ulf Kristerssons jultal på Harpsund den 20 december 2026. Det talade ordet gäller.",
-      "fulltext": "Statsminister Ulf Kristerssons jultal på Harpsund den 20 december 2026. Det talade ordet gäller.\nVi går mot jul och nyår – medan 2026 går mot sitt slut.\nDet har varit ett händelserikt år. Och vi lever i en orolig omvärld.\nDe ryska bomberna fortsätter falla över Ukraina nästan varje natt. Ständigt nya hybridattacker mot länder i Europa. Internationellt är det en svår tid.\nSamtidigt har Sverige blivit ett tryggare land.\nGängbrottslighetens dödliga våld har minskat med över 70 procent. De öppna drogscenerna blir allt färre. Tryggheten börjar återvända till svenska gator och torg.\nVårt samhälle är verkligen inte perfekt. Men mycket går åt rätt håll.\nSverige har den lägsta inflationen i hela EU. Och bättre tillväxt än de flesta andra europeiska länder.\nFler får nu vård i tid, när vårdköerna har kapats med 40 procent.\nOch när kriget i Mellanöstern än en gång driver upp svenska el- och bränslepriser, så är det extra viktigt att fortsätta förbättra marginalerna för vanliga familjer.\nEfter en intensiv valrörelse sa svenska folket sitt i september.\nMånga tycker nog att hösten sen blev lång och konstig – med alla sonderingar, förhandlingar, och statsministeromröstningar.\nMen efter 82 dagar fick Sverige till slut en ny regering.\nOch jag är stolt över att leda den. En regering för stabilitet och förnyelse.\nEn regering som vill samarbeta i riksdagen för att göra det bästa för Sverige.\nEn samarbetsregering som vet vad den vill men som också har ett öppet sinne och en vilja att lyssna på andra. En regering som vill få saker gjorda.\nNu inleds alltså en ny mandatperiod och ett nytt kapitel i berättelsen om Sverige.\nSamarbetsregeringen har tre övergripande prioriteringar: Säkerhet. Tillväxt. Och välfärd.\nVi fortsätter ha svensk säkerhet i centrum för allting vi gör. Det gäller säkerhetspolitiken med Nato-medlemskapet, det gäller upprustningen av det svenska försvaret och det gäller vårt stöd till Ukraina. För det är frågor på liv och död, även för Sverige.\nMen tack vare mycket av det som har gjorts de senaste fyra åren, kan vi nu också lyfta blicken från det allra mest akuta, och fokusera även på tillväxt och välfärd.\nDet finns en stark uppslutning bakom vår nordiska välfärdsmodell.\nAtt värna och utveckla den är en förutsättning för att Sverige ska kunna vara ett land där unga människor vill sätta bo och bilda familj, se sina barn växa upp och så småningom själva kunna åldras med värdighet.\nVi är bättre på det här än många andra länder, men nu påverkas välfärden av de stora demografiska förändringarna:\nSverige har de lägsta födelsetalen någonsin – samtidigt som vi glädjande nog lever allt längre.\nMånga fler får dessutom vara friska och aktiva långt upp i åren.\nNyligen firade vi årets Nobelpristagare. Deras medelålder var 77 år - och i princip alla är fortfarande verksamma på sina viktiga områden. Det är erfarenhet.\nAtt kunna se fram emot en aktiv och värdig ålderdom – där man fortsätter ha makten över sitt eget liv – är precis lika viktigt som att Sverige ska vara ett riktigt bra land för barn att växa upp i.\nDärför vill jag redan idag säga, att under de kommande åren så tänker den nya regeringen göra väldigt mycket för att se till att vi får en äldreomsorg i världsklass för Sveriges allt fler äldre. Det är en av våra viktigaste välfärdsfrågor.\nOch ska vi lyckas med det – en trygg välfärd i livets alla skeden – så måste den svenska ekonomin bli starkare. Så vi har råd med det samhälle som vi alla vill ha. Det är därför den nya regeringen kommer fokusera på både tillväxt och välfärd. De hör ihop.\nFör allt det här kommer vi söka breda samarbeten i riksdagen.\nJag tror att Sverige vinner på att vi samlas när vi kan enas.\nJulen är för många av oss en efterlängtad paus, som följer på en lång höst med hårt arbete.\nFör andra fortsätter jobbet tvärtom som vanligt.\nJag tänker inte minst på alla er i just äldreomsorgen. Ert arbete betyder otroligt mycket, både för dem som ni hjälper och för alla deras anhöriga. Tack för era insatser!\nJulen är ju en högtid för familjen – men också en tid att tänka på andra och ta hand om varandra.\nSkänk därför en tacksamhetens tanke till alla de undersköterskor, busschaufförer, poliser och andra vardagshjältar som får Sverige att fungera – även över helgerna.\nOch tänk på vårt luftvärnsförband från Halmstad som kommer fira sin jul i Polen, för att skydda Europa från angrepp. Jag hade själv förmånen att besöka dem häromdagen.\nAllra sist: visa lite extra omtanke om den som inte har familj eller vänner att fira jul med. Om vi alla sprider värme i kylan, så gör vi alla också en insats för Sverige.\nMed de orden vill jag önska alla en riktigt god jul och ett gott nytt år!\nStatsministerns Jultal 2026: Bild och video\nHär kan du ladda ner talet i sin helhet, eller hämta bilder eller klipp från talet för redaktionell användning.\nJultalet sändes live on tape. Du kan se sändningen i efterhand på regeringen.se eller på Regeringskansliets Youtubekanal.\nSidan är uppmärkt med följande kategorier:\nPublicerad 18 december 2026 · Pressmeddelande från Anna Tenje , Statsrådsberedningen\nPublicerad 18 december 2026 · Artikel från Niels Paarup-Petersen , Kulturdepartementet\nPublicerad 18 december 2026 · Pressmeddelande , Webb-tv från Ulf Kristersson , Statsrådsberedningen\nPublicerad 18 december 2026 · Rapport från Klimat- och näringslivsdepartementet , Landsbygds- och infrastrukturdepartementet",
+      "summary": "SVT:s politikreporter Mari Forssblad och fotograf Mikael Eriksson följde partiledarna på nära håll under arbetet med dokumentären ”Jakten på makten”. Där skildras allt från Centerpartiets ödesmöte till Jimmie Åkessons hemliga planer.",
+      "fulltext": "SVT:s politikreporter Mari Forssblad och fotograf Mikael Eriksson följde partiledarna på nära håll under arbetet med dokumentären ”Jakten på makten”. Där skildras allt från Centerpartiets ödesmöte till Jimmie Åkessons hemliga planer.\nVad undrar du om dokumentären som skildrar regeringsbildningen inifrån? Ställ din fråga till reportern, som svarar med start 09.00.\nJakten på makten – chatta med reportern bakom dokumentären\nNu börjar jag runda av, tack för alla bra frågor. Behöver en kopp kaffe och planera framåt. Hör gärna av er med tips. Min mail: mari.forssblad@svt.se. Tjing!\nBaldrik • Antar att det finns gradskillnader i hur \"medietränade\" dessa politiker är och hur mycket de vågar \"släppa fram\" av sig själva och vad de egentligen tycker. Eller är de alla medieproffs?\nJag tror många av våra toppolitiker har problem med den nya mediemiljön. De är medietränade, ja men flera av dom kör på sina gamla talepunkter och det funkar inte längre. De blir stela och tillgjorda, bara.\nJag har inte sett någon analys, men valresultatet är ju otroligt spännande. Att S förlorade så mycket och tidögänget knappade in – plus att alla opinionsmätningar bara veckor tidigare pekade åt ett helt annat håll. Något för statsvetarna att sätta tänderna i.\nBaldrik • Det känns som evigheter sedan nu men höger/Tidösidan gick ju faktiskt fram i opinionen den sista tiden före valet - och hann nästan ikapp. Finns det någon analys om vad detta berodde på?\nHåkan • Är inte sorgearbetet på Gärdet slut snart? Gå vidare, det finns mer intressanta knäck!\nAntar att du refererar till det gamla moderatskämtet om att alla anställda på SVT tågade direkt in i huset och började jobba från Gärdesfestivalen på 70-talet. Frågar du partier till vänster har bilden av SVT uppdaterats något sedan dess.\nSinus • Hade ni några tankar på att ha med moderater, kristdemokrater och liberaler i dokumentären? Hade varit intressant att få det perspektivet.\nJag hade lagt frågan på SD innan, om de skulle kommit in i regering. Men alla opinionsmätningar pekade på ett rödgrönt maktsskfte, så utifrån vad vi visste då – nej. Jag försökte få följa Ebba Busch, men fick inte. De erbjöd en intervju i efterhand men det är inte så jag jobbar.\nFredrik • Kommer detta att leda till nya \"principer\" för vad man kan förvänta sig från framtida \"förhandlingar\" inom det rödgröna-blocket? V har ju visat att de krav som de ställer är det som gäller, på gott och ont liksom. Ingen idé att \"fråga igen\" och igen.\nKanske, det kommer nog visa sig i partiernas valanalyser. Ska bli spännande läsning.\nFilosoffan • Jag tycker att det finns anledning att fundera över hur den här typen av journalistiska granskningar presenteras. När endast de partier som valt att medverka får komma till tals riskerar resultatet att ge en ofullständig bild. Både ris och ros riktas då mot de partier som faktiskt ställt upp, medan övriga inte blir föremål för samma granskning. Det betyder inte att kritiken mot de medverkande partierna är obefogad. Men det väcker frågor om hur rättvisande helhetsbilden blir. När tidningen dessutom väljer att särskilt lyfta fram vissa delar, exempelvis Åkessons skämt, gör redaktionen ytterligare ett urval som riskerar att färga läsarnas uppfattning. Journalistik handlar inte bara om vad som publiceras, utan också om vad som väljs bort. Min fråga till redaktionen är därför enkel: Hur säkerställer ni att läsarna får en rättvisande bild när inte alla partier granskas på samma villkor?\nJag uppfattar inte Jakten på makten som en granskning av partier, mer som att vi skildrar ett skeende i svensk politisk historia. Och i slutänden består regeringspusslet av två bitar – SDs framsläppande av den regering de ville se mot att släppa kravet om SD-ministrar – och att Centern nappade på erbjudandet om att ingå i en sådan regering.\nSockertopp • Rör vi oss mot ett system där vi som väljare inte röstar på partier, utan personer? Likt länder med ministerstyre?\nDet är nog bättre att fråga statsvetare, men om jag ska försöka så tror jag inte det. M tex gick framåt rejält i valet men UKs förtroendesiffror är ju höga först nu – och Ebba Busch popularitet för inte genomslag för KDs valresultat. Och S försökte ju med sin ”presidentvalskampanj” av MA, och det gick ju så där.\nEva • Nu förstår jag inget alls, håller inte med om vad ni skriver om Ida Gabrielsson. Jag skulle aldrig kunna ha henne med i något samarbete alls. Hon var väl i högsta grad inblandad i valet av en moderat talman som var början på höstens valspektakel. Ska man förhandla måste man försöka bygga förtroende och om inget parti har egen majoritet måste man kompromissa och visa en vilja att förhandla. Att välja en moderat talman var som en otrolig örfil till MP, Socialdemokraterna och Centern. Sedan tro att det ska gå att samarbeta… Är inte det tecken på politisk inkompetens?\nJag tror frågeställaren tidigare syftade på Ida Gabrielssons saklighet. Och visst har du rätt att talmansvalet av Norlén sådde split. Men Vänsterpartiet var inte regeringsbildare och hade, som det verkar, bestämt sig för vad de kunde acceptera och inte redan före valet.\nElisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”\nÅkesson inför valet av Kristersson: ”Det var lite tanken”\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "partiledar",
+        "Centerpartiet"
+      ],
+      "first_seen": "2026-12-21T14:07:40.621894+00:00"
+    },
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/folj-med-in-pa-hemliga-awn-mellan-s-c-v-och-mp",
+      "title": "Följ med in på hemliga AW:n mellan S, C, V och MP",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-21",
+      "author": "Mari Forssblad, Filip Brusman",
+      "commentator": "",
+      "summary": "Den 11 november, precis när regeringsbildningen gick in i ett intensivt skede, syntes plötsligt företrädare för S, C, MP och V på en bar i centrala Stockholm. SVT:s reporter tog sig dit och möttes av hemlighetsfulla partitoppar och quiz. – Jag kom en kort stund, sedan var jag i Aktuellt och sedan kom jag tillbaka, säger Niels Paarup-Petersen (C), som senare utsågs till kulturminister.",
+      "fulltext": "Den 11 november, precis när regeringsbildningen gick in i ett intensivt skede, syntes plötsligt företrädare för S, C, MP och V på en bar i centrala Stockholm.\nSVT:s reporter tog sig dit och möttes av hemlighetsfulla partitoppar och quiz.\n– Jag kom en kort stund, sedan var jag i Aktuellt och sedan kom jag tillbaka, säger Niels Paarup-Petersen (C), som senare utsågs till kulturminister.\nAW:n på baren i Gamla stan i Stockholm arrangerades av tankesmedjorna Fores och Tiden som står C respektive S nära. Att partierna syntes ha trevligt tillsammans tolkades av många som ett tecken på att förhandlingarna rörde sig framåt, men även om så var fallet räckte det inte hela vägen.\nÄven efter barhänget fanns låsningarna kvar mellan C och V, vilket i förlängningen ledde till att makten gled Magdalena Andersson (S) ur händerna.\nSe hela dokumentären ”Jakten på makten” på SVT Play.\nÅkesson inför valet av Kristersson: ”Det var lite tanken”\nElisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”\nMP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.\nÅkesson: Därför svängde SD om kravet på ministerposter\nMP-toppens stora besvikelse: ”C sålde sig så billigt”\nSD och V banade väg för Centerpartiets återkomst till borgerligheten",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "regeringsbildning"
+      ],
+      "first_seen": "2026-12-21T14:07:40.621894+00:00"
+    },
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt",
+      "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-21",
+      "author": "Mari Forssblad, Filip Brusman",
+      "commentator": "",
+      "summary": "Miljöpartiet stod länge på tröskeln till regeringsmakten – men efter att Centerpartiet svängt blev det inget. – Jag känner mig lite grundlurad, säger MP-toppen Janine Alm Ericson i dokumentären ”Jakten på makten”.",
+      "fulltext": "Miljöpartiet stod länge på tröskeln till regeringsmakten – men efter att Centerpartiet svängt blev det inget.\n– Jag känner mig lite grundlurad, säger MP-toppen Janine Alm Ericson i dokumentären ” Jakten på makten ”.\nMiljöpartiet skulle ingå i den regering som Magdalena Andersson försökte bilda efter valet. Strålkastarljuset hamnade under processen på C och V, medan MP kunde hålla en relativt låg profil.\nDen strategin tycks ha gett positiva utslag i opinionen för partiet, men det är en klen tröst när regeringsmakten glidit dem ur händerna.\nNär de nya ministrarna mötte pressen utanför Stockholms slott den 4 december tittade Janine Alm Ericson, Miljöpartiets ekonomiskpolitiska talesperson på – från håll. Besvikelsen med hur Centerpartiet agerat var påtaglig.\n– Jag förstår verkligen inte varför Centerpartiet sålde sig så billigt, säger hon i ”Jakten på makten ”.\nÅkesson inför valet av Kristersson: ”Det var lite tanken”\nElisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”\n”SD och V banade väg för Centerpartiets återkomst till borgerligheten”\nMats Knutson: Här är vinnarna – och förlorarna\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.\nÅkesson: Därför svängde SD om kravet på ministerposter\nFölj med in på hemliga AW:n mellan S, C, V och MP\nSD och V banade väg för Centerpartiets återkomst till borgerligheten",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "regeringsmakt",
+        "Centerpartiet",
+        "Miljöpartiet"
+      ],
+      "first_seen": "2026-12-21T14:07:40.621894+00:00"
+    },
+    {
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/skriftlig-fraga/_he1159",
+      "title": "Civilministerns tidigare ansvarsområden",
+      "source": "Riksdagen",
+      "kind": "officiell",
+      "published": "2026-12-21",
+      "author": "riksdagsinformation@riksdagen.se",
+      "commentator": "",
+      "summary": "Fråga 2026/27:59 Civilministerns tidigare ansvarsområden av Eva Lindh (S) till Statsminister Ulf Kristersson (M) Med 25 statsråd har Sverige fått den största regeringen i modern svensk historia och enligt de uppgifter som finns även den största någonsin. Trots det har ett ministeruppdrag försvunnit. För första gången 2026-12-21",
+      "fulltext": "Skriftlig fråga 2026/27:59 av Eva Lindh (S)\nMed 25 statsråd har Sverige fått den största regeringen i modern svensk historia – och enligt de uppgifter som finns även den största någonsin. Trots det har ett ministeruppdrag försvunnit.\nFör första gången på länge står Sverige efter regeringsbildningen utan civilminister. En ministers ansvarsområden brukar ändras något med olika regeringar, men den senaste hade ansvar för kommuner och regioner, digitaliseringspolitik, offentlig upphandling, statlig förvaltning samt konsumentpolitik. Det är fortfarande inte helt tydligt hur dessa ansvarsområden har delats upp.\nMot denna bakgrund vill jag fråga statsminister Ulf Kristersson:\nHur har civilministerns tidigare ansvarsområden fördelats till andra statsråd, och vilken var anledningen till att civilministerposten togs bort?\nRiksdagens ledamöter kan kontrollera regeringen genom att ställa skriftliga frågor till ministrarna. Ministrarna besvarar frågorna skriftligt.\nRiksdagens ledamöter kan kontrollera regeringen genom att ställa skriftliga frågor till ministrarna. Ministrarna besvarar frågorna skriftligt.",
       "paywall": false,
       "fetch_error": "",
       "matched_terms": [
         "statsminister"
       ],
-      "first_seen": "2026-12-20T14:07:19.249379+00:00"
+      "first_seen": "2026-12-21T14:07:40.621894+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9369273",
+      "title": "Kristersson ger Stegra hopp: Avvisar inte statligt ägande",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-21",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Regeringen är oenig om huruvida staten ska hjälpa det krisande stålbolaget Stegra. Liberalerna och Sverigedemokraterna är skeptiska men statsminister Ulf Kristersson säger att beslutet är långt i från klart. Kristersson (M) är mindre kategorisk – först ska finansdepartementet göra en analys, men att partier är kritiska är inte avgörande för statsministern.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9369273'",
+      "matched_terms": [
+        "statsminister",
+        "Liberalerna",
+        "Sverigedemokraterna"
+      ],
+      "first_seen": "2026-12-21T14:07:40.621894+00:00"
+    },
+    {
+      "url": "https://www.dn.se/kultur/bengt-westerberg-nej-bengt-ohlsson-vi-ar-inte-klara-med-sverigedemokraterna",
+      "title": "Bengt Westerberg: Nej, Bengt Ohlsson, vi är inte klara med Sverigedemokraterna",
+      "source": "DN Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-21",
+      "author": "",
+      "commentator": "",
+      "summary": "Bengt Ohlsson tycker att uppståndelsen kring Sverigedemokraterna är överdriven och vill mäta de andra partiernas avstånd till SD med enheten ”Westerberg”. Men hans kritik bygger på missförstånd, menar Bengt Westerberg, tidigare partiledare för Folkpartiet, i en replik.",
+      "fulltext": "En utskrift från Dagens Nyheter, 2026-12-21 15:05\nArtikelns ursprungsadress: https://www.dn.se/kultur/bengt-westerberg-nej-bengt-ohlsson-vi-ar-inte-klara-med-sverigedemokraterna/\nBengt Ohlsson tycker att uppståndelsen kring Sverigedemokraterna är överdriven och vill mäta de andra partiernas avstånd till SD med enheten ”Westerberg”. Men hans kritik bygger på missförstånd, menar Bengt Westerberg, tidigare partiledare för Folkpartiet, i en replik.",
+      "paywall": true,
+      "fetch_error": "",
+      "matched_terms": [
+        "partiledar",
+        "Sverigedemokraterna"
+      ],
+      "first_seen": "2026-12-21T14:07:40.621894+00:00"
     }
   ]
 }
