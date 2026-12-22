@@ -1,17 +1,24 @@
-# Svensk politik och regeringsförhandlingarna — 2026-12-21
+# Svensk politik och regeringsförhandlingarna — 2026-12-22
 
-1 nya poster sedan förra utskicket (38 redan utskickade, 167 utanför ämnet).
+3 nya poster sedan förra utskicket (34 redan utskickade, 168 utanför ämnet).
 
-## Analys och kommentar
+## Rapportering
 
-### [Talman Andreas Norlén tillbaka i tjänst](https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81428)
-SvD Ledare · 2026-12-21 · SvD
+### [Johan Croneman: SVT avslöjar ännu ett av Socialdemokraternas taskiga missgrepp](https://www.dn.se/kultur/johan-croneman-svt-avslojar-annu-ett-av-socialdemokraternas-taskiga-missgrepp)
+DN Nyheter · 2026-12-22 · Johan Croneman _(betalvägg — endast ingress)_
 
-Följ SvD:s liverapport med de senaste nyheterna – öppen för alla läsare.
-Talmannen Andreas Norlén har gått tillbaka i tjänst efter sin fru Helena Norléns plötsliga bortgång den 14 december. Det meddelar riksdagens presstjänst enligt Expressen .
-Under den vecka han har varit frånvarande har första vice talman Johanna Haraldsson (S) skött arbetet.
-V-politikern Mohamed Ali ska betala tillbaka skulder
-V-politikern Mohamed Ali ska betala tillbaka alla sina skulder efter att Kronofogden omprövat hans tidigare skuldsanering, rapporterar Expressen .
-”Beloppet höjs eftersom det finns andra möjligheter,
+SVT:s Mari Forssblad skildrar höstens dramatiska regeringsbildning. Dokumentären visar hur Socialdemokraterna nu skvalpar runt i SD:s bakvatten, skriver Johan Croneman.
 
-_Genererat 2026-12-21T15:54:16.699393+00:00._
+## Officiella besked
+
+### [Protokoll 2026/27:38 Måndagen den 21 december](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/protokoll/_he0938)
+Riksdagen · 2026-12-21 · riksdagsinformation@riksdagen.se
+
+… Vi får väl se hur vi kommer att slåss om de här frågorna de kommande fyra åren; det lär vi få göra. När regeringsbildningen blev klar var det första kulturministern sa att han skulle stärka politiken för de nationella minoriteterna. Det är självklart ett uttalande som gav hopp om något bättre än det som har hänt under den gångna mandatperioden. … 2026-12-21
+
+### [Handlingsplan för minoritetspolitiken](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/interpellation/_he1055)
+Riksdagen · 2026-12-14 · riksdagsinformation@riksdagen.se
+
+… Vi får väl se hur vi kommer att slåss om de här frågorna de kommande fyra åren; det lär vi få göra. När regeringsbildningen blev klar var det första kulturministern sa att han skulle stärka politiken för de nationella minoriteterna. Det är självklart ett uttalande som gav hopp om något bättre än det som har hänt under den gångna mandatperioden. … 2026-12-14
+
+_Genererat 2026-12-22T06:07:05.107213+00:00._
