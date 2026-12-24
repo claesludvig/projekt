@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-23T14:26:20.081445+00:00",
-  "new_count": 0,
+  "fetched_at": "2026-12-24T06:08:53.305029+00:00",
+  "new_count": 1,
   "skipped": {
-    "seen": 33,
-    "offtopic": 170,
+    "seen": 31,
+    "offtopic": 171,
     "old": 7
   },
   "fetch_errors": 0,
@@ -11,7 +11,7 @@
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -63,5 +63,23 @@
       "ok": true
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/flera-politiker-kritiserar-dopp-i-grytan-uppblott-brod",
+      "title": "Flera politiker kritiserar dopp i grytan: ”Uppblött bröd”",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-24",
+      "author": "Erik Nilsson, Julia Lindvall",
+      "commentator": "",
+      "summary": "Svensk politik har under året präglats av röda linjer. Och flera partitoppar tar med sina skarpa krav ända in på julbordet. – Grisfötter har jag aldrig varit med om, och det vill jag heller inte ha, säger den tidigare partiledaren Lars Leijonborg (L).",
+      "fulltext": "Svensk politik har under året präglats av röda linjer.\nOch flera partitoppar tar med sina skarpa krav ända in på julbordet.\n– Grisfötter har jag aldrig varit med om, och det vill jag heller inte ha, säger den tidigare partiledaren Lars Leijonborg (L).\nUnder valrörelsen och den långa regeringsbildningen har flera partier haft så kallade röda linjer, det vill säga ultimativa krav som de absolut inte vill släppa.\nNu berättar flera toppolitiker för SVT att de även har röda linjer på julbordet.\nTill exempel riktar den nya energiministern Carl-Oskar Bohlin kritik mot den folkkära maträtten dopp i grytan.\n– Jag förstår att det är många som kanske reagerar på detta, men jag är tveksam till vad det tillför.\nV-ledaren Nooshi Dadgostar gör en mer bokstavlig tolkning av frågan om röda linjer på julbordet och pekar därför ut den populära prinskorven.\nSe videoklippet för att höra fler politikers röda linjer på julbordet.\nDe nya ministrarnas skelett i garderoben: Cannabis och kolkraftverk\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "partiledar"
+      ],
+      "first_seen": "2026-12-24T06:08:53.305029+00:00"
+    }
+  ]
 }
