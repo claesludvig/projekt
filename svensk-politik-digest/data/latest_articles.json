@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-25T06:07:29.436069+00:00",
-  "new_count": 0,
+  "fetched_at": "2026-12-25T14:07:28.651515+00:00",
+  "new_count": 2,
   "skipped": {
     "seen": 31,
-    "offtopic": 170,
+    "offtopic": 168,
     "old": 9
   },
-  "fetch_errors": 0,
+  "fetch_errors": 1,
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -17,7 +17,7 @@
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -63,5 +63,40 @@
       "ok": true
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "url": "https://www.svd.se/a/M518Br/kristersson-vi-star-i-solidaritet-med-finland",
+      "title": "Kristersson: Vi står bakom Finland",
+      "source": "SvD Ledare",
+      "kind": "kommentar",
+      "published": "2026-12-25",
+      "author": "Linn Lindblom Pääjärvi/TT",
+      "commentator": "",
+      "summary": "Statsminister Ulf Kristersson – och andra västledare – reagerar skarpt på beskedet att föremålet som…",
+      "fulltext": "Statsminister Ulf Kristersson – och andra västledare – reagerar skarpt på beskedet att föremålet som skjutits ned i Finland troligtvis var en rysk robot.\n”Vi i Sverige står bakom våra grannar i Finland”, skriver han i en kommentar till TT.\nSverige meddelar även via utrikesminister Ebba Busch att Rysslands ambassadör i Stockholm ska kallas upp på utrikesdepartementet.\n”Full solidaritet med vår nära granne, vän och allierade Finland”, skriver hon i ett inlägg på X.\nKristersson skriver att Sverige är berett att bistå den finska försvarsmakten.\n”Rysslands olagliga krigföring och ansvarslösa beteende fortsätter att komma allt närmare oss. Det är oroväckande”, skriver han.\nDen svenske statsministern uttalar sig också i en gemensam kommentar med ledarna för de nordiska och baltiska länderna.\n”Vi lovordar det finska flygvapnets snabba och beslutsamma agerande för att skydda Finland, dess folk och vår gemensamma säkerhet”, skriver de.\nNatos generalsekreterare Mark Rutte uppger på X att händelsen är ett ytterligare farligt resultat av Rysslands krig mot Ukraina, och att han stått i nära kontakt med Finlands president Alexander Stubb.\n”Nato står i solidaritet med vår allierade Finland”, skriver Rutte.\nEU:s utrikeschef Kaja Kallas kallar händelsen för en ”vårdslös provokation” av Ryssland.\n”Varje hot mot Finlands säkerhet angår oss alla och Helsingfors kan räkna med vårt fulla stöd, skriver hon på X.\nDe robot som sköts ned över Finland i onsdags var troligtvis rysk, meddelade Finlands president Alexander Stubb på en pressträff på fredagen. Den var bestyckad med sprängämnen.\nEnligt Stubb har Finland varit i kontakt med Ryssland . Han uppger att det inte finns skäl att tro att det var en medveten attack mot Finland.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "statsminister"
+      ],
+      "first_seen": "2026-12-25T14:07:28.651515+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9371520",
+      "title": "Ebba Busch (KD) kallar upp Rysslands ambassadör",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-25",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "Efter uppgiften om att den farkost som sköts ner i finska Österbotten antagligen var en rysk robot som bar på sprängämnen, reagerar nu svenska regeringen. Statsminister Ulf Kristersson skriver på X att han, tillsammans med ledare för de nordiska och baltiska länderna, ”står i solidaritet med Finland”. Utrikesminister Ebba Busch beskriver kränkningen av Finlands luftrum som farlig och oacceptabel, och uppger att man i närtid kommer kalla upp den ryska ambassadören.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9371520'",
+      "matched_terms": [
+        "statsminister"
+      ],
+      "first_seen": "2026-12-25T14:07:28.651515+00:00"
+    }
+  ]
 }
