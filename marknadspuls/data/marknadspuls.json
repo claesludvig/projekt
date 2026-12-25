@@ -1,6 +1,6 @@
 {
-  "genererad": "2026-12-24T06:08:37+00:00",
-  "data_t_o_m": "2026-12-23",
+  "genererad": "2026-12-25T06:05:58+00:00",
+  "data_t_o_m": "2026-12-24",
   "perioder": [
     "1d",
     "2d",
@@ -49,60 +49,60 @@
           "namn": "Stoxx 50",
           "ticker": "^STOXX50E",
           "enhet": "pct",
-          "datum": "2026-12-23",
-          "senast": 6241.5,
+          "datum": "2026-12-24",
+          "senast": 6257.1899,
           "forandring": {
-            "1d": 1.11,
-            "2d": 1.32,
-            "3d": 1.98,
-            "1v": 4.92,
-            "2v": 0.5,
-            "1m": 2.75
+            "1d": 0.25,
+            "2d": 1.36,
+            "3d": 1.57,
+            "1v": 3.4,
+            "2v": 2.23,
+            "1m": 4.22
           }
         },
         {
           "namn": "S&P 500",
           "ticker": "^GSPC",
           "enhet": "pct",
-          "datum": "2026-12-23",
-          "senast": 7378.4399,
+          "datum": "2026-12-24",
+          "senast": 7430.9302,
           "forandring": {
-            "1d": 0.82,
-            "2d": 0.4,
-            "3d": 1.06,
-            "1v": 5.8,
-            "2v": 1.66,
-            "1m": 1.95
+            "1d": 0.71,
+            "2d": 1.54,
+            "3d": 1.11,
+            "1v": 3.26,
+            "2v": 5.45,
+            "1m": 3.19
           }
         },
         {
           "namn": "Nasdaq 100",
           "ticker": "^NDX",
           "enhet": "pct",
-          "datum": "2026-12-23",
-          "senast": 27865.0391,
+          "datum": "2026-12-24",
+          "senast": 28003.5098,
           "forandring": {
-            "1d": 1.22,
-            "2d": -0.12,
-            "3d": 0.14,
-            "1v": 6.14,
-            "2v": 3.77,
-            "1m": 4.18
+            "1d": 0.5,
+            "2d": 1.73,
+            "3d": 0.38,
+            "1v": 2.18,
+            "2v": 7.79,
+            "1m": 6.83
           }
         },
         {
           "namn": "VIX",
           "ticker": "^VIX",
           "enhet": "pts",
-          "datum": "2026-12-23",
-          "senast": 15.68,
+          "datum": "2026-12-24",
+          "senast": 14.82,
           "forandring": {
-            "1d": -1.67,
-            "2d": -1.32,
-            "3d": -1.71,
-            "1v": -8.09,
-            "2v": -5.05,
-            "1m": -10.94
+            "1d": -0.86,
+            "2d": -2.53,
+            "3d": -2.18,
+            "1v": -5.56,
+            "2v": -11.41,
+            "1m": -11.54
           }
         }
       ]
@@ -114,45 +114,45 @@
           "namn": "US 3M",
           "ticker": "^IRX",
           "enhet": "bp",
-          "datum": "2026-12-23",
-          "senast": 4.335,
+          "datum": "2026-12-24",
+          "senast": 4.33,
           "forandring": {
-            "1d": 0.5,
-            "2d": 3.2,
-            "3d": 4.5,
-            "1v": 6.0,
-            "2v": 9.2,
-            "1m": 18.8
+            "1d": -0.5,
+            "2d": 0.0,
+            "3d": 2.7,
+            "1v": 5.0,
+            "2v": 9.0,
+            "1m": 16.2
           }
         },
         {
           "namn": "US 10Y",
           "ticker": "^TNX",
           "enhet": "bp",
-          "datum": "2026-12-23",
+          "datum": "2026-12-24",
           "senast": 5.028,
           "forandring": {
-            "1d": 1.7,
-            "2d": 1.8,
-            "3d": 4.9,
-            "1v": 13.3,
-            "2v": 9.1,
-            "1m": 11.0
+            "1d": 0.0,
+            "2d": 1.7,
+            "3d": 1.8,
+            "1v": 5.7,
+            "2v": 9.9,
+            "1m": 12.4
           }
         },
         {
           "namn": "US 30Y",
           "ticker": "^TYX",
           "enhet": "bp",
-          "datum": "2026-12-23",
-          "senast": 5.426,
+          "datum": "2026-12-24",
+          "senast": 5.432,
           "forandring": {
-            "1d": 1.6,
-            "2d": 2.7,
-            "3d": 5.4,
-            "1v": 12.8,
-            "2v": 11.4,
-            "1m": 13.2
+            "1d": 0.6,
+            "2d": 2.2,
+            "3d": 3.3,
+            "1v": 6.8,
+            "2v": 12.9,
+            "1m": 14.0
           }
         }
       ]
@@ -164,60 +164,60 @@
           "namn": "EUR/USD",
           "ticker": "EURUSD=X",
           "enhet": "pct",
-          "datum": "2026-12-23",
-          "senast": 1.0703,
+          "datum": "2026-12-24",
+          "senast": 1.0675,
           "forandring": {
-            "1d": -0.03,
-            "2d": 0.21,
-            "3d": -0.26,
-            "1v": -0.53,
-            "2v": -1.5,
-            "1m": -2.45
+            "1d": -0.26,
+            "2d": -0.3,
+            "3d": -0.06,
+            "1v": 0.03,
+            "2v": -2.0,
+            "1m": -2.14
           }
         },
         {
           "namn": "USD/SEK",
           "ticker": "SEK=X",
           "enhet": "pct",
-          "datum": "2026-12-23",
-          "senast": 10.5071,
+          "datum": "2026-12-24",
+          "senast": 10.5099,
           "forandring": {
-            "1d": 0.08,
-            "2d": -0.25,
-            "3d": -0.34,
-            "1v": -0.28,
-            "2v": 1.56,
-            "1m": 2.76
+            "1d": 0.03,
+            "2d": 0.11,
+            "3d": -0.22,
+            "1v": -1.31,
+            "2v": 1.82,
+            "1m": 2.31
           }
         },
         {
           "namn": "EUR/SEK",
           "ticker": "EURSEK=X",
           "enhet": "pct",
-          "datum": "2026-12-23",
-          "senast": 11.2462,
+          "datum": "2026-12-24",
+          "senast": 11.2178,
           "forandring": {
-            "1d": 0.06,
-            "2d": -0.04,
-            "3d": -0.59,
-            "1v": -0.81,
-            "2v": 0.03,
-            "1m": 0.25
+            "1d": -0.25,
+            "2d": -0.2,
+            "3d": -0.29,
+            "1v": -1.3,
+            "2v": -0.22,
+            "1m": 0.11
           }
         },
         {
           "namn": "EUR/NOK",
           "ticker": "EURNOK=X",
           "enhet": "pct",
-          "datum": "2026-12-23",
-          "senast": 10.6206,
+          "datum": "2026-12-24",
+          "senast": 10.6145,
           "forandring": {
-            "1d": -0.26,
-            "2d": -0.3,
-            "3d": -1.19,
-            "1v": -2.21,
-            "2v": -0.89,
-            "1m": -0.72
+            "1d": -0.06,
+            "2d": -0.32,
+            "3d": -0.35,
+            "1v": -1.94,
+            "2v": -0.76,
+            "1m": -1.04
           }
         }
       ]
@@ -229,45 +229,45 @@
           "namn": "Brent",
           "ticker": "BZ=F",
           "enhet": "pct",
-          "datum": "2026-12-23",
-          "senast": 90.65,
+          "datum": "2026-12-24",
+          "senast": 90.8,
           "forandring": {
-            "1d": -3.46,
-            "2d": 0.04,
-            "3d": 2.55,
-            "1v": 5.19,
-            "2v": 1.06,
-            "1m": 1.43
+            "1d": 0.17,
+            "2d": -3.3,
+            "3d": 0.21,
+            "1v": 1.27,
+            "2v": 0.69,
+            "1m": -0.66
           }
         },
         {
           "namn": "Guld",
           "ticker": "GC=F",
           "enhet": "pct",
-          "datum": "2026-12-23",
-          "senast": 3618.6001,
+          "datum": "2026-12-24",
+          "senast": 3646.7,
           "forandring": {
-            "1d": 0.31,
-            "2d": -0.48,
-            "3d": -1.8,
-            "1v": -0.56,
-            "2v": -4.82,
-            "1m": -0.9
+            "1d": 0.78,
+            "2d": 1.09,
+            "3d": 0.3,
+            "1v": -2.35,
+            "2v": -2.65,
+            "1m": 2.38
           }
         },
         {
           "namn": "Koppar",
           "ticker": "HG=F",
           "enhet": "pct",
-          "datum": "2026-12-23",
-          "senast": 5.411,
+          "datum": "2026-12-24",
+          "senast": 5.455,
           "forandring": {
-            "1d": 0.42,
-            "2d": -0.09,
-            "3d": -2.26,
-            "1v": 3.61,
-            "2v": -3.0,
-            "1m": -3.84
+            "1d": 0.81,
+            "2d": 1.23,
+            "3d": 0.72,
+            "1v": 0.8,
+            "2v": -0.37,
+            "1m": 1.72
           }
         }
       ]
@@ -287,8 +287,8 @@
           "obs": 64
         }
       },
-      "graf": "marknadspuls/data/grafer/2026-12-24/omxs30_mot_brent.png",
-      "graf_url": "https://raw.githubusercontent.com/claesludvig/projekt/main/marknadspuls/data/grafer/2026-12-24/omxs30_mot_brent.png"
+      "graf": "marknadspuls/data/grafer/2026-12-25/omxs30_mot_brent.png",
+      "graf_url": "https://raw.githubusercontent.com/claesludvig/projekt/main/marknadspuls/data/grafer/2026-12-25/omxs30_mot_brent.png"
     },
     {
       "a": "OMXS30",
@@ -303,24 +303,24 @@
           "obs": 64
         }
       },
-      "graf": "marknadspuls/data/grafer/2026-12-24/omxs30_mot_us_10y.png",
-      "graf_url": "https://raw.githubusercontent.com/claesludvig/projekt/main/marknadspuls/data/grafer/2026-12-24/omxs30_mot_us_10y.png"
+      "graf": "marknadspuls/data/grafer/2026-12-25/omxs30_mot_us_10y.png",
+      "graf_url": "https://raw.githubusercontent.com/claesludvig/projekt/main/marknadspuls/data/grafer/2026-12-25/omxs30_mot_us_10y.png"
     },
     {
       "a": "EUR/USD",
       "b": "US 10Y",
       "korrelation": {
         "1m": {
-          "varde": -0.13,
+          "varde": -0.15,
           "obs": 21
         },
         "3m": {
-          "varde": -0.12,
+          "varde": -0.1,
           "obs": 64
         }
       },
-      "graf": "marknadspuls/data/grafer/2026-12-24/eur_usd_mot_us_10y.png",
-      "graf_url": "https://raw.githubusercontent.com/claesludvig/projekt/main/marknadspuls/data/grafer/2026-12-24/eur_usd_mot_us_10y.png"
+      "graf": "marknadspuls/data/grafer/2026-12-25/eur_usd_mot_us_10y.png",
+      "graf_url": "https://raw.githubusercontent.com/claesludvig/projekt/main/marknadspuls/data/grafer/2026-12-25/eur_usd_mot_us_10y.png"
     },
     {
       "a": "USD/SEK",
@@ -335,8 +335,8 @@
           "obs": 65
         }
       },
-      "graf": "marknadspuls/data/grafer/2026-12-24/usd_sek_mot_omxs30.png",
-      "graf_url": "https://raw.githubusercontent.com/claesludvig/projekt/main/marknadspuls/data/grafer/2026-12-24/usd_sek_mot_omxs30.png"
+      "graf": "marknadspuls/data/grafer/2026-12-25/usd_sek_mot_omxs30.png",
+      "graf_url": "https://raw.githubusercontent.com/claesludvig/projekt/main/marknadspuls/data/grafer/2026-12-25/usd_sek_mot_omxs30.png"
     }
   ],
   "fel": [
