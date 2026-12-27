@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-27T06:07:21.352880+00:00",
-  "new_count": 0,
+  "fetched_at": "2026-12-27T14:07:48.842216+00:00",
+  "new_count": 1,
   "skipped": {
     "seen": 29,
-    "offtopic": 170,
+    "offtopic": 169,
     "old": 11
   },
   "fetch_errors": 0,
@@ -11,7 +11,7 @@
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -63,5 +63,23 @@
       "ok": true
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/mats-knutson-om-politikaret-2026-kommer-diskuteras-i-aratal",
+      "title": "Mats Knutson om politikåret 2026: ”Kommer diskuteras i åratal”",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-27",
+      "author": "Filip Brusman",
+      "commentator": "Mats Knutson",
+      "summary": "2026 var ett tumultartat år i svensk politik. Valet var lika jämnt som efterspelet blev långt – och utgången blev en helt annan än många hade väntat sig. – Det här en regeringsbildning som kommer diskuteras under många år framöver, säger SVT:s inrikespolitiska kommentator Mats Knutson.",
+      "fulltext": "2026 var ett tumultartat år i svensk politik. Valet var lika jämnt som efterspelet blev långt – och utgången blev en helt annan än många hade väntat sig.\n– Det här en regeringsbildning som kommer diskuteras under många år framöver, säger SVT:s inrikespolitiska kommentator Mats Knutson.\nAtt regeringsbildningen skulle bli komplicerad stod klart redan på valnatten. Endast två mandat skilde mellan blocken, och på den större rödgröna sidan fanns oklarheter kring hur de skulle kunna få ihop en regering.\nVeckorna som följde präglades av konflikter på den rödgröna sidan, och efter otaliga turer fram och tillbaka kunde Ulf Kristersson (M) återigen ta makten.\n– Det går inte att komma ifrån att det här är ett historiskt misslyckande för Socialdemokraterna, säger SVT:s Mats Knutson.\nHur gick det till när makten gled Andersson (S) ur händerna? Och vad innebär det för framtiden? Hör Mats Knutson om politikåret som gått i videon.\nPetgate – curlingbråket som blir en världsnyhet\nBilderna på gripne Maduro sprids över världen\nNew York kokar när Taylor Swift gifter sig\nSnösmocka i ryska Kamtjatka – värsta på 60 år\nBilden efter exprinsens gripande blev viral\nLindsey Vonn kraschade i OS-störtloppet i Cortina\nSverige besegrar Tunisien med 5–1 i VM-premiären\nNyårsfirandet slutar i dödligt eld-inferno\nBilderna som sticker ut från partiernas valvakor\nTrumps pressekreterare får sparken efter fem dagar\nTre döda i hantavirus på fartyget Hondius\nNiklas Svensson inför 2027: ”Ett bubblande missnöje på många håll i Europa”\nStefan Åsberg: ”Risken är stor att vi kommer att tvingas åka tillbaka”\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.\nÅkesson: Därför svängde SD om kravet på ministerposter\nFölj med in på hemliga AW:n mellan S, C, V och MP\nMP-toppens stora besvikelse: ”C sålde sig så billigt”",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "regeringsbildning"
+      ],
+      "first_seen": "2026-12-27T14:07:48.842216+00:00"
+    }
+  ]
 }
