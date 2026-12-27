@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-26",
+ "skapad": "2026-12-27",
  "status": "varning",
  "antal": {
   "ok": 207,
@@ -1035,8 +1035,8 @@
    "id": "redaktionsfloden",
    "beskrivning": "Redaktionernas nyhetsflöden",
    "status": "ok",
-   "detalj": "19824 artiklar i 7 flöden",
-   "varde": 19824.0
+   "detalj": "20001 artiklar i 7 flöden",
+   "varde": 20001.0
   },
   {
    "grupp": "aktualitet",
@@ -1051,8 +1051,8 @@
    "id": "riksdag_dokument",
    "beskrivning": "Riksdagens dokument",
    "status": "ok",
-   "detalj": "senaste dokument 2026-12-21, 5 dagar sedan",
-   "varde": 5.0
+   "detalj": "senaste dokument 2026-12-21, 6 dagar sedan",
+   "varde": 6.0
   },
   {
    "grupp": "volym",
@@ -1427,8 +1427,8 @@
    "id": "rader_media_foljare",
    "beskrivning": "Tabell media_foljare",
    "status": "ok",
-   "detalj": "4028 rader (förra 3995)",
-   "varde": 4028.0
+   "detalj": "4064 rader (förra 4028)",
+   "varde": 4064.0
   },
   {
    "grupp": "volym",
@@ -1451,8 +1451,8 @@
    "id": "rader_media_google_nyheter",
    "beskrivning": "Tabell media_google_nyheter",
    "status": "ok",
-   "detalj": "1296 rader (förra 1291)",
-   "varde": 1296.0
+   "detalj": "1305 rader (förra 1296)",
+   "varde": 1305.0
   },
   {
    "grupp": "volym",
