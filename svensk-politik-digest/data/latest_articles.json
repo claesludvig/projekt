@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-27T14:07:48.842216+00:00",
-  "new_count": 1,
+  "fetched_at": "2026-12-28T06:10:51.476825+00:00",
+  "new_count": 2,
   "skipped": {
     "seen": 29,
-    "offtopic": 169,
-    "old": 11
+    "offtopic": 166,
+    "old": 13
   },
   "fetch_errors": 0,
   "sources": [
@@ -35,7 +35,7 @@
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -65,21 +65,38 @@
   ],
   "articles": [
     {
-      "url": "https://www.svt.se/nyheter/inrikes/mats-knutson-om-politikaret-2026-kommer-diskuteras-i-aratal",
-      "title": "Mats Knutson om politikåret 2026: ”Kommer diskuteras i åratal”",
-      "source": "SVT Nyheter",
-      "kind": "nyhet",
+      "url": "https://www.svd.se/a/53nWLe/svd-s-nyhetsquiz-2026",
+      "title": "SvD:s nyhetsquiz 2026",
+      "source": "SvD Ledare",
+      "kind": "kommentar",
       "published": "2026-12-27",
-      "author": "Filip Brusman",
-      "commentator": "Mats Knutson",
-      "summary": "2026 var ett tumultartat år i svensk politik. Valet var lika jämnt som efterspelet blev långt – och utgången blev en helt annan än många hade väntat sig. – Det här en regeringsbildning som kommer diskuteras under många år framöver, säger SVT:s inrikespolitiska kommentator Mats Knutson.",
-      "fulltext": "2026 var ett tumultartat år i svensk politik. Valet var lika jämnt som efterspelet blev långt – och utgången blev en helt annan än många hade väntat sig.\n– Det här en regeringsbildning som kommer diskuteras under många år framöver, säger SVT:s inrikespolitiska kommentator Mats Knutson.\nAtt regeringsbildningen skulle bli komplicerad stod klart redan på valnatten. Endast två mandat skilde mellan blocken, och på den större rödgröna sidan fanns oklarheter kring hur de skulle kunna få ihop en regering.\nVeckorna som följde präglades av konflikter på den rödgröna sidan, och efter otaliga turer fram och tillbaka kunde Ulf Kristersson (M) återigen ta makten.\n– Det går inte att komma ifrån att det här är ett historiskt misslyckande för Socialdemokraterna, säger SVT:s Mats Knutson.\nHur gick det till när makten gled Andersson (S) ur händerna? Och vad innebär det för framtiden? Hör Mats Knutson om politikåret som gått i videon.\nPetgate – curlingbråket som blir en världsnyhet\nBilderna på gripne Maduro sprids över världen\nNew York kokar när Taylor Swift gifter sig\nSnösmocka i ryska Kamtjatka – värsta på 60 år\nBilden efter exprinsens gripande blev viral\nLindsey Vonn kraschade i OS-störtloppet i Cortina\nSverige besegrar Tunisien med 5–1 i VM-premiären\nNyårsfirandet slutar i dödligt eld-inferno\nBilderna som sticker ut från partiernas valvakor\nTrumps pressekreterare får sparken efter fem dagar\nTre döda i hantavirus på fartyget Hondius\nNiklas Svensson inför 2027: ”Ett bubblande missnöje på många håll i Europa”\nStefan Åsberg: ”Risken är stor att vi kommer att tvingas åka tillbaka”\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.\nÅkesson: Därför svängde SD om kravet på ministerposter\nFölj med in på hemliga AW:n mellan S, C, V och MP\nMP-toppens stora besvikelse: ”C sålde sig så billigt”",
-      "paywall": false,
+      "author": "David Standar",
+      "commentator": "",
+      "summary": "Den komplicerade regeringsbildningen, Irankriget och Sveriges bästa vinter-OS genom tiderna.",
+      "fulltext": "Den komplicerade regeringsbildningen, Irankriget och Sveriges bästa vinter-OS genom tiderna. Vad minns du egentligen av året som gått? Testa dig själv eller tävla mot en vän i SvD:s stora nyhetsquiz för 2026.",
+      "paywall": true,
       "fetch_error": "",
       "matched_terms": [
         "regeringsbildning"
       ],
-      "first_seen": "2026-12-27T14:07:48.842216+00:00"
+      "first_seen": "2026-12-28T06:10:51.476825+00:00"
+    },
+    {
+      "url": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
+      "title": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
+      "source": "SVT Nyheter",
+      "kind": "nyhet",
+      "published": "2026-12-27",
+      "author": "Simon Nilsson, Ulf Hambraeus",
+      "commentator": "",
+      "summary": "Två personer sköts ihjäl vid en villa i Tallkrogen Stockholm natten till söndag – en av dem var civilanställd vid polisen. ”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson (M) i en skriftlig kommentar.",
+      "fulltext": "Två personer sköts ihjäl vid en villa i Tallkrogen Stockholm natten till söndag – en av dem var civilanställd vid polisen.\n”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson (M) i en skriftlig kommentar.\n”Jag förstår att det som hänt kan väcka oro, inte minst hos dem som bor i området”, säger statsminister Ulf Kristersson.\n”Det är mycket vi fortfarande inte vet om vad som har hänt och vad som ligger bakom. Polisen jobbar hårt för att ta reda på det. Men en sak är säker: hänsynslöst våld har ingen plats i vårt land”, säger han vidare.\nÄven justitieminister Gunnar Strömmer (M) säger att hans tankar är med offren och deras anhöriga efter dödsskjutningen vid en villa i Tallkrogen natten till söndag.\n– Jag har varit i kontakt med rikspolischef Petra Lundh och djupt beklagat det inträffade, säger han i en kommentar till SVT.\nHan tillägger att Justitiedepartementet är i kontakt med polisen och följer utvecklingen.\n– Oavsett vad som ligger bakom är det här en påminnelse om ett hänsynslöst våld som inte har någon plats i vårt samhälle.\n– Polis och åklagare fortsätter nu sitt intensiva arbete med att ta reda på vad som hänt och vilka motiv som ligger bakom, säger han.\nTvå döda i skottlossning i Tallkrogen – två personer anhållna\nBoende i Tallkrogen: ”Våld kan krypa nära även i ett villaområde”\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.\nGrannen: ”Obehagligt så fort det kommer i närheten”\nBoende i Tallkrogen: ”Våld kan krypa nära även i ett villaområde”\nJust nu Två döda i skottlossning i Tallkrogen – två personer anhållna",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "statsminister"
+      ],
+      "first_seen": "2026-12-28T06:10:51.476825+00:00"
     }
   ]
 }
