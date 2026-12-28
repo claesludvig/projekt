@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-27",
+ "skapad": "2026-12-28",
  "status": "varning",
  "antal": {
   "ok": 207,
@@ -1035,8 +1035,8 @@
    "id": "redaktionsfloden",
    "beskrivning": "Redaktionernas nyhetsflöden",
    "status": "ok",
-   "detalj": "20001 artiklar i 7 flöden",
-   "varde": 20001.0
+   "detalj": "20182 artiklar i 7 flöden",
+   "varde": 20182.0
   },
   {
    "grupp": "aktualitet",
@@ -1051,7 +1051,7 @@
    "id": "riksdag_dokument",
    "beskrivning": "Riksdagens dokument",
    "status": "ok",
-   "detalj": "senaste dokument 2026-12-21, 6 dagar sedan",
+   "detalj": "senaste dokument 2026-12-22, 6 dagar sedan",
    "varde": 6.0
   },
   {
@@ -1363,8 +1363,8 @@
    "id": "rader_riksdag_dokument",
    "beskrivning": "Tabell riksdag_dokument",
    "status": "ok",
-   "detalj": "7516 rader (förra 7516)",
-   "varde": 7516.0
+   "detalj": "7520 rader (förra 7516)",
+   "varde": 7520.0
   },
   {
    "grupp": "volym",
@@ -1427,8 +1427,8 @@
    "id": "rader_media_foljare",
    "beskrivning": "Tabell media_foljare",
    "status": "ok",
-   "detalj": "4064 rader (förra 4028)",
-   "varde": 4064.0
+   "detalj": "4096 rader (förra 4064)",
+   "varde": 4096.0
   },
   {
    "grupp": "volym",
@@ -1443,16 +1443,16 @@
    "id": "rader_media_omnamnanden",
    "beskrivning": "Tabell media_omnamnanden",
    "status": "ok",
-   "detalj": "784 rader (förra 784)",
-   "varde": 784.0
+   "detalj": "840 rader (förra 784)",
+   "varde": 840.0
   },
   {
    "grupp": "volym",
    "id": "rader_media_google_nyheter",
    "beskrivning": "Tabell media_google_nyheter",
    "status": "ok",
-   "detalj": "1305 rader (förra 1296)",
-   "varde": 1305.0
+   "detalj": "1316 rader (förra 1305)",
+   "varde": 1316.0
   },
   {
    "grupp": "volym",
