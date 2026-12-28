@@ -1,23 +1,23 @@
 {
-  "fetched_at": "2026-12-28T06:10:51.476825+00:00",
+  "fetched_at": "2026-12-28T14:07:22.115314+00:00",
   "new_count": 2,
   "skipped": {
-    "seen": 29,
-    "offtopic": 166,
+    "seen": 30,
+    "offtopic": 165,
     "old": 13
   },
-  "fetch_errors": 0,
+  "fetch_errors": 2,
   "sources": [
     {
       "name": "SVT Nyheter",
       "feed": "https://www.svt.se/nyheter/inrikes/rss.xml",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 0,
+      "new": 2,
       "ok": true
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "SvD Ledare",
       "feed": "https://www.svd.se/feed/articles.rss",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
@@ -65,38 +65,38 @@
   ],
   "articles": [
     {
-      "url": "https://www.svd.se/a/53nWLe/svd-s-nyhetsquiz-2026",
-      "title": "SvD:s nyhetsquiz 2026",
-      "source": "SvD Ledare",
-      "kind": "kommentar",
-      "published": "2026-12-27",
-      "author": "David Standar",
-      "commentator": "",
-      "summary": "Den komplicerade regeringsbildningen, Irankriget och Sveriges bästa vinter-OS genom tiderna.",
-      "fulltext": "Den komplicerade regeringsbildningen, Irankriget och Sveriges bästa vinter-OS genom tiderna. Vad minns du egentligen av året som gått? Testa dig själv eller tävla mot en vän i SvD:s stora nyhetsquiz för 2026.",
-      "paywall": true,
-      "fetch_error": "",
-      "matched_terms": [
-        "regeringsbildning"
-      ],
-      "first_seen": "2026-12-28T06:10:51.476825+00:00"
-    },
-    {
-      "url": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
-      "title": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
-      "source": "SVT Nyheter",
+      "url": "https://www.sverigesradio.se/artikel/9372141",
+      "title": "Carl Bildt om attacken mot Kuba: Rätt dåraktigt",
+      "source": "Ekot, Sveriges Radio",
       "kind": "nyhet",
-      "published": "2026-12-27",
-      "author": "Simon Nilsson, Ulf Hambraeus",
+      "published": "2026-12-28",
+      "author": "Ekot",
       "commentator": "",
-      "summary": "Två personer sköts ihjäl vid en villa i Tallkrogen Stockholm natten till söndag – en av dem var civilanställd vid polisen. ”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson (M) i en skriftlig kommentar.",
-      "fulltext": "Två personer sköts ihjäl vid en villa i Tallkrogen Stockholm natten till söndag – en av dem var civilanställd vid polisen.\n”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson (M) i en skriftlig kommentar.\n”Jag förstår att det som hänt kan väcka oro, inte minst hos dem som bor i området”, säger statsminister Ulf Kristersson.\n”Det är mycket vi fortfarande inte vet om vad som har hänt och vad som ligger bakom. Polisen jobbar hårt för att ta reda på det. Men en sak är säker: hänsynslöst våld har ingen plats i vårt land”, säger han vidare.\nÄven justitieminister Gunnar Strömmer (M) säger att hans tankar är med offren och deras anhöriga efter dödsskjutningen vid en villa i Tallkrogen natten till söndag.\n– Jag har varit i kontakt med rikspolischef Petra Lundh och djupt beklagat det inträffade, säger han i en kommentar till SVT.\nHan tillägger att Justitiedepartementet är i kontakt med polisen och följer utvecklingen.\n– Oavsett vad som ligger bakom är det här en påminnelse om ett hänsynslöst våld som inte har någon plats i vårt samhälle.\n– Polis och åklagare fortsätter nu sitt intensiva arbete med att ta reda på vad som hänt och vilka motiv som ligger bakom, säger han.\nTvå döda i skottlossning i Tallkrogen – två personer anhållna\nBoende i Tallkrogen: ”Våld kan krypa nära även i ett villaområde”\nSVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.\nGrannen: ”Obehagligt så fort det kommer i närheten”\nBoende i Tallkrogen: ”Våld kan krypa nära även i ett villaområde”\nJust nu Två döda i skottlossning i Tallkrogen – två personer anhållna",
+      "summary": "Sveriges tidigare statsminister Carl Bildt tror det blir mycket svårt för Donald Trump att få med sig det amerikanska folket i attacken mot Kuba. ”Det är en eländig och misslyckad regim på Kuba, men det har det varit i decennier och inget nytt. Men att framställa det som att de skulle vara ett militärt hot mot USA, jag tror han kommer få mycket svårt att få en amerikansk opinion att köpa det”, säger han till SVT. Bildt ställer sig också frågande till Trumps plan med det hela. ”Vad händer senare idag? Vad händer om en vecka? Är det här en del av något större eller bara någonting han gjort? Det framstår som rätt dåraktigt får jag säga”.",
+      "fulltext": "",
       "paywall": false,
-      "fetch_error": "",
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9372141'",
       "matched_terms": [
         "statsminister"
       ],
-      "first_seen": "2026-12-28T06:10:51.476825+00:00"
+      "first_seen": "2026-12-28T14:07:22.115314+00:00"
+    },
+    {
+      "url": "https://www.sverigesradio.se/artikel/9372045",
+      "title": "Collin: USA saknar ”Venezuela-plan” för Kuba",
+      "source": "Ekot, Sveriges Radio",
+      "kind": "nyhet",
+      "published": "2026-12-28",
+      "author": "Ekot",
+      "commentator": "",
+      "summary": "USA har inte hittat lyckats hitta någon i den kubanska regimen som skulle kunna leda en USA-stödd övergångsregering, såsom Trump gjorde i Venezuela. Det säger Sveriges Radios Latinamerikakorrespondent Lotten Collin. ”Det har också gjort att man inte genomfört en större militäroperation liknande den i Venezuela, helt enkelt för att man inte har en plan för vad som skulle hända på Kuba efter det”.",
+      "fulltext": "",
+      "paywall": false,
+      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9372045'",
+      "matched_terms": [
+        "övergångsregering"
+      ],
+      "first_seen": "2026-12-28T14:07:22.115314+00:00"
     }
   ]
 }
