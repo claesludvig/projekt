@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-29T06:07:14.514561+00:00",
-  "new_count": 0,
+  "fetched_at": "2026-12-29T14:07:31.660993+00:00",
+  "new_count": 1,
   "skipped": {
-    "seen": 30,
-    "offtopic": 167,
-    "old": 13
+    "seen": 29,
+    "offtopic": 166,
+    "old": 14
   },
   "fetch_errors": 0,
   "sources": [
@@ -59,9 +59,27 @@
     {
       "name": "Riksdagen",
       "feed": "https://data.riksdagen.se/dokumentlista/?sok=regeringsbildning&sort=datum&sortorder=desc&utformat=rss",
-      "new": 0,
+      "new": 1,
       "ok": true
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/skriftlig-fraga/_he1169",
+      "title": "Prioritering av återkallelser av uppehållstillstånd",
+      "source": "Riksdagen",
+      "kind": "officiell",
+      "published": "2026-12-29",
+      "author": "riksdagsinformation@riksdagen.se",
+      "commentator": "",
+      "summary": "… Migrationsministerns presstalesperson har i medier hänvisat till tidsbrist till följd av den utdragna regeringsbildningen. En effektiv kontroll- och återkallelseverksamhet är central för att upprätthålla migrationslagstiftningens legitimitet och säkerställa att den som inte längre uppfyller villkoren för sitt uppehållstillstånd inte heller får behålla det. … 2026-12-29",
+      "fulltext": "Skriftlig fråga 2026/27:69 av Jessica Stegrud (SD)\ntill Migrationsminister Benjamin Dousa (M)\nEfter maktskiftet 2022 gav Tidöregeringen Migrationsverket i uppdrag att prioritera arbetet med återkallelser av uppehållstillstånd som ett led i att motverka fusk och missbruk inom migrationssystemet. Uppdraget återkom i myndighetens regleringsbrev för samtliga fyra år under mandatperioden.\nI regleringsbrevet för 2026 anges uttryckligen att Migrationsverket ska fortsätta att prioritera och stärka kontrollverksamheten och arbetet med återkallelseärenden.\nEnligt uppgifter i The Local har antalet återkallade uppehållstillstånd fyrdubblats under Tidöregeringens tid, samtidigt som antalet inledda återkallelseutredningar har tredubblats.\nI den nya alliansregeringens regleringsbrev för 2027, som publicerades den 17 december, har emellertid det uttryckliga kravet på att prioritera återkallelseärenden tagits bort. I stället ska myndigheten redovisa antalet återkallelsebeslut. Även flera återrapporteringskrav avseende efterkontroller av uppehållstillstånd och arbetet mot arbetslivskriminalitet har tagits bort.\nMigrationsministerns presstalesperson har i medier hänvisat till tidsbrist till följd av den utdragna regeringsbildningen.\nEn effektiv kontroll- och återkallelseverksamhet är central för att upprätthålla migrationslagstiftningens legitimitet och säkerställa att den som inte längre uppfyller villkoren för sitt uppehållstillstånd inte heller får behålla det.\nMot denna bakgrund vill jag fråga migrationsminister Benjamin Dousa:\nAvser ministern att återinföra det uttryckliga kravet på att Migrationsverket ska prioritera arbetet med återkallelser av uppehållstillstånd, och i så fall när?\nRiksdagens ledamöter kan kontrollera regeringen genom att ställa skriftliga frågor till ministrarna. Ministrarna besvarar frågorna skriftligt.\nRiksdagens ledamöter kan kontrollera regeringen genom att ställa skriftliga frågor till ministrarna. Ministrarna besvarar frågorna skriftligt.",
+      "paywall": false,
+      "fetch_error": "",
+      "matched_terms": [
+        "regeringsbildning"
+      ],
+      "first_seen": "2026-12-29T14:07:31.660993+00:00"
+    }
+  ]
 }
