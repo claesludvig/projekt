@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-30T06:06:58.415006+00:00",
-  "new_count": 1,
+  "fetched_at": "2026-12-30T14:10:01.136882+00:00",
+  "new_count": 0,
   "skipped": {
     "seen": 29,
-    "offtopic": 164,
+    "offtopic": 165,
     "old": 16
   },
-  "fetch_errors": 1,
+  "fetch_errors": 0,
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -17,7 +17,7 @@
     {
       "name": "Ekot, Sveriges Radio",
       "feed": "https://api.sr.se/api/rss/program/83",
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     {
@@ -63,23 +63,5 @@
       "ok": true
     }
   ],
-  "articles": [
-    {
-      "url": "https://www.sverigesradio.se/artikel/9373239",
-      "title": "Italiens regering splittrad – leveranser till Ukraina väntas dröja",
-      "source": "Ekot, Sveriges Radio",
-      "kind": "nyhet",
-      "published": "2026-12-29",
-      "author": "Ekot",
-      "commentator": "",
-      "summary": "Italien väntas inte godkänna fler vapenleveranser till Ukraina före valet nästa år, enligt en regeringsföreträdare. Det rapporterar AFP. Frågan splittrar premiärminister Giorgia Melonis koalition.",
-      "fulltext": "",
-      "paywall": false,
-      "fetch_error": "Client error '403 Forbidden' for url 'https://sverigesradio.se/artikel/9373239'",
-      "matched_terms": [
-        "koalition"
-      ],
-      "first_seen": "2026-12-30T06:06:58.415006+00:00"
-    }
-  ]
+  "articles": []
 }
