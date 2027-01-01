@@ -1,9 +1,9 @@
 {
- "skapad": "2026-12-31",
+ "skapad": "2027-01-01",
  "status": "varning",
  "antal": {
-  "ok": 207,
-  "varning": 3
+  "ok": 201,
+  "varning": 9
  },
  "kontroller": [
   {
@@ -11,112 +11,112 @@
    "id": "lage_pris_el",
    "beskrivning": "Månadsserie: El, prisförändring 12 mån (%)",
    "status": "ok",
-   "detalj": "senaste 2026-11, 1 månader sedan",
-   "varde": 1.0
-  },
-  {
-   "grupp": "aktualitet",
-   "id": "lage_ut_totalt",
-   "beskrivning": "Månadsserie: Beviljade uppehållstillstånd, första",
-   "status": "ok",
-   "detalj": "senaste 2026-08, 4 månader sedan",
-   "varde": 4.0
+   "detalj": "senaste 2026-11, 2 månader sedan",
+   "varde": 2.0
   },
   {
    "grupp": "aktualitet",
    "id": "lage_skjutningar",
    "beskrivning": "Månadsserie: Skjutningar",
    "status": "ok",
-   "detalj": "senaste 2026-11, 1 månader sedan",
-   "varde": 1.0
+   "detalj": "senaste 2026-11, 2 månader sedan",
+   "varde": 2.0
   },
   {
    "grupp": "aktualitet",
    "id": "lage_skjutningar_doda",
    "beskrivning": "Månadsserie: Döda i skjutningar",
    "status": "ok",
-   "detalj": "senaste 2026-11, 1 månader sedan",
-   "varde": 1.0
+   "detalj": "senaste 2026-11, 2 månader sedan",
+   "varde": 2.0
   },
   {
    "grupp": "aktualitet",
    "id": "lage_sprangningar",
    "beskrivning": "Månadsserie: Sprängningar (detonationer)",
    "status": "ok",
-   "detalj": "senaste 2026-11, 1 månader sedan",
-   "varde": 1.0
+   "detalj": "senaste 2026-11, 2 månader sedan",
+   "varde": 2.0
   },
   {
    "grupp": "aktualitet",
    "id": "lage_pris_bensin",
    "beskrivning": "Månadsserie: Bensin, prisförändring 12 mån (%)",
    "status": "ok",
-   "detalj": "senaste 2026-11, 1 månader sedan",
-   "varde": 1.0
+   "detalj": "senaste 2026-11, 2 månader sedan",
+   "varde": 2.0
   },
   {
    "grupp": "aktualitet",
    "id": "lage_pris_diesel",
    "beskrivning": "Månadsserie: Diesel, prisförändring 12 mån (%)",
    "status": "ok",
-   "detalj": "senaste 2026-11, 1 månader sedan",
-   "varde": 1.0
+   "detalj": "senaste 2026-11, 2 månader sedan",
+   "varde": 2.0
   },
   {
    "grupp": "aktualitet",
    "id": "lage_styrranta",
    "beskrivning": "Månadsserie: Styrräntan (%)",
    "status": "ok",
-   "detalj": "senaste 2026-12, 0 månader sedan",
-   "varde": 0.0
+   "detalj": "senaste 2026-12, 1 månader sedan",
+   "varde": 1.0
   },
   {
    "grupp": "aktualitet",
    "id": "lage_kpif",
    "beskrivning": "Månadsserie: KPIF, 12-månadersförändring (%)",
    "status": "ok",
-   "detalj": "senaste 2026-11, 1 månader sedan",
-   "varde": 1.0
-  },
-  {
-   "grupp": "aktualitet",
-   "id": "lage_ut_skydd",
-   "beskrivning": "Månadsserie: Beviljade uppehållstillstånd, skydd",
-   "status": "ok",
-   "detalj": "senaste 2026-08, 4 månader sedan",
-   "varde": 4.0
-  },
-  {
-   "grupp": "aktualitet",
-   "id": "lage_ut_anknytning",
-   "beskrivning": "Månadsserie: Beviljade uppehållstillstånd, anknytning",
-   "status": "ok",
-   "detalj": "senaste 2026-08, 4 månader sedan",
-   "varde": 4.0
-  },
-  {
-   "grupp": "aktualitet",
-   "id": "lage_ut_arbete",
-   "beskrivning": "Månadsserie: Beviljade uppehållstillstånd, arbete",
-   "status": "ok",
-   "detalj": "senaste 2026-08, 4 månader sedan",
-   "varde": 4.0
-  },
-  {
-   "grupp": "aktualitet",
-   "id": "lage_ut_studier",
-   "beskrivning": "Månadsserie: Beviljade uppehållstillstånd, studier",
-   "status": "ok",
-   "detalj": "senaste 2026-08, 4 månader sedan",
-   "varde": 4.0
+   "detalj": "senaste 2026-11, 2 månader sedan",
+   "varde": 2.0
   },
   {
    "grupp": "aktualitet",
    "id": "lage_aku",
    "beskrivning": "Månadsserie: Arbetslöshet 15–74 år, säsongrensad (AKU, %)",
    "status": "ok",
-   "detalj": "senaste 2026-11, 1 månader sedan",
-   "varde": 1.0
+   "detalj": "senaste 2026-11, 2 månader sedan",
+   "varde": 2.0
+  },
+  {
+   "grupp": "aktualitet",
+   "id": "lage_ut_totalt",
+   "beskrivning": "Månadsserie: Beviljade uppehållstillstånd, första",
+   "status": "varning",
+   "detalj": "senaste 2026-08, 5 månader sedan",
+   "varde": 5.0
+  },
+  {
+   "grupp": "aktualitet",
+   "id": "lage_ut_skydd",
+   "beskrivning": "Månadsserie: Beviljade uppehållstillstånd, skydd",
+   "status": "varning",
+   "detalj": "senaste 2026-08, 5 månader sedan",
+   "varde": 5.0
+  },
+  {
+   "grupp": "aktualitet",
+   "id": "lage_ut_anknytning",
+   "beskrivning": "Månadsserie: Beviljade uppehållstillstånd, anknytning",
+   "status": "varning",
+   "detalj": "senaste 2026-08, 5 månader sedan",
+   "varde": 5.0
+  },
+  {
+   "grupp": "aktualitet",
+   "id": "lage_ut_arbete",
+   "beskrivning": "Månadsserie: Beviljade uppehållstillstånd, arbete",
+   "status": "varning",
+   "detalj": "senaste 2026-08, 5 månader sedan",
+   "varde": 5.0
+  },
+  {
+   "grupp": "aktualitet",
+   "id": "lage_ut_studier",
+   "beskrivning": "Månadsserie: Beviljade uppehållstillstånd, studier",
+   "status": "varning",
+   "detalj": "senaste 2026-08, 5 månader sedan",
+   "varde": 5.0
   },
   {
    "grupp": "aktualitet",
@@ -522,7 +522,7 @@
    "grupp": "aktualitet",
    "id": "verk_Luftföroreningar PM2,5, medelexponering (µg/m³)",
    "beskrivning": "Årsserie: Luftföroreningar PM2,5, medelexponering (µg/m³)",
-   "status": "ok",
+   "status": "varning",
    "detalj": "senaste år 2023",
    "varde": 2023.0
   },
@@ -1035,8 +1035,8 @@
    "id": "redaktionsfloden",
    "beskrivning": "Redaktionernas nyhetsflöden",
    "status": "ok",
-   "detalj": "20760 artiklar i 7 flöden",
-   "varde": 20760.0
+   "detalj": "20935 artiklar i 7 flöden",
+   "varde": 20935.0
   },
   {
    "grupp": "aktualitet",
@@ -1051,8 +1051,8 @@
    "id": "riksdag_dokument",
    "beskrivning": "Riksdagens dokument",
    "status": "ok",
-   "detalj": "senaste dokument 2026-12-22, 9 dagar sedan",
-   "varde": 9.0
+   "detalj": "senaste dokument 2026-12-22, 10 dagar sedan",
+   "varde": 10.0
   },
   {
    "grupp": "volym",
@@ -1427,8 +1427,8 @@
    "id": "rader_media_foljare",
    "beskrivning": "Tabell media_foljare",
    "status": "ok",
-   "detalj": "4204 rader (förra 4170)",
-   "varde": 4204.0
+   "detalj": "4235 rader (förra 4204)",
+   "varde": 4235.0
   },
   {
    "grupp": "volym",
@@ -1451,8 +1451,8 @@
    "id": "rader_media_google_nyheter",
    "beskrivning": "Tabell media_google_nyheter",
    "status": "ok",
-   "detalj": "1339 rader (förra 1333)",
-   "varde": 1339.0
+   "detalj": "1344 rader (förra 1339)",
+   "varde": 1344.0
   },
   {
    "grupp": "volym",
