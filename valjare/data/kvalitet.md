@@ -1,4 +1,4 @@
-## Väljardatabasen: kvalitetskontroll 2027-01-01
+## Väljardatabasen: kvalitetskontroll 2027-01-02
 
 **Varningar.**
 
